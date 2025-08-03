@@ -1,0 +1,88 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=DWNeverUpload,DWNoExt,DWNoFile,DWNoSecLevel
+languages=english,russian 
+flags=
+
+[english] 
+name=Control Error Reporting with Office XP
+info=Office XP includes a feature which will send debug information to Microsoft if an error occurs in one of the Office XP applications. This can be disabled using this tweak.
+DWNeverUpload_title=Never Upload
+DWNeverUpload_info=
+DWNoExt_title=Disable Microsoft server connection
+DWNoExt_info=
+DWNoFile_title=Don't send files
+DWNoFile_info=
+DWNoSecLevel_title=Don't send security files
+DWNoSecLevel_info=
+restrictions=Restart Office for the changes to take effect.
+
+[english_subjects]
+0=Programs\Microsoft Windows Office
+1=Errors
+2=Microsoft Office
+
+[russian]
+name=Office XP - Запреты посылки отчета
+info=При возникновении сбоя в Office XP утилита DW.exe пытается отправить отчет о нем в Microsoft. Если вы не хотите заниматься ловлей багов и не хотите чтобы данные о вашей системе знал кто-либо еще (мало ли что они там отсылают), то можете отключить эту функцию. Настоятельно рекомендуем включить эти параметры.
+DWNeverUpload_title=Отключить отправку данных
+DWNeverUpload_info=Отключает отправку данных и не выводит соответствущее сообщение.
+DWNoExt_title=Отключить соединение с сервером Майкрософт
+DWNoExt_info=Отключает соединение с сервером Майкрософт и не выводит соответствущее сообщение.
+DWNoFile_title=Не высылать запрашиваемые файлы
+DWNoFile_info=Не высылает файлы, запрашиваемые сервером обработки ошибок.
+DWNoSecLevel_title=Не высылать файлы особого рода 
+DWNoSecLevel_info=Не высылает файлы особого рода (записи в реестре, версия файлов, используемые программы), запрашиваемые сервером обработки ошибок.
+restrictions=Для вступления в силу параметров перезапустите приложения Office XP.
+
+[russian_subjects]
+0=Программы\Microsoft Windows Office
+1=Ошибки
+2=Microsoft Office
+
+[DWNeverUpload]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Office\10.0\Common
+ValName=DWNeverUpload
+ValType=Reg_dword
+valtrue=1
+Default=0
+Recommended=1
+
+[DWNoExt]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Office\10.0\Common
+ValName=DWNoExternalURL
+ValType=Reg_dword
+valtrue=1
+Default=0
+Recommended=1
+
+[DWNoFile]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Office\10.0\Common
+ValName=DWNoFileCollection
+ValType=Reg_dword
+valtrue=1
+Default=0
+Recommended=1
+
+[DWNoSecLevel]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Office\10.0\Common
+ValName=DWNoSecondLevelCollection
+ValType=Reg_dword
+valtrue=1
+Default=0
+Recommended=1

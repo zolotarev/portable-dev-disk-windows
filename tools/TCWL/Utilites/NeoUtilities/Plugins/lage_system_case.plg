@@ -1,0 +1,37 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=LargeCache
+Languages=english,russian 
+
+[English]
+name=Large System Memory Cach
+LargeCache_title=Optimize the System Cache for Servers
+LargeCache_info=This setting is used to specify whether the system favors the system-cache working set rather than the processes working set. Enable for Servers, Disable for Workstations.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=System SpeedUp
+
+[Russian]
+name=Большой системный кеш для серверов
+LargeCache_title=Оптимизировать работу кеша для Серверов
+LargeCache_info=Выключите данный параметр, если к вашему серверу подключены менее 64 пользователей. Если вы используете SQL сервер или еще какие-нибудь клиент-сервер приложения, включите данный параметр (кстати, именно это значение устанавливает в процессе инсталляции Internet Information Server). Для Windows NT Workstation выключите данный параметр. Используйте данную опцию, если у вас 512 МБ памяти или больше. Данная опция увеличит производительность Windows XP. Рекомендуется использовать данную опция, если компьютер используется в качестве сервера или работа ведется в программах, для которых требуется кэш большого размера.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+
+[LargeCache]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+ValName=LargeSystemCache
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+Default=0

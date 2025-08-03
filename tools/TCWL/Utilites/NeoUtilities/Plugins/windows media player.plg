@@ -1,0 +1,229 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=WMP_title,dvd,lockskin,defskin,l_1,HighRate,MediumHighRate,MediumRate,LowRate,hidenetpage,disautoupd,disautoupd2,nocodecdownload,codecprompt,SendUserGUID,butt
+languages=english,russian 
+flags=
+
+[english] 
+name=Windows Media Player
+info=
+WMP_title_title=Title of Windows Media Player
+WMP_title_info=This tweak allows you to customize the title bar text shown on Windows Media Player.
+dvd_title=Enable DVD Features in Media Player
+dvd_info=This setting allows you to use Microsoft Media Player to Play and Open DVDs. Restart Media Player for the change to take effect. You must have a Windows compatible DVD drive installed in your computer for these features to work.
+lockskin_title=Lock the Selected Media Player Skin
+lockskin_info=This restriction allows you to define and lock the Windows Media Player skin. In addition the user cannot switch the player to full mode or use any features that are not available within the specified skin. Requires Windows Media Player 8.0 or greater.
+defskin_title=Default Skin
+defskin_info=Default Windows Media Player Skin. Sample: Classic.wmz. Requires Windows Media Player 8.0 or greater.
+l_1_title=Enable high MP3 encoding rates in Windows Media Player
+HighRate_title=High Rate
+HighRate_info=These settings allow you to change the MP3 encoding rates in Windows Media Player. The default is 56Kbps which is quite low quality, this tweak allows you to add higher rates such as 128Kbps or 192Kbps. 
+MediumHighRate_title=Medium High Rate
+MediumHighRate_info=Medium High Rate in Bits per Second. Sample: 192000 - 192Kbps.
+MediumRate_title=Medium Rate
+LowRate_title=Low Rate
+hidenetpage_title=Hide Network Tab
+hidenetpage_info=Only in Windows Media Player 8.0 or higest
+disautoupd_title=Disable Auto Upgrade with Windows Media Player 7.0, 7.1, and 8.0
+disautoupd_info=When Windows Media Player is used it will periodically check for newer versions via the Internet. This tweak allows you to turn off this checking and notification. This tweak affects Windows Media Player 7.0, 7.1 and Media Player for Windows XP (8.0).
+disautoupd2_title=Disable Auto Upgrade with Windows Media Player 6.4
+disautoupd2_info=When Windows Media Player is used it will periodically check for newer versions via the Internet. This tweak allows you to turn off this checking and notification. This tweak affects Windows Media Player 6.4.
+codecprompt_title=Show prompt when downloads codec
+codecprompt_info=
+nocodecdownload_title=Disable automatic codec downloads
+nocodecdownload_info=Codecs are what Windows Media Player uses to decode encoded media files (such as MP3, MPEG, WMA etc.). If you try to play a file that Windows Media Player does not have a codec for, enabling this option will allow it to download one from Microsoft's web site automatically. Disabling this will make it ask you first.
+butt_title=Run Media Player
+SendUserGUID_title=Send Windows Media Player GUID
+SendUserGUID_info=For Windows Media Player 7: A Checked Box sends WMP GUID (global unique identifier) to Microsoft & other content providers. For enhanced privacy: Clear [uncheck] the box to disable sending WMP GUID.
+restrictions=Restart Windows Media Player for the changes to take effect.
+
+[english_subjects]
+0=Programs
+1=Multimedia
+
+[russian]
+name=Windows Media Player
+info=
+WMP_title_title=Заголовок в Windows Media Player
+WMP_title_info=Вы можете изменить заголовок главного окна в Windows Media Player.
+dvd_title=Разрешить Media Player'у проигрывать DVD диски
+dvd_info=Этот параметр разрешает Windows Media Player'у проигывать DVD диски.
+lockskin_title=Запретить смену скинов Windows Media Player
+lockskin_info=Этот параметр запрещает смену скина проигрывателя. Юзер также не может переключиться в полноэкранный режим показа и производить действия не предусмотренные текущим скином. Работает только в версии 8.0 и выше.
+defskin_title=Скин по умолчанию
+defskin_info=Скин по умолчанию. Пример: Classic.wmz. Работает только в версии 8.0 и выше.
+l_1_title=Установка высоких значений MP3 битрейтинга в Windows Media Player
+HighRate_title=Высшее качество
+HighRate_info=Одна из новых возможностей XP, это встроенный механизм кодирования музыки с CD. Делается это средствами Media Player, меню Tools, пункт Options, закладка Copy Music. Основным форматом в который можно кодировать, по умолчанию считается wma, для которого и можно выбрать битрейт, вплоть до 192 килобит. В списке file format можно выбрать MP3, но по умолчанию он недоступен, несмотря на то, что кодек в системе установлен.
+MediumHighRate_title=Выше среднего
+MediumRate_title=Среднее качество
+LowRate_title=Низкое качество
+hidenetpage_title=Cкрыть вкладку Сеть (Сервис-Параметры)
+hidenetpage_info=Этот параметр действует только в Windows Media Player 8.0 и выше.
+disautoupd_title=Запретить автоматическое обновление Windows Media 7.0, 7.1 и 8.0
+disautoupd_info=Проигрыватель Windows Media периодически устанавливает связь через интернет для проверки существования новой версии программы (Сервис-Параметры-вкладка Проигрыватель-рамка Автоматическое обновление). Можно отключить данную возможность в Проигрывателе Windows Media.
+disautoupd2_title=Запретить автоматическое обновление Windows Media 6.4
+disautoupd2_info=Проигрыватель Windows Media периодически устанавливает связь через интернет для проверки существования новой версии программы (Сервис-Параметры-вкладка Проигрыватель-рамка Автоматическое обновление). Можно отключить данную возможность в Проигрывателе Windows Media.
+codecprompt_title=Подтверждение при скачивании кодеков из интернета
+codecprompt_info=Если на компьютере нет необходимого видео или аудио кодека, то Windows Media Player попытается найти его в Интернете и затем загрузить его. Если опция включена, Media Player сначала спросит, загрузить кодек или нет, а если выключена, кодек будет загружен и установлен без выдачи сообщения.
+nocodecdownload_title=Запретить автоматическое скачивание кодеков
+nocodecdownload_info=Если при проигрывании файла Media Player не нашел кодека нужного для обработки открытого файла то программа автоматически пытается скачать нужный кодек из интернета. Для того чтобы запретить автоматическое скачивание включите данный параметр.
+SendUserGUID_title=Посылать GUID Media Player в Microsoft
+SendUserGUID_info=По умолчанию Media Player 7 и выше атоматически отсылает по интернету WMP GUID (global unique identifier) на сайт Microsoft и других Сontent providers. Из соображений безопасности эту функцию лучше отключить.
+butt_title=Запустить Media player
+restrictions=Перезапустите Windows Media Player для вступления изменений в силу.
+
+[russian_subjects]
+0=Программы
+1=Мультимедиа
+
+[WMP_title]
+Type=Edit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\WindowsMediaPlayer
+ValName=TitleBar
+Default=
+
+[dvd]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\MediaPlayer\Player\Settings
+ValName=EnableDVDUI
+valtype=REG_SZ
+ValTrue=Yes
+ValFalse=No
+CaseSensitivity=0
+Default=0
+recommended=1
+
+[lockskin]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\WindowsMediaPlayer
+ValName=SetAndLockSkin
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[defskin]
+Type=Edit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\WindowsMediaPlayer
+ValName=DefaultSkin
+dialogbutton=open_file
+dialogfiltr=Windows Media Player skin files *.wmz|*.wmz
+Default=
+
+[MediumHighRate]
+Type=SpinEdit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\MediaPlayer\Settings\MP3Encoding
+ValName=MediumHighRate
+valtype=reg_sz
+recommended=192
+default=160
+
+[MediumRate]
+Type=SpinEdit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\MediaPlayer\Settings\MP3Encoding
+ValName=MediumRate
+valtype=reg_sz
+recommended=128
+default=96
+
+[LowRate]
+Type=SpinEdit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\MediaPlayer\Settings\MP3Encoding
+ValName=LowRate
+valtype=reg_sz
+recommended=96
+scale=0.001
+default=0
+
+[HighRate]
+Type=SpinEdit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\MediaPlayer\Settings\MP3Encoding
+ValName=HighRate
+valtype=reg_sz
+recommended=320
+scale=0.001
+default=0
+
+[hidenetpage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Policies\Microsoft\WindowsMediaPlayer
+ValName=HideNetworkTab
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[disautoupd]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Policies\Microsoft\WindowsMediaPlayer
+ValName=DisableAutoUpdate
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+recommended=1
+
+[disautoupd2]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\MediaPlayer
+ValName=EnableAutoUpgrade
+valtype=REG_SZ
+Valtrue=No
+valfalse=Yes
+Default=0
+recommended=1
+
+[l_1]
+type=label
+
+[codecprompt]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\SOFTWARE\Microsoft\MediaPlayer\Preferences
+ValName=UpgradeCodecPrompt
+valtype=REG_dword
+Valtrue=1
+valfalse=0
+Default=0
+recommended=1
+
+[nocodecdownload]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Policies\Microsoft\WindowsMediaPlayer
+ValName=NoCodecDownload
+valtype=REG_dword
+Valtrue=1
+valfalse=0
+Default=0
+recommended=1
+
+[SendUserGUID]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\SOFTWARE\Microsoft\MediaPlayer\Preferences
+ValName=SendUserGUID
+valtype=REG_binary
+Valtrue=1
+valfalse=0
+Default=1
+recommended=0
+
+[butt]
+type=button
+run={program files}\Windows Media Player\wmplayer.exe

@@ -1,0 +1,37 @@
+[main]
+version=1.0
+date=09.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=preview
+Languages=english,russian 
+
+[english]
+name=Show AVI Preview in Explorer
+preview_title=Show AVI Preview in Explorer
+preview_info=Windows is able to display preview of a movie file (*.AVI) when you are using the Explorer with Web view. When you highlight an AVI file, Windows will display the Windows Media Control Panel on the left where you can play, stop, pause etc. the currently selected file. It's a very good feature if you are using mostly short movies (max 10 Minutes) since it takes only a few seconds to update that preview. However, if you mostly have huge movie files, for example those 740 MB DivX files, this preview can crash your Explorer. First, it takes at about two minutes until the preview is visible for such a huge file. While this happens, the Explorer window is locked and appears as "Not responding". Secondly, this preview can prevent you from deleting those movie files since they are locked by the preview and thus the delete command will fail with the message "Unable to delete, file is locked". If you do not need the preview of movie files (*.AVI) you might simply disable this function here. You can of course still double-click the file and view the movie file in the player of your choice.
+Restrictions=You may need to restart Explorer.
+
+[english_subjects]
+0=System\Explorer
+
+[Russian]
+name=Автоматическое проигрывание видео файлов
+preview_title=Автоматически проигрывать видео файл при выборе в проводнике
+preview_info=Проводник Windows позволяет отображать эскизы видео файлов (*.AVI), когда установлен Вид - как Web-страница. А также при выборе видео файла слева отображается медиа панель, с помощью которой вы можете проиграть файл, остановить, сделать паузу и т.д. Это очень удобно для маленьких видео файлов (меньше 10 МИНУТ), но когда размер видео файлов большой (например фильм размером 740 Мб DivX) то этот предварительный просмотр может привести к замедлению работы с файлами (например если вы хотите удалить файл и выделили его, то проводник сначала пытается создать эскиз для файла). Если вы не хотите чтобы при выделении видео файла он начинал проигрываться то выключите данную опцию.
+Restrictions=Возможна потребуется перезапуск Проводника.
+
+[Russian_subjects]
+0=Система\Проводник
+
+[preview]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Classes\CLSID\{87D62D94-71B3-4b9a-9489-5FE6850DC73E}\InProcServer32
+ValName=
+valtype=REG_EXPAND_SZ
+Valtrue=%SystemRoot%\System32\shmedia.dll
+valfalse=
+Default=1
+CaseSensitivity=0
+recommended=0

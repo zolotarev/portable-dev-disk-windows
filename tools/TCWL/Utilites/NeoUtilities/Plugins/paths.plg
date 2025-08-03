@@ -1,0 +1,205 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=sourcepath,bootdir,windir,sysdir,progdir,commondir,fonts,mydoc,mypic,mymusic,desktop,history,progs,startmenu,startup,recent,sendto,favor
+languages=english,russian 
+flags=
+
+[english]
+name=System Paths
+sourcepath_title=Location of Windows Installation Files
+bootdir_title=Boot directory
+windir_title=Windows directory
+sysdir_title=System directory
+progdir_title=Program Files directory
+commondir_title=Common Files directory
+mydoc_title=My Documents directory
+desktop_title=DeskTop directory
+fonts_title=Fonts directory
+history_title=History directory
+progs_title=Start Menu\Programs directory
+startmenu_title=Start Menu directory
+startup_title=Start Menu\Programs\Autorun directory
+recent_title=Recent directory
+sendto_title=Send To directory
+favor_title=Favorities directory
+mypic_title=My Pictures directory
+mymusic_title=My Music directory
+
+[english_subjects]
+0=System\File system
+1=Paths
+
+[russian]
+name=Системные папки
+sourcepath_title=Путь к дистрибутиву Windows
+bootdir_title=Директория загрузки системы
+windir_title=Директория Windows
+sysdir_title=Директория System32
+progdir_title=Директория Program Files
+commondir_title=Директория Common Files
+mydoc_title=Директория Мои документы
+desktop_title=Директория Рабочего стола
+fonts_title=Директория Шрифтов
+history_title=Директория Истории
+progs_title=Директория Главное меню\Программы
+startmenu_title=Директория Главное меню
+startup_title=Директория Главное меню\Программы\Автозагрузка
+recent_title=Директория Документы
+sendto_title=Директория Отправить...
+favor_title=Директория Избранное
+mypic_title=Директория Мои рисунки
+mymusic_title=Директория Моя музыка
+
+[russian_subjects]
+0=Система\Файловая система
+1=Пути, каталоги, папки
+
+[sourcepath]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Setup
+ValName=SourcePath
+dialogbutton=open_folder
+
+[bootdir]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Setup
+ValName=BootDir
+dialogbutton=open_folder
+
+[windir]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Setup
+ValName=WinDir
+dialogbutton=open_folder
+
+[sysdir]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Setup
+ValName=SysDir
+dialogbutton=open_folder
+
+[progdir]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+ValName=ProgramFilesDir
+dialogbutton=open_folder
+
+[commondir]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+ValName=CommonFilesDir
+dialogbutton=open_folder
+
+[mydoc]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=Personal
+dialogbutton=open_folder
+
+[desktop]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=Desktop
+dialogbutton=open_folder
+
+[fonts]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+ValName=Fonts
+dialogbutton=open_folder
+
+[history]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=History
+dialogbutton=open_folder
+valtype=reg_expand_sz
+
+[progs]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=Programs
+dialogbutton=open_folder
+valtype=reg_expand_sz
+
+[startmenu]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=Start Menu
+dialogbutton=open_folder
+valtype=reg_expand_sz
+
+[startup]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=Startup
+dialogbutton=open_folder
+valtype=reg_expand_sz
+
+[recent]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=Recent
+dialogbutton=open_folder
+valtype=reg_expand_sz
+
+[sendto]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=SendTo
+dialogbutton=open_folder
+valtype=reg_expand_sz
+
+[favor]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=Favorites
+dialogbutton=open_folder
+valtype=reg_expand_sz
+
+[mypic]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=My Pictures
+dialogbutton=open_folder
+valtype=reg_expand_sz
+
+[mymusic]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypathallusers=\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+ValName=My Music
+dialogbutton=open_folder
+valtype=reg_expand_sz
+

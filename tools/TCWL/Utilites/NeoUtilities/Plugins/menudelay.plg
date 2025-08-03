@@ -1,0 +1,35 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=delay
+languages=english,russian 
+flags=
+
+[english]
+name=Delay
+delay_title=Menu Show Delay
+delay_info=Windows normally delays menus before they are displayed. For regular users this delay can become annoying, with this setting you to change the delay time or remove it altogether. Enter 65535 for popup menu after click.
+
+[english_subjects]
+0=System\Start Menu
+1=System SpeedUp
+
+[russian]
+name=Задержка
+delay_title=Задержка показа меню
+delay_info=Этот параметр управляет задержкой отображения меню на рабочем столе, для увеличения быстродействия меню попробуйте уменьшить это значение до 0. Введите 65535 для выпадения меню по клику. По умолчанию он равен "400". Значение "0" соответствует наиболее быстрому реагированию на движение мыши. В Windows 95 значение параметра можно изменять в диапазоне от 1 до 10. В последующих версиях Windows данный параметр можно менять от "0" до "32767" и от "-32768" до "-2".
+
+[russian_subjects]
+0=Система\Меню "Пуск"
+1=Ускорение работы системы
+
+[delay]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+valtype=reg_sz
+ValName=MenuShowDelay
+Default=400
+Recommended=0

@@ -1,0 +1,51 @@
+[main]
+plugintype=ini
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+inifilename=system.ini
+objects=backcolor,textcolor
+Languages=english,russian 
+
+[English]
+name=Blue Screen of Death - Colors
+info=This plug-in allows you to change the color of the background displayed on BSOD [Blue Screen of Death] error messages in Windows 9x/Me computers. The default colors are "Blue" for background and "Bright White" for text color.
+backcolor_title=Back Color
+backcolor_items=Black,Blue,Green,Cyan,Red,Magenta,Yellow/Brown,White,Gray,Bright Blue,Bright Green,Bright Cyan,Bright Red,Bright Magenta,Bright Yellow,Bright White
+textcolor_title=Text color
+textcolor_items=Black,Blue,Green,Cyan,Red,Magenta,Yellow/Brown,White,Gray,Bright Blue,Bright Green,Bright Cyan,Bright Red,Bright Magenta,Bright Yellow,Bright White
+Restrictions=Restart your computer.
+
+[English_subjects]
+0=System\Errors
+1=Colors
+
+[Russian]
+name=Синий Экран Смерти (BSOD) - Цвета
+info=Этот плагин позволит вам изменить цвета "Синего Экрана Смерти". По умолчанию цвет фона синий, цвет текста белый. Для того чтобы увидеть Синий экран смерти просто начните что-нибудь считывать с диска и до окончания считывания выньте диск из CD-ROM'а.
+backcolor_title=Цвет фона
+backcolor_items=Черный,Синий,Зеленый,Оранжевый,Красный,Малиновый,Желтый/Коричневый,Белый,Серый,Светло-синий,Светло-зеленый,Светло-оранжевый,Светло-красный,Светло-малиновый,Светло-желтый,Светло-белый
+textcolor_title=Цвет текста
+textcolor_items=Черный,Синий,Зеленый,Оранжевый,Красный,Малиновый,Желтый/Коричневый,Белый,Серый,Светло-синий,Светло-зеленый,Светло-оранжевый,Светло-красный,Светло-малиновый,Светло-желтый,Светло-белый
+Restrictions=Перезагрузите компьютер.
+
+[Russian_subjects]
+0=Система\Ошибки
+1=Цвета
+
+[backcolor]
+type=combobox
+section=386Enh
+ValName=MessageBackColor
+valtype=string
+valcase=0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F
+Default=1
+
+[textcolor]
+type=combobox
+section=386Enh
+ValName=MessageTextColor
+valtype=string
+valcase=0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F
+Default=15

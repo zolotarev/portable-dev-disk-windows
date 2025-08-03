@@ -1,0 +1,98 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=AutoReboot,restartshell,SendAlert,LogEvent,CrashDumpEnabled
+Languages=english,russian 
+
+[English]
+name=Control System Crash
+AutoReboot_title=Automatically Reboot After a Crash
+AutoReboot_info=This parameter controls whether Windows should automatically reboot after a crash or system failure.
+restartshell_title=Restart only the Shell Automatically
+restartshell_info=By default if the Windows user interface or one of its components fails, the interface is restarted automatically, the can be changed so that you must restart the interface by logging off and logging on again manually.
+LogEvent_title=Enable Windows Logs on System Crash
+LogEvent_info=This setting controls whether Windows logs a system crash to the event log, this will allow the exact time of the crash to be permanently recorded.
+SendAlert_title=Send Administrative Alerts of System Crashes
+SendAlert_info=This setting controls whether Windows should send an alert to the Administrator when a system crashes.
+CrashDumpEnabled_title=Create a System Crash Dump File
+CrashDumpEnabled_items=None,Complete memory dump,Kernel memory dump,Small memory dump (64KB)
+CrashDumpEnabled_info=This setting controls whether Windows creates a dump file of the computer memory when a system crashes.
+restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\Errors
+1=Security
+2=Troubleshooting
+
+[Russian]
+name=Контроль сбоев системы
+AutoReboot_title=Автоматическая перезагрузка при сбое системы
+AutoReboot_info=Чтобы принудительно заставить Windows перегрузиться после краха в системе включите этот параметр.
+restartshell_title=Автоматическая Перезагрузка только оболочки
+restartshell_info=По умолчанию при ошибках оболочки (Explorer) в Windows перезагружается вся операционнная система. Однако, существует возможность перезагружать только саму оболочку, тем самым не теряя данных, обрабатываемых другими приложениями. При включенном параметре - перезагружается только оболочка. При выключенном - перезагружается вся операционная система.
+LogEvent_title=Записывать событие в системный журнал при сбое системы
+LogEvent_info=Производит запись в журнал об ошибке системы, если компьютером пользуется несколько человек и вам интересно, когда произошло зависание компьютера, включите данную опцию, иначе имеет смысл её отключить.
+SendAlert_title=Отправлять административное оповещение 
+SendAlert_info=Оповещение администраторов системы при возникновении ошибки. Администраторам системы будет послано сообщение об ошибке.
+CrashDumpEnabled_title=Запись отладочной информации
+CrashDumpEnabled_items=Запись не ведется,Полный дамп памяти,Дамп памяти ядра,Малый дамп памяти (64КБ)
+CrashDumpEnabled_info=Данную опцию следует включать, если вы гений в двоичных кодах :) Для всех остальных рекомендуется отключить данную опцию, т.к. при непоправимой ошибке система может довольно долго записывать отладочную информацию и её размер может быть равен размеру оперативной памяти, в зависимости от выбранных деталей отчета. Примечание: при использовании Полного дампа памяти создание файла, равного размеру оперативной памяти.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[Russian_subjects]
+0=Система\Ошибки
+1=Безопасность
+2=Решение проблем
+
+[AutoReboot]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\CrashControl
+ValName=AutoReboot
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+recommended=0
+default=0
+
+[restartshell]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=AutoRestartShell
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+recommended=1
+default=1
+
+[LogEvent]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\CrashControl
+ValName=LogEvent
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+
+[SendAlert]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\CrashControl
+ValName=SendAlert
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+
+[CrashDumpEnabled]
+type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\CrashControl
+ValName=CrashDumpEnabled
+valtype=REG_DWORD
+valcase=0,1,2,3
+Default=3

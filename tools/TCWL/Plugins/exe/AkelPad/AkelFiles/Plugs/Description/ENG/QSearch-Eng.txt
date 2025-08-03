@@ -1,0 +1,178 @@
+---------------------------------------------------------------
+QSearch plugin for AkelPad 3.6.0+
+---------------------------------------------------------------
+
+This plugin is a small panel for "quick" text search.
+The plugin function (QSearch::QSearch) is assumed to be assigned 
+with a hot-key (for example, F7).
+
+QSearch dialog's keys:
+Enter, F3   - find next (down)
+Shift+Enter - find previous (up)
+Ctrl+Enter  - find from file's beginning
+Alt+Enter   - pick up selected text
+Esc         - close the dialog
+
+The plugin also contains two functions: SelFindNext and SelFindPrev -
+for quick searching for selected word/phrase below or above in the text 
+right in the editor window.
+The behaviour of these functions depends on general QSearch'es options 
+(in its popup menu or in the ini-file, see below).
+Furthermore, the functions QSearch::QSearch and QSearch::SelFindNext/Prev
+may search for different text (QSearch::QSearch - for text entered in the
+search field, and QSearch::SelFindNext/Prev - for text selected in the
+editor window).
+These functions are assumed to be assigned with hot-keys (for example,
+Ctrl+Alt+Right and Ctrl+Alt+Left).
+Example of usage: select a word in the editor window and call the function
+SelFindNext or SelFindPrev. As a result, the selection moves to next or
+previous word matching the initially selected word.
+
+
+Additional options (QSearch dialog's popup menu or file 
+"AkelFiles\Plugs\QSearch.ini"):
+
+1) "Search: On-the-fly mode"
+   srch_onthefly_mode = 1
+     The search is (re)started each time you press a key in the 
+     QSearch'es edit control.
+     When this option is enabled, srch_use_specialchars is disabled.
+   srch_onthefly_mode = 0
+     The search is started when Enter is pressed.
+
+2) "Search: Always from beginning"
+   srch_from_beginning = 0
+     The search will be continued from current file position when a 
+     searched text is changed.
+   srch_from_beginning = 1
+     The search will be continued from the beginning of current file.
+
+3) "Search: Use special characters ( \n, \t, * and ? )"
+   srch_use_specialchars = 1
+     The special characters can be used in the search.
+     When this option is enabled, srch_onthefly_mode is disabled.
+       \n - line feed
+       \t - tabulation
+       \\ - backslash ( '\' )
+       \* - asterisk  ( '*' )
+       \? - question mark ( '?' )
+       ?  - matches any single character ( e.g. 'b', '0', ' ', etc. )
+       *  - matches any 0 or more characters (i.e. any (sub)string)
+     Note: 
+       ? and * does not match line feeds, you must use \n obviously.
+   srch_use_specialchars = 0
+     Ordinary search, "as is".
+
+4) "Search: Pick up selected text"
+   srch_pickup_selection = 1
+     When QSearch is activated, its edit control picks up the text selected 
+     in AkelPad's editor window.
+   srch_pickup_selection = 0
+     When QSearch is activated, the text in its edit control is not changed.
+
+5) "Search: SelFind picks up selected text"
+   srch_selfind_pickup = 0
+     When SelFindNext or SelFindPrev is called, the text in QSearch'es
+     edit control is not changed.
+   srch_selfind_pickup = 1
+     When SelFindNext or SelFindPrev is called, the QSearch'es edit control
+     picks up the text selected in AkelPad's editor window.
+
+6) "Search: Stop at EOF (end of file)"
+   srch_stop_eof = 0
+     When the end of file is reached, the search is continued from 
+     the beginning of the file.
+   srch_stop_eof = 1
+     When the end of file is reached, the corresponding message is
+     shown.
+
+7) "Window: Docked top"
+   srch_wnd_dockedtop = 1
+     The QSearch'es window is docked to the top of AkelPad's client area.
+   srch_wnd_dockedtop = 0
+     The QSearch'es window is docked to the bottom of AkelPad's client area.
+
+8) "Window: Select all when focused"
+   edit_focus_selectall = 1 
+     Each time QSearch'es edit control becomes focused, all its text 
+     content becomes selected.
+   edit_focus_selectall = 0 
+     The text content becomes selected only when QSearch::QSearch is
+     called explicitly.
+
+9) "Window: Catch main F3"
+   catch_main_f3 = 1
+     When F3 (Shift+F3) is pressed in AkelPad's editor window, the QSearch
+     plugin continues searching if there was no previous call to AkelPad's
+     standard Find or Replace Dialog.
+   catch_main_f3 = 0
+     Standard AkelPad behaviour.
+
+10) "Window: Catch main Esc"
+   catch_main_esc = 1
+     When Esc key is pressed in AkelPad's editor window and the QSearch'es
+     window is visible, it becomes hidden.
+   catch_main_esc = 0
+     The QSearch'es window does not catch the Esc key; it is processed by
+     AkelPad (default behaviour).
+
+11) "Window: Hotkey closes the window"
+   hotkey_closes_wnd = 1
+     When you press the plugin hot-key in QSearch'es window, the window 
+     is closed (becomes hidden - the same as when Esc is pressed).
+   hotkey_closes_wnd = 0
+     When you press the plugin hot-key in QSearch'es window, the AkelPad's
+     editor window becomes focused.
+
+12) dock_rect_disabled = 1
+     If this option is manually set to 1, the docked window's coordinates
+     will not be saved.
+
+13) color_notfound = FFE0E000
+     Background colour to be set when the searched text is not found.
+     This colour is specified in a form of "RRGGBB00", where RR, GG and BB
+     are hex values of red, green and blue colours (from 00 to FF).
+
+
+--------
+History:
+--------
+v.1.7 (October 2008)
+ + fixed: continued searching in MDI mode with hidden QSearch panel
+
+v.1.6 (August 2008)
+ + new option: srch_selfind_pickup
+
+v.1.5 (July 2008)
+ * for AkelPad 3.6.0+
+
+v.1.4 (June 2008)
+ * for AkelPad 3.5.5+
+ + new functions: SelFindNext, SelFindPrev
+
+v.1.3 (May 2008)
+ * for AkelPad 3.5.5+
+ + catches F3 (Find next/previous) from AkelPad's main window
+ + small improvements
+
+v.1.2 (April 2008)
+ * for AkelPad 3.5.5+
+ + built-in Russian and Ukrainian interface languages
+ + additional options and features
+
+v.1.1 (March 2008)
+ * for AkelPad 3.5.3+
+ + now the plugin's window is docked
+ + small improvements
+ + additional options
+
+v.1.0 (September 2007)
+ * initial version
+ * for AkelPad 3.3.x/3.4.x
+
+
+The author expresses his thanks to Aleksander Shengalts 
+aka Instructor for the AkelPad text editor  ;-)
+-----------------------------------------------------------
+(C) Sep 2007 - Oct 2008, Vitaliy Dovgan aka DV
+          dvv81 <at> ukr <dot> net

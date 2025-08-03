@@ -1,0 +1,64 @@
+[MENU_MAIN]
+File=File
+Command=Command
+
+[MENU_FILE]
+Tools=Tools
+Config=Config
+Restart=Restart
+Exit=Exit
+
+[MENU_COMMAND]
+Refresh=Refresh
+Expand=Expand
+Collapse=Collapse
+Ip_address=IP-address
+Shares=Shares...
+
+[MENU_HELP]
+Help=Help...
+Register=Register NetLook...
+About=About NetLook...
+
+[MENU_POPUP]
+Message=Message...
+
+[MENU_TRAY]
+Hide=Hide
+Show=Show
+Exit=Exit
+
+[MESSAGE_DLG]
+Send=Send
+Close=Close
+History=History
+Sound=Sound
+
+[SHARES_DLG]
+Caption=Shares
+
+[ABOUT_DLG]
+Caption=About NetLook
+
+[REGISTER_DLG]
+Caption=Register NetLook
+YourName=Your Name:
+Buy=Buy NetLook
+BuyLink=http://www.kurbetsoft.com/en/netlook.php?f=buy
+Code=Code:
+
+[LIST]
+Network=NETWORK
+Unknown=[unknown]
+
+[ERROR]
+Crc=CRC Error
+Network=Network Error
+
+[OTHER]
+HelpFile=english.chm
+Ok=OK
+Cancel=Cancel
+Notify=%s Days remain in evaluation period.
+NumberOfComputers=Number of computers
+NumberOfThreads=Number of threads

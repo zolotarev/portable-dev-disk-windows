@@ -1,0 +1,16 @@
+[Main]
+Name=Песочная
+[Form]
+Form=$00b6eafe
+TopBorderEnd=$00b6eafe
+TopBorderStart=$004c9fbf
+BottomBorderStart=$00b6eafe
+BottomBorderEnd=$004c9fbf
+Picture=$00273f53
+Display=$00bdffff
+DisplayFont=$00000000
+Menus=$00bdffff
+[AllButtons]
+Start=$00b9edff
+End=$0080c0d9
+NonActive=$00bdffff

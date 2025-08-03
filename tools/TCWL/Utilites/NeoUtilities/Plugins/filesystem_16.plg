@@ -1,0 +1,41 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=bit
+Languages=english,russian 
+
+[English]
+name=Control the Default Virtual Machine Option
+bit_title=Running each 16bit application in a separate virtual machine (VDM)
+bit_info=When starting a 16bit application you have the option of running each in a separate virtual machine (VDM). With this setting you can change the default value. Having a separate virtual machine, has the advantage that if the applications crashes only that one application is affected, on the down side it takes more system resources. 
+Restrictions=Restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=Troubleshooting
+2=Console and DOS apps
+
+[Russian]
+name=Запуск 16-битных программ
+bit_title=Пускать 16-битные программы в отдельном адресном пространстве
+bit_info=При запуске 16-битных программ вы можете выбрать запуск приложения в отдельном адресном пространстве. Включение этого параметра позволит автоматически запускать все 16-битные программы в отдельном адресном пространстве (на отдельной виртуальной машине) автоматически. При крахе одного процесса, работа других не нарушится. Включение данной опции потребует больше памяти под 16-битные программы.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Решение проблем
+2=DOS, Консоль
+
+[bit]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\WOW
+ValName=DefaultSeparateVDM
+valtype=REG_SZ
+valtrue=Yes
+valfalse=No
+CaseSensitivity=0
+default=0
+recommended=1

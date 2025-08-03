@@ -1,0 +1,27 @@
+*****************************************************************
+***              AutoComplete AkelPad plugin v1.8             ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Auto-completion is a time-saving feature. Plugin changes a short
+abbreviation into a text block. For example, if you type "for",
+while editing C++ file and call the plugin, "for" will expand
+to the following string:
+for (; ; )
+{
+}
+
+
+*** Functions ***
+
+AutoComplete::Main
+Main plugin function.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

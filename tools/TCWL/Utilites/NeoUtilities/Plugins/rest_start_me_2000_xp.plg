@@ -1,0 +1,123 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=ME,2000,XP,2003
+objects=recentnum,hidelogoff,remhelp,remnetconnect,remmydoc,remmypic,remmymus
+Languages=english,russian 
+
+[english]
+name=Start Menu Restrictions ME,2000,XP
+info=Start Menu Restrictions ME,2000,XP
+recentnum_title=Number of Recent Documents to Display
+recentnum_info=This setting is used to specify the number of documents and files that are kept in the recent documents section of the Start menu.
+hidelogoff_title=Restrict the Start Menu Log Off Option
+hidelogoff_info=This restriction removes the ability for a user to enable the "Log Off..." option on the Start Menu.
+remhelp_title=Remove the Help Option from the Start Menu
+remhelp_info=This restriction removes the Help option from the Start Menu.
+remnetconnect_title=Remove Network Connections from the Start Menu
+remnetconnect_info=This tweak allows you to hide the Network and Dial-up Connections option on the Start Menu.
+remmydoc_title=Remove My Documents from the Start Menu
+remmydoc_info=This restriction removes My Documents which is shown under the Documents folder on the Start Menu.
+remmypic_title=Remove My Pictures from the Start Menu
+remmypic_info=This restriction removes My Pictures from the Documents folder on the Start Menu.
+remmymus_title=Remove My Music from the Start Menu
+remmymus_info=This restriction removes My Music from the Documents folder on the Start Menu.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\Start Menu
+1=Restrictions
+
+[Russian]
+name=Запреты Меню "Пуск" ME,2000,XP
+info=Запреты Меню "Пуск" ME,2000,XP
+recentnum_title=Кол-во запоминаемых документов
+recentnum_info=Windows помнит список из 15 последних открытых документов, доступ к которому можно получить через Пуск-Документы. Вы можете изменить это значение по умолчанию.
+hidelogoff_title=Скрыть пункт "Отображать команду "Завершение сеанса"  
+hidelogoff_info=Скрывает пункт "Отображать команду "Завершение сеанса" из Параметры меню "Пуск" и панели задач (Пуск-Настройка-Панель задач и меню "Пуск"-Дополнительно).
+remhelp_title=Удалить пункт Справка из меню "Пуск"
+remhelp_info=После перезагрузки пункт Справка исчезнет из меню кнопки Пуск.
+remnetconnect_title=Удалить пункт Сетевые соединения из меню "Пуск"
+remnetconnect_info=Удаляет пункт Сетевые соединения из меню "Пуск".
+remmydoc_title=Удалить пункт Мои документы из меню "Пуск"
+remmydoc_info=Удаляет пункт Мои документы из меню "Пуск".
+remmypic_title=Удалить пункт Мои рисунки из меню "Пуск".
+remmypic_info=Удаляет пункт Мои рисунки из меню "Пуск".
+remmymus_title=Удалить пункт Моя музыка из меню "Пуск".
+remmymus_info=Удаляет пункт Моя музыка из меню "Пуск".
+Restrictions=Возможно нужно будет перезагрузить Windows для всупления изменений в силу.
+
+[Russian_subjects]
+0=Система\Меню "Пуск"
+1=Запреты
+
+[recentnum]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=MaxRecentDocs
+valtype=REG_DWORD
+Default=15
+recommended=20
+
+[hidelogoff]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=StartMenuLogoff
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[remhelp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoSMHelp
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[remnetconnect]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoNetworkConnections
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[remmydoc]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoSMMyDocs
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[remmypic]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoSMMyPictures
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[remmymus]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoStartMenuMyMusic
+valtype=REG_DWORD
+ValTrue=1
+Default=0

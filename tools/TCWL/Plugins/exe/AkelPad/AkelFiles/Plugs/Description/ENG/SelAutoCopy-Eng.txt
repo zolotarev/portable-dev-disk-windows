@@ -1,0 +1,24 @@
+*****************************************************************
+***             SelAutoCopy AkelPad plugin v2.5               ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Automatic copy selection.
+
+
+*** Functions ***
+
+SelAutoCopy::Main
+Main function for start and stop plugin.
+
+SelAutoCopy::Paste
+Paste text that was copied outside the plugin.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

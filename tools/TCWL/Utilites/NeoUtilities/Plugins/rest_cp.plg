@@ -1,0 +1,42 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=hidecp
+flags=
+Languages=english,russian 
+
+[english]
+name=Hide Control Panel on Start Menu
+info=This setting allows you to hide the Control Panel options from the Start Menu.
+hidecp_title=Hide Control Panel on Start Menu
+hidecp_info=This setting allows you to hide the Control Panel options from the Start Menu.
+Restrictions=Needs restart Explorer
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+2=Start Menu
+
+[Russian]
+name=Спрятать Панель Управления в меню "Пуск"
+info=Этот параметр скрывает Панель Управления в меню "Пуск".
+hidecp_title=Спрятать Панель Управления в меню "Пуск"
+hidecp_info=Этот параметр скрывает Панель Управления в меню "Пуск", и запрещает пункт "Свойства" в контекстном меню "Мой компьютер".
+Restrictions=Требуется перезагрузить Explorer
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+2=Меню "Пуск"
+
+[hidecp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoControlPanel
+valtype=REG_DWORD
+ValTrue=1
+Default=0

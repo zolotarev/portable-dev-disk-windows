@@ -1,0 +1,184 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=netshare,bmpicon,dllicon,cplicon,aniicon,curicon,drvicon,iclicon,ilicon,nilicon,ocxicon,scricon,vbxicon,Display
+flags=
+Languages=english,russian 
+
+[english]
+name=Icons of files
+info=
+bmpicon_title=Automatically View Thumbnails of Bitmap Files
+bmpicon_info=Makes Explorer show a thumbnail version of bitmaps files in the current folder rather than the generic icon ordinarily used. This is a great way to preview .BMP files without having to open them first.
+dllicon_title=Display dll files as first find icon
+cplicon_title=Display cpl files as Applets in Control Panel
+netshare_title=Show the Hand Icon for Shared Resources
+netshare_info=Normally when you share a local resource on the network a hand icon is placed under the item to show it is shared. With this tweak you can remove the icon.
+aniicon_title=Display *.ani files as icon
+curicon_title=Display *.cur files as icon
+drvicon_title=Display *.drv files as icon
+iclicon_title=Display *.icl files as icon
+ilicon_title=Display *.il files as icon
+nilicon_title=Display *.nil files as icon
+ocxicon_title=Display *.ocx files as icon
+scricon_title=Display *.scr files as icon
+vbxicon_title=Display *.vbx files as icon
+display_title=Explorer
+
+[english_subjects]
+0=System\Explorer
+1=Icons
+
+[Russian]
+name=Иконки файлов
+info=Этот плагин позволит вам настроить отображение файлов в проводнике и других файловых менеджерах (например Total Commander). Замечание: все параметры данного плагина будут работать если файловые ассоциации по умолчанию на файлы соответствующего типа не были изменены какими либо программами (например: ACDSee, Irfan View и т.д.)
+bmpicon_title=Показывать иконки bmp в виде содержимого файлов
+bmpicon_info=Эта установка будет заставлять проводник показывать нам "эскиз" любых растровых файлов bmp, которые находятся  в текущей папке, а не обычно используемый растровый значок. Теперь вы можете увидеть содержимое файлов не открывая их для просмотра.
+dllicon_title=Показывать *.dll файлы в виде первой найденной иконки
+dllicon_info=Если этот параметр включен то dll файлы будут отображаться в виде первой найденной иконки в этом файле.
+cplicon_title=Показывать *.cpl файлы в виде иконки апплета
+cplicon_info=Если этот параметр включен то cpl файлы будут отображаться в том виде в котором соответствующие апплеты отображаются в Панели Управления.
+netshare_title=Показывать изображение руки на расшаренных ресурсах
+netshare_info=Если вы хотите убрать изображение ладошки с расшаренных ресурсов, то включите данный параметр.
+aniicon_title=Показывать *.ani файлы в виде иконок
+curicon_title=Показывать *.cur файлы в виде иконок
+drvicon_title=Показывать *.drv файлы в виде иконок
+iclicon_title=Показывать *.icl файлы в виде иконок
+ilicon_title=Показывать *.il файлы в виде иконок
+nilicon_title=Показывать *.nil файлы в виде иконок
+ocxicon_title=Показывать *.ocx файлы в виде иконок
+scricon_title=Показывать *.scr файлы в виде иконок
+vbxicon_title=Показывать *.vbx файлы в виде иконок
+display_title=Проводник
+
+[Russian_subjects]
+0=Система\Проводник
+1=Иконки
+
+[bmpicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\Paint.Picture\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[dllicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\dllfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[cplicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\cplfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[netshare]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\Network\SharingHandler
+ValName=
+valtype=REG_SZ
+valtrue=msshrui.dll
+valtrueNT=ntshrui.dll
+valtrue2000=ntshrui.dll
+valtrueXP=ntshrui.dll
+valtrue2003=ntshrui.dll
+Default=1
+
+[aniicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\anifile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[curicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\curfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[iclicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\iclfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[nilicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\nilfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[ilicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\ilfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[ocxicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\ocxfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[vbxicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\vbxfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[drvicon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\drvfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+[scricon]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\scrfile\DefaultIcon
+ValName=
+valtype=REG_SZ
+ValTrue=%1
+Default=0
+
+
+[Display]
+Type=button
+run=explorer.exe

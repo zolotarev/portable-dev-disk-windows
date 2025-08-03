@@ -1,0 +1,39 @@
+[main]
+version=1.0
+date=10.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=InfoTip
+Languages=english,russian 
+
+[english]
+name=Any File Attributes in ToolTip
+InfoTip_title=Enable Attributes visible in ToolTip
+InfoTip_info=If you point the mouse-cursor to a file and wait about two seconds, Windows is able to display a little yellow window (ToolTip) that shows some information about that file like Author, Path, Date etc. This way, you know what the file is about without open it. Sometimes, you want to know which attributes (Read-Only, System, Hidden and Archive) a file has set. Normally, you need to right-click the file and open the Properties window which shows you the current attributes. With this setting you can also make the Attributes of a file visible within this ToolTip as well. If you often check the attributes of a file, this will be a big timesaver since you do not right-click the file but instead just move your mouse cursor over the file in question. NOTE: This setting applies to "simple ToolTips" only. Some file types have their own ToolTip provider and thus the attributes will no be visible within the ToolTip.
+Restrictions=Restart explorer for changes take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Restrictions
+
+[Russian]
+name=Аттрибуты файлов во всплывающих подсказках
+InfoTip_title=Показывать аттрибуты файлов в подсказках
+InfoTip_info=Этот параметр позволит отображать аттрибуты файлов во всплывающих подсказках, при наведении на файл в проводнике. Примечание: этот параметр не действует на различные системные элементы и файлы, для которых назначен свой вид подсказок.
+Restrictions=Возможна потребуется перезагрузка Explorer'а.
+
+[Russian_subjects]
+0=Система\Проводник
+1=Запреты
+
+[InfoTip]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\*
+ValName=InfoTip
+valtype=REG_SZ
+ValTrue=prop:Attributes;Type;DocAuthor;DocTitle;DocSubject;DocComments;Write;Size
+valfalse=prop:Type;DocAuthor;DocTitle;DocSubject;DocComments;Write;Size
+Default=0
+recommended=1
+CaseSensitivity=0

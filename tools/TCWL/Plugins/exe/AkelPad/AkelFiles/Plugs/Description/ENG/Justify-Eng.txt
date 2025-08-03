@@ -1,0 +1,22 @@
+*****************************************************************
+***                Justify AkelPad plugin v1.5                ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Justifies lines in word wrap mode.
+
+
+*** Functions ***
+
+Justify::Main
+Main function.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 with RichEdit 3.0 or higher
+AkelPad 4.x.x isn't supported

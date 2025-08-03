@@ -1,0 +1,96 @@
+[main]
+version=2.2
+date=30.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=nonetworkcpl,NoIDPage,NoCtrlPage,NoSharing,net,cp
+Languages=english,russian 
+
+[english]
+name=Network
+info=Network Properties Restrictions
+NoIDPage_title=Hide Network Identification Page
+NoIDPage_info=The Network Identification page include options to set the Computer Name, Workgroup and Description, enabling this option disables access to the Network ID page.
+NoCtrlPage_title=Hide Network Access Control Page
+NoCtrlPage_info=The Access Control Page, defines whether the computer support User-Level access or Share-Level access, enabling this option removes access to the Access Control Page.
+NoSharing_title=Hide the File and Printer Sharing Controls
+NoSharing_info=Enabling this options hides the file and printer sharing controls, stopping users from disabling or creating new file or printer shares.
+nonetworkcpl_title=Disable Network Control Panel
+nonetworkcpl_info=Enabling this option disables access to the Network Control Panel icon.
+net_title=Network
+cp_title=Control Panel
+
+
+[Russian]
+name=Сеть
+info=Ограничение свойств сети
+NoIDPage_title=Скрыть вкладку "Идентификация"
+NoIDPage_info=Вкладка "Идентификация" включает параметры, с помощью которых можно установить имя компьютера, рабочей группы, и описание компьютера. Включение этого параметра отключает доступ к вкладке "Идентификация".
+NoCtrlPage_title=Скрыть вкладку "Управление доступом"
+NoCtrlPage_info=Вкладка "Управление доступом" определяет, поддерживает ли компьютер доступ на уровне пользователя или доступ на общем уровне. Включение этого параметра удаляет вкладку "Управление доступом".
+NoSharing_title=Скрыть диалоговое окно "Управления совместным использованием файлов и принтеров"
+NoSharing_info=Включение этого параметра скрывает диалоговое окно управления совместным использованием файлов и принтеров, не позволяя пользователям управлять созданием новых совместных файлов или принтеров.
+nonetworkcpl_title=Отключение доступа к сети в Панели управления
+nonetworkcpl_info=Этот параметр отключает доступ к значку "Сеть" в Панели управления.
+net_title=Настройки Сети
+cp_title=Панель Управления
+
+
+[NoIDPage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoNetSetupIDPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoCtrlPage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoNetSetupSecurityPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoSharing]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoFileSharingControl
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[Nonetworkcpl]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoNetSetup
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+dbllist=NoSharing,NoCtrlPage,NoIDPage
+dblvalue=1
+
+[net]
+Type=button
+run=control.exe netcpl.cpl
+
+[cp]
+Type=button
+run=control.exe
+
+[russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+2=Сеть
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+2=Network

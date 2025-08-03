@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=ErrorMode
+Languages=english,russian 
+
+[English]
+name=Control the Display of Popup Error Messages
+ErrorMode_title=Display of Popup Error Messages 
+ErrorMode_items=All errors appear in popups (Default),System errors disabled - application errors still using popups,Neither system or application errors use popups
+ErrorMode_info=This tweak is used to control which error messages are displayed as popups, and also allows you disable the use of popup error dialog boxes entirely.
+restrictions=Note: This setting does not affect error logging, any errors will still be logged as normal.
+
+[English_subjects]
+0=System\Errors
+1=Troubleshooting
+
+[Russian]
+name=Сообщения об ошибках
+ErrorMode_title=Показ ошибок
+ErrorMode_items=Показывать все ошибки (По умолчанию),Только ошибки приложений - системные отключены,Отключить все сообщения об ошибках
+ErrorMode_info=Данный параметр задает, какие сообщения об ошибках будут выводиться на экран. Этот параметр не отключает запись в лог файлы отчета об ошибках.
+
+[Russian_subjects]
+0=Система\Ошибки
+1=Решение проблем
+
+[ErrorMode]
+type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Windows
+ValName=ErrorMode
+valtype=REG_DWORD
+valcase=0,1,2
+Default=0
+recommended=0

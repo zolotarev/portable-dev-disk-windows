@@ -1,0 +1,37 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=LogonPrompt
+languages=english,russian 
+flags=
+
+[english]
+name=Change the Message Shown on the Logon Box
+LogonPrompt_title=Message text
+LogonPrompt_info=You can personalize (or legalize) the message displayed on the logon box above the user name and password. Default message is: 'Enter a user name and password that is valid for this system.' This feature can be used in conjunction with the Legal Notice Dialog Box Before Logon tweak.
+Restriction=
+
+[english_subjects]
+0=System\Login
+1=Names, titles, descriptions
+2=Dialogs
+
+[russian]
+name=Изменение сообщения в окне входа в систему
+LogonPrompt_title=Текст сообщения
+LogonPrompt_info=Здесь вы можете ввести текст который будет отображаться в окне ввода пароля на вход в Windows.
+Restriction=
+
+[russian_subjects]
+0=Система\Логин
+1=Названия, надписи, описания
+2=Диалоги
+
+[LogonPrompt]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=LogonPrompt
+default=

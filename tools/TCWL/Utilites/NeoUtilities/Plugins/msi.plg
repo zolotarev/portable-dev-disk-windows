@@ -1,0 +1,60 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=dismsi,dismedia,butt
+languages=english,russian
+
+[english]
+name=Windows Installer (*.msi)
+dismsi_title=Run *.msi files
+dismsi_items=Always,Only Admins,Never
+dismsi_info=This restriction allows you to prevent users from adding and removing software applications with Windows Installer.
+dismedia_title=Disable run *.msi files from media sources
+dismedia_info=If the DisableMedia policy is enabled, users and administrators running a maintenance installation of one product are prevented from using the Browse Dialog to browse media sources, such as CD-ROM, for the sources of other installable products. Browsing for other products is prevented regardless of whether the installation is with elevated privileges. It is still possible for the user to reinstall the product from media if the user has a correctly labeled media source.
+butt_title=MSI Installer version
+Restrictions=
+
+
+[english_subjects]
+0=Programs
+1=Restrictions
+
+[russian]
+name=Windows Installer (*.msi)
+dismsi_title=Запускать файлы *.msi
+dismsi_items=Всегда,Только Администраторы,Никогда
+dismsi_info=Майкрософт разработала новый формат для установки программ - Windows Installer (msi-файлы). Существует возможность контроля над этим форматом. 0 - по умолчанию, 1 - только адмистраторы системы могут запустить Windows Installer, 2 - запрет на запуск Windows Installer.
+dismedia_title=Запретить запуск msi-файлов со сменных носителей
+dismedia_info=Если параметр включен то запрещается запуск msi-файлов со сменных носителей (CD-ROM, флоппи-диск, DVD и т.д.)
+butt_title=Версия MSI Installer
+Restrictions=
+
+[russian_subjects]
+0=Программы
+1=Запреты
+
+[dismsi]
+Type=Combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Windows\Installer
+valname=DisableMSI
+valtype=REG_DWORD
+valcase=0,1,2
+Default=0
+recommended=1
+
+[dismedia]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Policies\Microsoft\Windows\Installer
+valname=DisableMedia
+valtype=REG_DWORD
+valtrue=1
+Default=0
+recommended=0
+
+[butt]
+type=button
+run={sysdir}\msiexec.exe

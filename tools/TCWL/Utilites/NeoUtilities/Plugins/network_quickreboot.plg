@@ -1,0 +1,38 @@
+[main]
+version=2.2
+date=29.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000
+objects=quickreboot
+flags=
+Languages=english,russian 
+
+[English]
+name=Quick Reboot <Shift>+<Ctrl>+<Alt>+<Delete>
+quickreboot_title=Enabled Quick Reboot <Shift>+<Ctrl>+<Alt>+<Delete>
+quickreboot_info=
+Restriction=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\Login
+1=Dialogs
+
+[Russian]
+name=Быстрая перезагрузка по <Shift>+<Ctrl>+<Alt>+<Delete>
+quickreboot_title=Включить перезагрузку по <Shift>+<Ctrl>+<Alt>+<Delete>
+quickreboot_info=Включив этот параметр вы получите возможность выполнять быструю перезагрузку системы нажатием <Shift>+<Ctrl>+<Alt>+<Delete>. В Event Log при этом появляется запись: Event ID - 6008 The previous system shutdown at <time> on <date> was unexpected.
+restrictions=Перезагрузите систему для получения эффекта.
+
+[Russian_subjects]
+0=Система\Логин
+1=Диалоги
+
+[quickreboot]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=EnableQuickReboot
+ValType=Reg_sz
+valtrue=1
+Default=0
+recommended=1

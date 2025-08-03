@@ -1,0 +1,123 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=caption,BackBitmap,BackBitmapIE5,startpage,searchpage,searchsite,updatetext,seditor,classicsearch
+languages=english,russian 
+
+[english]
+name=Internet Explorer settings
+caption_title=Internet Explorer Window Title
+caption_info=This setting allows you to customize Internet Explorer by using your own window title. For example you could rename IE to 'My Browser' or anything else you like! Note: Clear the value of edit to change the title back to the default.
+updatetext_title=Change Windows Update Text in Internet Explorer
+updatetext_info=This tweak allows you to rename or remove the "Windows Update" menu item by entering a custom text value. Note: Leaving the value blank will remove it from the menu.
+BackBitmap_title=Background Bitmap of Internet Explorer Toolbar 
+BackBitmap_info=Want to have you own bitmap shown on the Internet Explorer toolbar? It's simple with this registry setting. Note: To remove an existing background image, simply delete these values and IE will use the default setting.
+BackBitmapIE5_title=Background Bitmap of Internet Explorer 5.0+ Toolbar
+startpage_title=Start page
+searchpage_title=Default Search page
+searchsite_title=Default Search system
+seditor_title=Alter Source HTML Editor
+classicsearch_title=Use Classic Search in Internet Explorer (Windows XP)
+classicsearch_info=This tweak allows you to disable the new Search Assistant and use the traditional search interface in Internet Explorer.
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=Programs\Internet Explorer
+1=Internet
+
+[russian]
+name=Настройки Internet Explorer
+caption_title=Заголовок окна Internet Explorer
+caption_info=Вы можете изменить текст заголовока окна Internet Explorer на свой. Для возвращения к стандартному тексту заголовка просто очистите поле ввода.
+updatetext_title=Изменение пункта меню "Windows Update"
+updatetext_info=В меню Сервис присутствует строка Windows Update. Вы можете изменить данную строку на свою. Если вы будете использовать пустую строку, то данный пункт будет отсутствовать вообще.
+BackBitmap_title=Фон в панели инструментов в Internet Explorer
+BackBitmap_info=Существует возможность установки своего фона для панели инструментов в Internet Explorer. полное имя BMP-файла с нужной картинкой - она и замостится мозаикой на панелях окон. Кстати, заодно замостится и панель инструментов Проводника. Для замены фона только в Проводнике, не затрагивая Internet Explorer смотрите параметр "Запреты проводника". Для удаления фона просто очистите данное поле ввода.
+BackBitmapIE5_title=Фон в панели инструментов в Internet Explorer 5.0 и выше
+startpage_title=Страница запуска
+startpage_info=Страница которая открывается по умолчанию при запуске IE
+searchpage_title=Страница поиска по умолчанию
+searchsite_title=Система поиска по умолчанию
+seditor_title=Альтернативный Редактор кода HTML
+seditor_info=Для просмотра HTML кода в Internet Explorer'е по умолчанию используется Notepad. Но здесь можно поставить свою программу. Укажите в данной поле путь к исполняемому файлу вашего редактора. Для того чтобы вернуть все назад просто оставьте пустым это поле.
+classicsearch_title=Использовать классический поиск в Internet Explorer (XP)
+classicsearch_info=По умолчанию используется ассистент(помощник) для поиска, т.к. он очень неудобед то включив этот параметр вы сможете использовать классический вид окна поиска в Internet Explorer.
+restrictions=Возможна потребуется перезагрузка оболочки.
+
+[russian_subjects]
+0=Программы\Internet Explorer
+1=Интернет
+
+[updatetext]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Policies\Microsoft\Internet Explorer
+ValName=Windows Update Menu Text
+default=
+
+[caption]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Main
+ValName=Window Title
+default=
+
+[BackBitmapIE5]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Toolbar
+ValName=BackBitmapIE5
+dialogbutton=open_picture
+dialogfiltr=Bitmap files *.bmp|*.bmp
+default=
+
+[BackBitmap]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Toolbar
+ValName=BackBitmap
+dialogbutton=open_picture
+dialogfiltr=Bitmap files *.bmp|*.bmp
+default=
+
+[startpage]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Main
+ValName=Start Page
+
+[searchpage]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Main
+ValName=Search Page
+
+[searchsite]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\SearchUrl
+ValName=
+default=
+
+[seditor]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Internet Explorer\View Source Editor\Editor Name
+ValName=
+dialogbutton=open_file
+dialogfiltr=ALL files *.*|*.*
+Delete_key_if_empty=1
+default=
+
+[classicsearch]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Main
+ValName=Use Search Asst
+valtype=reg_sz
+valtrue=no
+valfalse=yes
+default=0
+recommended=1

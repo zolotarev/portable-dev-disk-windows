@@ -1,0 +1,41 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=udma66
+languages=english,russian 
+flags=danger
+
+[english]
+name=UDMA66 mode
+udma66_title=Enable UDMA66 mode on the Intel motherboards
+udma66_info=By default UDMA66 mode is disabled. This parametr enabled this mode.
+Restrictions=Restart Windows to take effect.
+
+[russian]
+name=Режим UDMA66
+udma66_title=Включить режим UDMA66 на материнских платах Intel
+udma66_info=Включает режим UDMA66 на материнских платах, собранных на чипсетах Intel. В Windows 2000 и XP этот режим по умолчанию заблокирован. Примечание: прежде чем применить опцию, убедитесь, что ваше устройство поддерживает UDMA-66 и используется 80-pin кабель. Данная возможность не должна использоваться для UDMA-100, необходимо установить драйвера контролера IDE.
+
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[udma66]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Control\Class\{4D36E96A-E325-11CE-BFC1-08002BE10318}\0000
+ValName=EnableUDMA66
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+recommended=1
+
+[russian_subjects]
+0=Железо\Жесткий диск
+1=Решение проблем
+2=Ускорение работы системы
+
+[english_subjects]
+0=Hardware\Hard Drive
+1=Troubleshooting
+2=System SpeedUp

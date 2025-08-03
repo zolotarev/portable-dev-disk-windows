@@ -1,0 +1,35 @@
+[main]
+version=1.0
+date=09.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=disnewalg
+Languages=english,russian 
+
+[english]
+name=Change Sort Order in Windows Explorer
+disnewalg_title=Disable new file sorting algorithm
+disnewalg_info=Windows XP introduced a different ordering method when sorting numeric file listings in Windows Explorer. Instead of sorting character-by-character in the file name, any numeric string is now handled as a number. If you have folders whose name contains digits, the sort order is different in Microsoft Windows 2000 and Windows XP. In Windows 2000, the following file and folder names are sorted as shown: 4_01, 4_128, 401sp2, 5, 501sp2, 6. In Windows XP, the same files and folders are sorted as: 4_01, 4_128, 5, 6, 401sp2, 501sp2. Note: This tweak is available only with Windows XP Service Pack 1 or greater installed on the system.
+Restrictions=Restart Explorer for the changes to take effect.
+
+[english_subjects]
+0=System\Explorer
+
+[Russian]
+name=Алгоритм сортировки файлов в Проводнике
+disnewalg_title=Запретить новый алгоритм сортировки файлов в Проводнике
+disnewalg_info=В Windows XP реализован новый алгоритм сортировки файлов с числовыми данными в имени. При старом алгоритме сортировки следующие файлы расположились бы в следующем порядке: 4_01, 4_128, 401sp2, 5, 501sp2, 6. При новом алгоритме эти же файлы располагаются уже в другом порядке: 4_01, 4_128, 5, 6, 401sp2, 501sp2. Если вам не нравиться новый алгоритм сортировки то вы можете вернуться к старому алгоритму включив данный параметр. Примечание: данный параметр работает только при устаноленном Windows XP Service Pack 1 или выше.
+Restrictions=Возможна потребуется перезагрузка Explorer'а.
+
+[Russian_subjects]
+0=Система\Проводник
+
+[disnewalg]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoStrCmpLogical
+valtype=REG_DWORD
+Valtrue=1
+Default=0

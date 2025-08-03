@@ -1,0 +1,37 @@
+[main]
+version=2.2
+date=28.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=hddspace
+languages=english,russian 
+flags=
+
+[english]
+name=Hard Disk Free Space Warning
+hddspace_title=Disk Space in percent
+hddspace_info=By default Windows sends an administrative alert when the amount of free space remaining on a hard disk drive falls below 10 percent. This percentage can be configured using this setting. Enter the percentage of free disk space remaining before an alert is sent.
+Restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\File system
+1=Troubleshooting
+
+[russian]
+name=Порог при уведомлении о малой емкости диска
+hddspace_title=Емкость диска в процентах
+hddspace_info=Если на вашем диске остается свободным менее 10% (по умолчанию) места, то система информирует об этом появлением иконки в области уведомления (рядом с часиками). На дисках маленькой емкости этот порог вполне оправдан, но для дисков большой емкости (20 Гбайт -> 2 Гбайт) это не совсем удобно. Можно изменить порог в процентном соотношении. Здесь укажите значение от 0 до 99 (т.е процент от объема диска).
+Restrictions=Вы должны войти перезагрузить Windows для вступления изменений в силу.
+
+[russian_subjects]
+0=Система\Файловая система
+1=Решение проблем
+
+[hddspace]
+Type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\LanmanServer\Parameters
+ValName=DiskSpaceThreshold
+valtype=REG_DWORD
+recommended=5
+Default=10

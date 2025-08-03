@@ -1,0 +1,35 @@
+[main]
+version=2.2
+date=01.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=ss
+languages=english,russian 
+
+[english]
+name=ScreenSaver
+ss_title=ScreenSaver file
+
+[english_subjects]
+0=System\ScreenSaver
+1=Paths
+
+[russian]
+name=Экранная заставка
+ss_title=Файл Заставки
+
+[russian_subjects]
+0=Система\Экранная заставка
+1=Пути, каталоги, папки
+
+[ss]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=scrnsave.exe
+dialogbutton=open_file
+dialogfiltr=ScreenSaver files *.scr|*.scr
+default=logon.scr
+default95=
+default98=
+defaultME=

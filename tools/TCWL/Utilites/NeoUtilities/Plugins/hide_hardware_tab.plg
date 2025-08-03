@@ -1,0 +1,38 @@
+[main]
+version=1.0
+date=31.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=hihardtab
+Languages=english,russian 
+
+[english]
+name=Remove the Hardware Tab
+hihardtab_title=Remove the Hardware Tab
+hihardtab_info=This restriction removes the hardware tab from applicable items in the Control Panel and from the local drive properties. This prevents users from changing the hardware device properties.
+Restrictions=You may need to log off for the changes to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Security
+2=Restrictions
+
+[Russian]
+name=Скрытие Вкладки "Оборудование"
+hihardtab_title=Скрыть вкладку "Оборудование"
+hihardtab_info=При включении данного параметра при просмотре свойств локального диска а также в Панели Управления исчезнет вкладка "Оборудование".
+Restrictions=Возможна потребуется перезагрузка Explorer'а.
+
+[Russian_subjects]
+0=Система\Проводник
+1=Безопасность
+2=Запреты
+
+[hihardtab]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoHardwareTab
+valtype=REG_DWORD
+ValTrue=1
+Default=0

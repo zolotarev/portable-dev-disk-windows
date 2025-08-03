@@ -1,0 +1,98 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=DoReport,ShowUI,IncludeKernelFaults,IncludeMicrosoftApps,IncludeWindowsApps
+Languages=english,russian 
+
+[English]
+name=Windows Error Reporting Settings
+DoReport_title=Enable error reporting
+DoReport_info=When an error occurs the Windows system may attempt to send debugging information to Microsoft for analysis. These settings allow you to control the operation of this feature.
+ShowUI_title=Showing user interface
+ShowUI_items=Disable user interface on critical errors,Enable user interface on critical errors,Enable user interface on all errors
+ShowUI_info=
+IncludeKernelFaults_title=Include kernel errors in the report
+IncludeKernelFaults_info=
+IncludeMicrosoftApps_title=Include Microsoft applications in the report
+IncludeMicrosoftApps_info=
+IncludeWindowsApps_title=Include Windows components in the report 
+IncludeWindowsApps_info=
+restrictions=Restart Windows for the changes to take effect.
+
+[English_subjects]
+0=System\Errors
+1=Troubleshooting
+
+[Russian]
+name=Отсылка сообщений об ошибках в Microsoft
+DoReport_title=Отключить отчет об ошибках
+DoReport_info=С помощью данной опции можно отключить отсылку сообщений об ошибках в Microsoft. Данную опцию, при необходимости, можно более подробно настроить в Свойствах системы, вкладка Дополнительно, кнопка отчет об ошибках.
+ShowUI_title=Сообщение об ошибках
+ShowUI_items=Отключить сообщения о критических ошибках,Включить сообщения о критических ошибках,Включить сообщения обо всех ошибках
+ShowUI_info=
+IncludeKernelFaults_title=Включить в Отчет об ошибках (ошибки ядра)
+IncludeKernelFaults_info=
+IncludeMicrosoftApps_title=Включить в Отчет об ошибках (программ от Майкрософт)
+IncludeMicrosoftApps_info=
+IncludeWindowsApps_title=Включить в Отчет об ошибках (компонентов Windows XP)
+IncludeWindowsApps_info=
+restrictions=Чтобы изменения вступили перезагрузите систему.
+
+[Russian_subjects]
+0=Система\Ошибки
+1=Решение проблем
+
+[DoReport]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\PCHealth\ErrorReporting
+ValName=DoReport
+valtype=REG_DWORD
+valtrue=0
+valfalse=1
+default=0
+recommended=1
+dbllist=ShowUI,IncludeKernelFaults,IncludeMicrosoftApps,IncludeWindowsApps
+dblvalue=1
+
+[ShowUI]
+type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\PCHealth\ErrorReporting
+ValName=ShowUI
+valtype=REG_DWORD
+valcase=0,1,2
+Default=2
+recommended=0
+
+[IncludeKernelFaults]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\PCHealth\ErrorReporting
+ValName=IncludeKernelFaults
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=1
+
+[IncludeMicrosoftApps]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\PCHealth\ErrorReporting
+ValName=IncludeMicrosoftApps
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=1
+
+[IncludeWindowsApps]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\PCHealth\ErrorReporting
+ValName=IncludeWindowsApps
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=1

@@ -1,0 +1,191 @@
+REGEDIT4
+
+;--------------- Windows registry file -----------;
+;  File created by Neo Utilities - Tweak Manager  ;
+;---------- Copyright 2005 Kostenjuk K.V. --------;
+;--------------- http://www.neo.twi.ru -----------;
+
+;Скрыть апплет Специальные возможности
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"access.cpl"=-
+
+;Скрыть апплет Установка и удаление программ
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"appwiz.cpl"=-
+
+;Скрыть апплет Console Applet
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"console.cpl"=-
+
+;Скрыть апплет Дата и время
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"timedate.cpl"=-
+
+;Скрыть апплет Экран (Дисплей)
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"desk.cpl"=-
+
+;Скрыть апплет Факс
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"fax.cpl"=-
+
+;Скрыть апплет Установка оборудования
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"hdwwiz.cpl"=-
+
+;Скрыть апплет Инфракрасные порты
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"irprops.cpl"=-
+
+;Скрыть апплет Язык и региональные стандарты
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"intl.cpl"=-
+
+;Скрыть апплет Свойства обозревателя
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"inetcpl.cpl"=-
+
+;Скрыть апплет Игровые устройства
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"joy.cpl"=-
+
+;Скрыть апплет Лицензирование
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"liccpa.cpl"=-
+
+;Скрыть апплеты Мышь и Клавиатура
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"main.cpl"=-
+
+;Скрыть апплет Почта
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"mlcfg32.cpl"=-
+
+;Скрыть апплет Звуки и аудиоустройства
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"mmsys.cpl"=-
+
+;Скрыть апплет Настройки телефонии
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"modem.cpl"=-
+
+;Скрыть апплет Сетевые подключения
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"ncpa.cpl"="No"
+
+;Скрыть апплет Удаленный доступ
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"netcpl.cpl"=-
+
+;Скрыть апплет Netware Client
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"nwc.cpl"=-
+
+;Скрыть апплет Источники данных (ODBC)
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"odbccp32.cpl"="No"
+
+;Скрыть апплет PC Card
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"devapps.cpl"=-
+
+;Скрыть апплет Порты
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"ports.cpl"=-
+
+;Скрыть апплет Электропитание
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"powercfg.cpl"=-
+
+;Скрыть апплет Сканеры и камеры
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"sticpl.cpl"=-
+
+;Скрыть апплет Управление сервером
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"srvmgr.cpl"=-
+
+;Скрыть апплет Речь
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"sapi.cpl"=-
+
+;Скрыть апплет Система
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"sysdm.cpl"=-
+
+;Скрыть апплет Телефон и модем
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"telephon.cpl"=-
+
+;Скрыть апплет DirectX
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"directx.cpl"=-
+
+;Скрыть апплет Темы
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"themes.cpl"=-
+
+;Скрыть апплет TweakUI
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"tweakui.cpl"=-
+
+;Скрыть апплет Учетные записи пользователей
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"nusrmgr.cpl"=-
+
+;Скрыть апплет WSP Client
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"wspcpl32.cpl"=-
+
+;Скрыть апплет QuickTime
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"quicktime.cpl"=-
+
+;Скрыть апплет Norton Live Update
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"S32LUCP1.cpl"=-
+
+;Скрыть апплет Compaq Insight Agents
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"cpqmgmt.cpl"=-
+
+;Скрыть апплет X-Setup
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"xqxsetup.cpl"=-
+
+;Скрыть апплет X-Setup Pro
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"dcXSPApplet.cpl"=-
+
+;Скрыть апплет Настройки RealPlayer
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"prefscpl.cpl"=-
+
+;Скрыть апплет Быстрый поиск Office
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"findfast.cpl"=-
+
+;Скрыть апплет Window Blinds
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"wbcpl.cpl"=-
+
+;Скрыть апплет BDE Administrator
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"bdeadmin.cpl"=-
+
+;Скрыть апплет WinCustomizer
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"mxctlpnl.cpl"=-
+
+;Скрыть апплет SiSoftware Sandra
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"sancpl.cpl"=-
+
+;Скрыть апплет Neo Tweaker Professional
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"neotweaker.cpl"=-
+
+;Скрыть апплет AC3 Filter
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"ac3filter.cpl"=-
+

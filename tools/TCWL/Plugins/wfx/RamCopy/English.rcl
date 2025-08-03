@@ -1,0 +1,17 @@
+RamCopy settings
+Use free physical RAM for copy or move:
+Language file:
+&Ok
+&Cancel
+Reading process:
+Writing process:
+RAM fullness:
+Reading file:
+Writing file:
+Remove directory:
+Cannot read the source file!
+Cannot write the destination file!
+Cannot copy or move file(s) to itself!
+Cannot access to the drive content!
+Could not allocate RAM!
+Settings

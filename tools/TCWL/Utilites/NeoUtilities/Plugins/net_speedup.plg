@@ -1,0 +1,117 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ CraftWr hs vs Kostenjuk K. V.
+support=95,98,ME,NT,2000,XP,2003
+objects=Tcp1323Opts,SackOpts,ttl,PMTUDiscovery,TcpWindowSize,MTU
+Languages=english,russian 
+
+[English]
+name=Network and Internet speedup
+Tcp1323Opts_title=RFC 1323 Time Stamp and Window Scaling Options
+Tcp1323Opts_info=This setting controls RFC 1323 time stamps and window scaling options for TCP/IP packets. Timestamps and Window scaling are enabled by default, but can be manipulated with flag bits.
+Tcp1323Opts_items=disable RFC 1323 options,window scale enabled only,time stamps enabled only,both options enabled
+SackOpts_title=Enable Selective Acknowledgement (SACK) Operation
+SackOpts_info=This parameter controls whether or not Selective ACK (SACK - RFC 2018) support is enabled. With SACK enabled (default), a packet or series of packets can be dropped, and the receiver informs the sender which data has been received, and where there may be "holes" in the data.
+ttl_title=Default Time to Live for TCP/IP Packets
+ttl_info=Specifies the default Time To Live (TTL) value set in the header of outgoing IP packets. The TTL determines the maximum amount of time an IP packet may live in the network without reaching its destination. It is effectively a limit on the number of routers an IP packet may pass through before being discarded.
+PMTUDiscovery_title=Enable MTU Discovery
+PMTUDiscovery_info=This setting specifies whether the TCP/IP stack will attempt to perform path MTU discovery as specified in RFC 1191.
+TcpWindowSize_title=Windows TCP/IP Window Size
+TcpWindowSize_info=This parameter determines the maximum TCP receive window size offered by the system. The receive window specifies the number of bytes a sender may transmit without receiving an acknowledgment. In general, larger receive windows will improve performance over high delay, high bandwidth networks. For greatest efficiency, the receive window should be an even multiple of the TCP Maximum Segment Size (MSS). Reducing the TCP Window size effectively causes an acknowledgment to be sent to the sender for data received sooner. This will lower the possibility that the sender will time out while waiting for an acknowledgment. However it will also increase the amount of network traffic and cause slower throughput.
+MTU_title=Maximum Transmission Unit (MTU) Size
+MTU_info=This parameter specifies the Maximum Transmission Unit (MTU) for a network interface. By optimizing the MTU setting you can gain substantial network performance increases, especially when using dial-up modem connections. MTU stands for Maximum Transmission Unit and in basic terms, it defines the maximum size of a packet that can be transferred in one frame over a network. Recommended Values 576 - Dial-up Connections, 1492 - PPPoE Broadband Connections, 1500 - Ethernet, DSL and Cable Broadband Connections.
+
+restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\Network
+
+[Russian]
+name=Ускорение работы сети и интернет
+Tcp1323Opts_title=Поддержка больших TCP окон
+Tcp1323Opts_info=Этот параметр дает возможность включить поддержку больших TCP окон TCP Window Support, это особенно актуально в сетях с большой пропускной способностью (я думаю, что модемное соединение к ним не относится).
+Tcp1323Opts_items=Запретить RFC 1323 опцию,разрешить только window scale,разрешить только time stamps,обе опции включены
+SackOpts_title=Разрешить повторную передачу данных (SACK - RFC 2018)
+SackOpts_info=Когда поддержка Selective Acknowledgement (SACK) включена, и пакет или ряд пакетов TCP потеряны, то получатель может сообщить отправителю точно, какие данные были получены, и где находится "дыра" в данных. Тогда отправитель может выборочно повторить передачу только недостающих данных, и не будет повторно передавать блоки данных, которые уже были успешно получены. Особенно это важно для больших TCP окон, см. описание параметра выше.
+ttl_title=Максимальное время Default Time to Live Setting
+ttl_info=TTL определяет максимальное время, которое пакет IP может прожить в сети, не достигая адресата. Другими словами : использование этой опции определяет, как долго компьютер будет ждать, прежде чем решит, что запрашиваемый вебсайт не найден.
+PMTUDiscovery_title=Автоматически определять MTU
+PMTUDiscovery_info=Включение этой опции заставляет TCP автоматически определять MTU Auto Discovery.
+TcpWindowSize_title=Максимальный размер окна для приёма пакетов TCP/IP
+TcpWindowSize_info=Этот параметр определяет максимальный размер окна для приёма TCP пакетов, предлагаемый операционной системой. Окно приёма определяет количество байтов, которые отправитель может передать, не получая подтверждения. Вообще, чем больше окно, тем лучше работа в сетях с высокой пропускной способностью. Однако, не всё так просто. Но выходить за рамки статьи и углубляться в дебри TCP/IP, мы не будем. Достаточно сказать, что для того, чтобы точно определить значение окна, необходимо будет добавить раздел и параметр в реестре. Значание по-умолчанию 0x2238, а для модемных соединений устанавливать и изменять его не рекомендуется. Коротко и ясно. Для DSL, кабельный модем - 186880; T1 и выше - 256960. 
+MTU_title=Максимальный размер передаваемого блока данных MTU
+MTU_info=Здесь нам предоставляется возможность задать наибольший размер передаваемого блока данных - Maximum Transmission Unit. MTU - это самое большое количество данных, которые могут быть переданы по сети в одном физическом фрейме. Если пакет IP большего чем MTU, то произойдет фрагментация. Эта фрагментация может удвоить время, которое требуется, чтобы послать единственный пакет. По-умолчанию оно равно 1500. Для модемных соединений рекомендовано значение 576, Для DSL, кабельных модемов, T1 и выше: 1500.
+
+
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[Russian_subjects]
+0=Система\Сеть
+
+[Tcp1323Opts]
+type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\Tcpip\Parameters
+keypath95=\System\CurrentControlSet\Services\VxD\MSTCP
+keypath98=\System\CurrentControlSet\Services\VxD\MSTCP
+keypathME=\System\CurrentControlSet\Services\VxD\MSTCP
+ValName=Tcp1323Opts
+valtype=REG_DWORD
+valcase=0,1,2,3
+default=3
+recommended=1
+
+[SackOpts]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\Tcpip\Parameters
+ValName=SackOpts
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+recommended=1
+
+[ttl]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\Tcpip\Parameters
+keypath95=\System\CurrentControlSet\Services\VxD\MSTCP
+keypath98=\System\CurrentControlSet\Services\VxD\MSTCP
+keypathME=\System\CurrentControlSet\Services\VxD\MSTCP
+ValName=DefaultTTL
+valtype=REG_DWORD
+valtype95=REG_SZ
+valtype98=REG_SZ
+valtypeME=REG_SZ
+default=32
+recommended=128
+
+[PMTUDiscovery]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\VxD\MSTCP
+ValName=PMTUDiscovery
+valtype=REG_SZ
+valtrue=1
+default=1
+recommended=1
+
+[TcpWindowSize]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
+ValName=TcpWindowSize
+valtype=REG_DWORD
+default=8760
+
+[MTU]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\0000
+keypathNT=\System\CurrentControlSet\Services\Tcpip\Parameters
+ValName=MTU
+valtype=REG_DWORD
+default=1500
+recommended=1500

@@ -1,0 +1,43 @@
+-----------------------------------------------------------------------
+NoSelEOL/SmartEnd plugin for AkelPad 3.6.0+/4.0.1+
+-----------------------------------------------------------------------
+
+NoSelEOL::Main 
+ * excludes last end-of-line (EOL) symbol from selected text.
+
+NoSelEOL::SmartEnd
+ * when End key is pressed, cursor jumps to last non-space/non-tab character.
+ * when End key is pressed again, cursor jumps to the end of the line.
+ * key sequence End, Shift+End allows to select all trailing spaces/tabs.
+
+NoSelEOL::altSmartEnd
+ * this function affects the SmartEnd behaviour.
+   If it is enabled (and SmartEnd is also enabled), cursor jumps to the end 
+   of the line when End key is pressed for the first time. When End key is
+   pressed again, cursor jumps to last non-space/non-tab character.
+
+
+--------
+History:
+--------
+v.1.4 (August 2008)
+ * compatibility with column selection in AkelPad 4.0.1+
+
+v.1.3 (July 2008)
+ * for AkelPad 3.6.0+
+
+v.1.2 (April 2008)
+ + new function: altSmartEnd
+
+v.1.1 (March 2008)
+ + new function: SmartEnd
+
+v.1.0 (March 2008)
+ * initial version
+ * for AkelPad 3.4.0+
+
+
+-----------------------------------------------------------------------
+(C) Mar - Aug 2008, Vitaliy Dovgan aka DV
+          dvv81 <at> ukr <dot> net
+

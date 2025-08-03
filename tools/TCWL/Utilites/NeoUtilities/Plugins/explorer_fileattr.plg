@@ -1,0 +1,36 @@
+[main]
+version=2.2
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=98,ME,2000,XP
+objects=showfileattr
+languages=english,russian 
+flags=
+
+[english]
+name=Show Attributes Column in Explorer
+showfileattr_title=Show Attributes Column in Explorer
+showfileattr_info=If you like to view your files using the detailed view option you may have noticed that the attributes column has disappeared. With the introduction of Windows 98 it was removed by default, this tweak adds it back.
+restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Explorer
+
+[russian]
+name=Показывать колонку аттрибутов файла в Проводнике
+showfileattr_title=Показывать колонку аттрибутов файла в Проводнике
+showfileattr_info=Если вы привыкли просматривать файлы в проводнике используя вид Таблица вы могли заметить что колонка аттрибутов файла отсутствует. Эта опция отключена по умолчанию начиная с Windows 98. Этот параметр вернет колонку аттрибутов файла на место.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Система\Проводник
+
+[showfileattr]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=ShowAttribCol
+valtype=reg_dword
+valtrue=1
+Default=0
+recommended=1

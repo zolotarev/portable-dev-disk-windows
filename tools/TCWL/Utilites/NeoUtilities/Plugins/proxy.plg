@@ -1,0 +1,90 @@
+[main]
+PluginType=Registry 
+version=1.0
+date=03.08.2004
+Author=Copyright @ Kostenyuk K.V.
+Support=95,98,ME,NT,2000,XP,2003
+Objects=EnableProxy,Proxyserver,useproxyforlocal,restrictproxyaccess,restrictproxyaccess2
+Languages=russian,english
+
+[english]
+Name=Proxy settings and restrictions
+info=If you have to restrict access to the Internet when using Internet Explorer and other Microsoft compatible products such as Office. Check the box "Enable proxy" and set the invalid IP address and port such as "10.0.0.1:5555" (i.e. "IP:Port"). By changing these settings Internet access will be disabled for any applications that rely of the Microsoft proxy server information such as Internet Explorer, Microsoft Office, Opera browser. The change will take effect immediately for any new browser windows, existing Internet Explorer sessions will not be affected until the browser is closed and reopened.
+EnableProxy_title=Enable proxy
+EnableProxy_info=Enable\Disable using proxy.
+Proxyserver_title=Proxy server and port
+Proxyserver_info=Enter IP address and port such as "192.168.1.0:3128" (i.e. "IP:Port").
+restrictproxyaccess_title=Disable changing proxy settings
+restrictproxyaccess_info=To stop users from modifying the proxy settings add these restrictions to disable changes to the Internet configuration.
+restrictproxyaccess2_title=Disable connection wizard
+restrictproxyaccess2_info=
+useproxyforlocal_title=Stop internal addresses from going through the proxy
+useproxyforlocal_info=Enabling this parametr will stop internal addresses from going through the proxy.
+Restrictions=restart all programms using internet.
+
+[english_subjects]
+0=System\Internet
+1=Restrictions
+
+[Russian_subjects]
+0=Система\Интернет
+1=Запреты
+
+[Russian]
+Name=Настройки и запреты Прокси
+EnableProxy_title=Использовать прокси
+EnableProxy_info=Если вы хотите ограничить доступ к интернет через Interner Explorer и другие совместимые продукты Microsoft такие как Office, то включите данный параметр и введите заведомо неверный IP адрес прокси сервера и порт ниже (например: 10.0.0.1:5555). После прменения этих изменений доступ к интернет через приложения Microsoft будет закрыт. Для вступления измений в силу перезапустить все текущие открытые сессии.
+Proxyserver_title=Прокси сервер и порт
+Proxyserver_info=Здесь вводиться IP адрес прокси сервера и порт в виде IP:Port (Пример: 192.168.1.0:3128)
+restrictproxyaccess_title=Запретить изменение настроек прокси
+restrictproxyaccess_info=Чтобы запретить пользователям изменение настроек прокси включите этот параметр.
+restrictproxyaccess2_title=Запретить мастер подключения к интернету
+restrictproxyaccess2_info=
+useproxyforlocal_title=Не использование прокси сервер для локальных адресов
+useproxyforlocal_info=
+Restrictions=
+
+[EnableProxy]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Internet Settings
+ValName=ProxyEnable
+valtype=REG_DWORD
+valtrue=1
+Default=0
+
+[Proxyserver]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Internet Settings
+ValName=ProxyServer
+valtype=REG_SZ
+Default=
+
+[restrictproxyaccess]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Connection Settings
+valtype=REG_DWORD
+valtrue=1
+Default=0
+
+[restrictproxyaccess2]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Connwiz Admin Lock
+valtype=REG_DWORD
+valtrue=1
+Default=0
+
+[useproxyforlocal]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Internet Settings
+ValName=ProxyOverride
+valtype=REG_SZ
+valtrue=<local>
+Default=0
+recommended=1

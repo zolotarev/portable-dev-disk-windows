@@ -1,0 +1,44 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=notexttoolbar,butt
+languages=english,russian 
+flags=
+
+[english] 
+name=Paint
+notexttoolbar_title=Show Paint Text Toolbar.
+notexttoolbar_info=Checked item shows Text Toolbar/unchecked item hides Text Toolbar.
+butt_title=Run Paint
+
+[english_subjects]
+0=Programs
+1=Fonts
+2=Multimedia
+
+[russian]
+name=Paint
+notexttoolbar_title=Показывать автоматически Панель параметров шрифта
+notexttoolbar_info=По умолчанию если вы добавляете Надпись на рисунок в Paint, то автоматически появляется панель настройки параметров шрифта. Чтобы эта панель не появлялась каждый раз при добавлении новой надписи отключите данный параметр.
+butt_title=Запустить Paint
+
+[russian_subjects]
+0=Программы
+2=Мультимедиа
+
+[notexttoolbar]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Applets\Paint\Text
+ValName=ShowTextTool
+ValType=reg_dword
+valtrue=1
+valfalse=0
+default=0
+Recommended=1
+
+[butt]
+type=button
+run=mspaint

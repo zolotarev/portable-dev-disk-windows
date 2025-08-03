@@ -1,0 +1,139 @@
+[main]
+plugintype=ini
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+inifilename=msdos.sys
+objects=autoscan,logo,gui,bootmenu,BootMenuDelay,eblkeys,keystime,multiboot
+flags=
+languages=english,russian 
+
+[english]
+name=Boot system
+autoscan_title=Automatically run scandisk
+autoscan_info=When Windows is incorrectly shutdown, or the turn is power turned off, the system will attempt to run Scandisk on the next boot. This setting control whether automatic checking is disabled, prompts before running, or runs automatically. 
+autoscan_items=Never,After warning,Always 
+logo_title=Display the Windows Splash Screen While Loading
+logo_info=When Windows is loading normally you see the Windows clouds splash screen, this can be disabled to show the background DOS boot process. Hint: Pressing [Esc] while the splash screen is showing will have the same effect for that session.
+gui_title=Enable automatically loads GUI
+gui_info=By default Windows automatically loads the Windows Desktop (or GUI) at startup. With this key you can control whether the GUI is loaded or if you just want the MS-DOS prompt. 
+eblkeys_title=Enable Function Keys During the Boot Sequence
+eblkeys_info=By default Windows 9x enables the function keys on boot, these allow you to control the boot process. For example pressing F5 while the "Starting Windows 95..." message is displayed will boot Windows in Safe Mode.
+keystime_title=Function Key Timeout (sec)
+keystime_info=Windows normally enables the function keys during the boot sequence for 2 seconds, these keys allow you to control the boot process. The duration can be changed using this tweak. Change this parametr to a representing the number of seconds to make the keys available. 
+bootmenu_title=Show the Windows Boot Menu
+bootmenu_info=Windows does not display the boot menu normally unless a key is pressed during bootup (F8 for Windows 95 or CTRL for 98/Me). The boot menu allows you to selectively boot Windows in different modes, including Safe Mode and Command Prompt Mode.
+BootMenuDelay_title=Time to wait in Boot Menu (sec)
+BootMenuDelay_info=If the boot menu is enabled you can control how long it waits before continuing to boot. Set parametr to the amount of time to wait in seconds. i.e. Parametr=5 would wait 5 seconds before continuing to load Windows. BootKeys must also be enabled for this option to function.
+multiboot_title=Enable Booting to the Previous Operating System
+multiboot_info=If you installed an upgrade version of Windows, you can normally press F4 to boot your previous version of Windows. This option can be disabled.
+restrictions=Changes will take place on the next reboot.
+
+
+[russian]
+name=Загрузка системы
+autoscan_title=Запускать Scandisk при начальной загрузке
+autoscan_info=Если выход из Windows 9x был произведен неправильно, или компьютер был отключен не используя диалоговое окно "Завершение работы", то система будет пытаться запустить Scandisk при следующей загрузке. Вы можете определить, запускать или нет автоматически Scandisk.
+autoscan_items=Никогда,После предупреждения,Всегда
+logo_title=Отображать экранную заставку Windows при загрузке
+logo_info=Когда Windows загружается, то Вы обычно видите заставку с облаками, эта заставка может быть отключена, и Вы увидите фоновый процесс начальной загрузки DOS. Подсказка: Нажатие клавиши <Esc>, во время отображения экранной заставки, произведет тот же эффект для текущего сеанса.
+gui_title=Автоматически загружать GUI(графическую оболочку)
+gui_info=По умолчанию Windows 9x автоматически загружает GUI (или Рабочий стол Windows), с помощью этого параметра Вы можете определить, загружать GUI или отображать только командную строку MS-DOS.
+eblkeys_title=Разрешить использ-е функциональных клавиш при начальной загрузке
+eblkeys_info=По умолчанию Windows 9x разрешает использование функциональных клавиш при начальной загрузке, они позволяют управлять процессом начальной загрузки. Например, нажатие F5 при отображении сообщения "Starting Windows 95 ...", загрузит Windows в Безопасном режиме.
+keystime_title=Время доступа к функциональным клавишам (сек)
+keystime_info=По умолчанию Windows 9x позволяет использовать функциональные клавиши при начальной загрузке в течение 2 секунд, эти клавиши дают возможность управлять процессом начальной загрузки. Поставьте значение равное числу секунд, во время которых клавиши будут доступны. Например, для того чтобы позволить использовать клавиши в течение 5 секунд, установите значение 5.
+bootmenu_title=Отображать меню начальной загрузки Windows
+bootmenu_info=По умолчанию Windows 9x не показывает меню начальной загрузки, если Вы не нажимаете клавишу F8. Меню начальной загрузки позволит Вам загружать Windows в различных режимах, включая "Безопасный Режим" и "Режим командной строки". Вы можете конфигурировать параметры начальной загрузки, которое будет показано автоматически при каждой начальной загрузке.
+BootMenuDelay_title=Время ожидания в меню начальной загрузки
+BootMenuDelay_info=Вы можете управлять временем ожидания, перед продолжением загрузки. Параметр равен времени ожидания в секундах. Например, при значении 5 система будет ждать дальнейших команд в течении 5 секунд, прежде чем продолжить загрузку Windows. Обратите внимание: Что бы эта возможность была функциональной необходимо также разрешить использование функциональных клавиш при начальной загрузке.
+multiboot_title=Разрешить загрузку предыдущей Операционной системы
+multiboot_info=Если Вы обновили версию операционной системы, то можете нажимая F4, загрузить предыдущую версию операционной системы. Эта функция может быть заблокирована.
+restrictions=Изменения произойдут после перезагрузки компьютера.
+
+
+[autoscan]
+type=combobox
+section=Options
+valname=AutoScan
+valtype=string
+valcase=0,1,2
+recommended=0
+Default=1
+
+[logo]
+type=checkbox
+section=Options
+valname=Logo
+valtype=string
+valtrue=1
+valfalse=0
+Default=1
+
+[gui]
+type=checkbox
+section=Options
+valname=BootGUI
+valtype=string
+valtrue=1
+valfalse=0
+Default=1
+
+[eblkeys]
+type=checkbox
+section=Options
+valname=BootKeys
+valtype=string
+valtrue=1
+valfalse=0
+dbllist=keystime,bootmenu
+dblvalue=0
+Default=1
+
+[keystime]
+type=spinedit
+section=Options
+valname=BootDelay
+valtype=integer
+Default=2
+
+[bootmenu]
+type=checkbox
+section=Options
+valname=BootMenu
+valtype=string
+valtrue=1
+valfalse=0
+dbllist=bootmenudelay
+dblvalue=0
+Default=1
+
+[bootmenudelay]
+type=spinedit
+section=Options
+valname=BootMenuDelay
+valtype=integer
+recommended=5
+Default=30
+
+[multiboot]
+type=checkbox
+section=Options
+valname=BootMulti
+valtype=string
+valtrue=1
+valfalse=0
+Default=1
+
+
+[russian_subjects]
+0=Система\Загрузка
+1=Ускорение загрузки системы
+2=Запреты
+3=Часы и Время
+[english_subjects]
+0=System\Run
+1=System start faster
+2=Restrictions
+3=Clock and Time

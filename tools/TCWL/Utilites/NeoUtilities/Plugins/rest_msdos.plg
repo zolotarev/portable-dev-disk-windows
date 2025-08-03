@@ -1,0 +1,58 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=dissinglemode,discompromt
+Languages=english,russian 
+
+[english]
+name=MS-DOS Programs
+info=MS-DOS and Windows 3.x Application Restrictions
+dissinglemode_title=Disable Single Mode MS-DOS Applications in Windows
+dissinglemode_info=This setting allows you to disable the use of real mode DOS applications from within the Windows shell.
+discompromt_title=Disable the MS-DOS Command Prompt
+discompromt_info=This setting allows you to disable the use of the MS-DOS command prompt in Windows.
+Restrictions=Restart Windows for the change to take effect. 
+
+[english_subjects]
+0=Programs
+1=Restrictions
+2=Login
+3=Console and DOS apps
+4=Dialogs
+
+[Russian]
+name=MS-DOS Программы
+info=Запреты для программ MS-DOS и Windows 3.x
+discompromt_title=Запретить запуск MS-DOS-приложений
+discompromt_info=При попытке запуска DOS-приложения или активизации "командной строки MS-DOS" через иконку, содержащую ссылку на командный интерпретатор (процессор) "COMMAND.COM", Windows выдает сообщение о запрете запуска администратором. Сделанные изменения вступают в силу немедленно.
+dissinglemode_title=Убрать пункт меню "Перезагрузить компьютер в режиме MS-DOS"
+dissinglemode_info=При активизации этой системной политики в Windows 95/98 из диалога "Завершение работы" ("Shut Down") убирается пункт меню "Перезагрузить компьютер в режиме MS-DOS" ("Restart in MS DOS mode"). Однако здесь же стоит отметить, что это не запрещает полностью запуск монопольного режима MS-DOS. В него можно зайти, нажав при первоначальной загрузке Windows клавишу F8 и выбрав далее один из пунктов, содержащих запуск в "командной строке". Данный запрет не влияет на использование командной строки MS-DOS в Windows или запуск приложений MS-DOS из оболочки Windows.
+Restrictions=Для появления изменений перезагрузите Windows.
+
+[Russian_subjects]
+0=Программы
+1=Запреты
+2=Логин
+3=DOS, Консоль
+4=Диалоги
+
+[dissinglemode]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\WinOldApp
+ValName=NoRealMode
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[discompromt]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\WinOldApp
+ValName=Disabled
+valtype=REG_DWORD
+ValTrue=1
+Default=0

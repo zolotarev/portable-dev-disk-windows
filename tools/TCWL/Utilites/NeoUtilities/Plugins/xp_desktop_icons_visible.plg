@@ -1,0 +1,247 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=recycled,Admin,Briefcase,Cp,Fonts,History,inbox,Network,MyComputer,MyDocs,NetComp,NetConn,Printers,Programs,Scanners,Scheduled,StartMenu,TempIE,Web,ie
+languages=english,russian
+
+[english]
+name=Change Desktop Icon Visibility XP (classic style)
+info=This tweak allows you to control which icons are visible on your desktop. By modifying the desktop namespace you can add and remove special icons including My Computer, Inbox and Recycle Bin. Note: Not all icons can be successfully placed on your desktop. Right-click on the icon to display the options available.
+recycled_title=Hide Recycled on Desktop
+Briefcase_title=Hide Briefcase on Desktop
+Cp_title=Hide Control Panel on Desktop
+Fonts_title=Hide Fonts on Desktop
+History_title=Hide History on Desktop
+inbox_title=Hide Inbox on Desktop
+Network_title=Hide History on Desktop
+MyComputer_title=Hide My Computer on Desktop
+MyDocs_title=Hide My Documents on Desktop
+NetComp_title=Hide Network Computers on Desktop
+NetConn_title=Hide Network Connections on Desktop
+Printers_title=Hide Printers and Faxes on Desktop
+Programs_title=Hide Programs Folder on Desktop
+Scanners_title=Hide Scanners and Cameras on Desktop
+Scheduled_title=Hide Scheduled Tasks on Desktop
+StartMenu_title=Hide Start Menu Folder on Desktop
+TempIE_title=Hide Temporary Internet Files on Desktop
+Web_title=Hide Web Folders on Desktop
+ie_title=Hide Internet explorer on Desktop
+admin_title=Hide Administrative Tools on Desktop
+
+
+[russian]
+name=Скрытие иконок на рабочем столе XP (классический вид)
+info=Этот плагин поможет восстановить утерянные и добавить новые стандартные иконки на рабочий стол.
+recycled_title=Спрятать иконку Корзина на рабочем столе
+Briefcase_title=Спрятать иконку Портфель на рабочем столе
+Cp_title=Спрятать иконку Панель Управления на рабочем столе
+Fonts_title=Спрятать иконку Шрифты на рабочем столе
+History_title=Спрятать иконку Журнал на рабочем столе
+inbox_title=Спрятать иконку Входящие на рабочем столе
+Network_title=Спрятать иконку Сеть Microsoft на рабочем столе
+MyComputer_title=Спрятать иконку Мой компьютер на рабочем столе
+MyDocs_title=Спрятать иконку Мои документы на рабочем столе
+NetComp_title=Спрятать иконку Сеть на рабочем столе
+NetConn_title=Спрятать иконку Сетевые подключения на рабочем столе
+Printers_title=Спрятать иконку Принтеры и Факсы на рабочем столе
+Programs_title=Спрятать иконку Программы на рабочем столе
+Scanners_title=Спрятать иконку Сканеры и камеры на рабочем столе
+Scheduled_title=Спрятать иконку Назначенные задания на рабочем столе
+StartMenu_title=Спрятать иконку Меню пуск на рабочем столе
+TempIE_title=Спрятать иконку Временные файлы интернет на рабочем столе
+Web_title=Спрятать иконку Web на рабочем столе
+ie_title=Спрятать иконку Internet explorer на рабочем столе
+admin_title=Спрятать иконку Административные утилиты на рабочем столе
+
+
+[recycled]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={645FF040-5081-101B-9F08-00AA002F954E}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[admin]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={D20EA4E1-3957-11d2-A40B-0C5020524153}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[Briefcase]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={85BBD92O-42A0-1O69-A2E4-08002B30309D}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[Cp]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={21EC2O2O-3AEA-1O69-A2DD-08002b30309d}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[Fonts]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={D20EA4E1-3957-11d2-A40B-0C5020524152}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[History]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={FF393560-C2A7-11CF-BFF4-444553540000}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[inbox]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={00020D75-0000-0000-C000-000000000046}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[Network]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={00028B00-0000-0000-C000-000000000046}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[MyComputer]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={20D04FE0-3AEA-1069-A2D8-08002B30309D}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[MyDocs]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={450D8FBA-AD25-11D0-98A8-0800361B1103}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[NetComp]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={1f4de370-d627-11d1-ba4f-00a0c91eedba}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[NetConn]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={7007ACC7-3202-11D1-AAD2-00805FC1270E}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[Printers]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={2227A280-3AEA-1069-A2DE-08002B30309D}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[Programs]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={7be9d83c-a729-4d97-b5a7-1b7313c39e0a}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[Scanners]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={E211B736-43FD-11D1-9EFB-0000F8757FCD}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[Scheduled]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={D6277990-4C6A-11CF-8D87-00AA0060F5BF}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[StartMenu]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={48e7caab-b918-4e58-a94d-505519c795dc}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[TempIE]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={7BD29E00-76C1-11CF-9DD0-00A0C9034933}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[Web]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={BDEADF00-C265-11d0-BCED-00A0C90AB50F}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[ie]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu
+valname={871C5380-42A0-1069-A2EA-08002B30309D}
+valtrue=1
+valtype=reg_dword
+default=0
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Пути, каталоги, папки
+2=Иконки
+
+[english_subjects]
+0=System\Desktop
+1=Paths
+2=Icons

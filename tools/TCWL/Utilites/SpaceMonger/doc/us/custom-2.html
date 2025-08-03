@@ -1,0 +1,280 @@
+
+<HTML>
+
+<HEAD>
+<TITLE>SpaceMonger Customization / The Basics</TITLE>
+<LINK REL="top" HREF="index.html" TITLE="User's Manual">
+<LINK REL="up" HREF="custom.html" TITLE="Languages and Customization">
+<LINK REL="first" HREF="custom.html#introduction" TITLE="1. Introduction">
+<LINK REL="prev" HREF="custom.html#introduction" TITLE="1. Introduction">
+<LINK REL="next" HREF="custom-3.html" TITLE="3. Strings">
+<LINK REL="last" HREF="custom-6.html" TITLE="6. Actions"></HEAD>
+</HEAD>
+
+<NO-SPACEMONGER>
+	<BODY BGCOLOR="#FFFFFF" TEXT="#000000" LINK="#0000FF" ALINK="#FF0000" VLINK="#0000FF"
+		MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0 BOTTOMMARGIN=0 TOPMARGIN=0>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#7F7F7F" WIDTH=100% ALIGN=CENTER><FONT SIZE=-2>&nbsp;</FONT><BR><FONT SIZE=+2 COLOR="#FFFFFF"><B>
+	SpaceMonger Customization
+	</B></FONT><BR><FONT SIZE=-2>&nbsp;</FONT></TD></TR>
+	</TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F3F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+	<P ALIGN=RIGHT><NOBR>[ Prev: <A HREF="custom.html">Contents</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom-3.html">3. Strings</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0><TR>
+	<TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD><TD>
+	&nbsp;<BR>
+</NO-SPACEMONGER>
+
+<A NAME="basics"></A>
+<!--************************************************************************-->
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+2. The Basics
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>All of SpaceMonger's text is represented using external <I>Extensible Markup
+Language</I> (XML) files
+that get read and analyzed when the program first runs or when you tell
+SpaceMonger to switch languages.  (For correctness, we have also
+included the associated XML Document Type Description (DTD) file so that
+you can validate your language files externally.)</P>
+
+<P>In SpaceMonger's folder, you will find several files named
+<NOBR><KBD>lang-</KBD><I>xx</I><KBD>.xml</KBD></NOBR>.  Each XML file represents the complete
+set of text and menus for one language.  Thus <NOBR><KBD>lang-us.xml</KBD></NOBR> contains
+all the text for "U.S. English"; <NOBR><KBD>lang-fr.xml</KBD></NOBR> contains the
+text for "Fran&ccedil;ais" (French); and so on.  These files are actually
+plain text files that you can open with any text editor (including Windows
+Notepad).</P>
+
+<P>SpaceMonger recognizes files in its directory that have names like these,
+and, if their contents are recognizably correct XML, SpaceMonger will
+display the contained language in the list of available languages.  <I>You
+should not change the files included with SpaceMonger.</I>  Instead, you
+should copy one of the files and rename it.  (This is not a requirement.  We just strongly recommend
+that you avoid editing the default language files because you may want
+them again.)  So, for example, if you're
+translating from English to Latin, copy <NOBR><KBD>lang-us.xml</KBD></NOBR>
+in the same folder, rename it to <NOBR><KBD>lang-lt.xml</KBD></NOBR>, and
+edit the copy.  SpaceMonger will recognize the new file.</P>
+
+<P>Let's look at one of these files.  Open <NOBR><KBD>lang-us.xml</KBD></NOBR> in
+a text editor.  (We will assume throughout the rest of the Customization portion
+of the User's Manual that you will have one of these files open in a text editor
+so you can refer to it regularly.)  You should see something like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?>
+<!DOCTYPE lang-database SYSTEM "wink-i18n.dtd">
+
+<!--*************************************************************************
+**  SpaceMonger 2.x Language Resource File
+**************************************************************************-->
+
+<lang-database langid="US" langname="U.S. English" charset="WestEurope"
+        app="SpaceMonger" appver="2.1" vendor="Sixty-Five">
+
+        <!--*****************************************************************  
+        **  Strings that are common to just about every application.
+        -->
+
+        <group name="common">
+
+                <!-- Common pushbutton text strings -->
+                <group name="buttons">
+                        <string name="OK">OK</string>
+                        <string name="Cancel">Cancel</string>
+                        <string name="Apply">Apply</string>
+
+                        . . .
+</XMP>
+</TD></TR></TABLE>
+
+<P>If you've never seen XML before, this will look a little strange.
+On the other hand, if you understand some HTML, you don't really have that
+much to learn.  We'll assume from this point on that you know a little HTML,
+that you know what a <I>tag</I> is, and can use a text editor.  If you don't,
+there are plenty of good books on HTML, and you should probably read one of
+those first.  (On the other hand, we worked hard to make it hard to break
+SpaceMonger, so even if you don't know exactly what you're doing, it's okay
+to play with things to see what happens.)</P>
+
+<P>First, and most importantly, and unlike HTML, XML is <I>case-sensitive</I>.
+This means that it's important whether the text is upper- or lower-case.  So
+the tags <NOBR><KBD>&lt;group&gt;</KBD></NOBR> and
+<NOBR><KBD>&lt;GROUP&gt;</KBD></NOBR> are <I>not</I> the same tag; if
+we show you something in lower-case, it must remain in lower-case, and
+if it's in upper-case, it must remain in upper-case.  There are a handful
+of exceptions to this rule, which we will point out when we get to them, but
+for the most part, make sure you keep the right case.</P>
+
+<P>Next, the <NOBR><KBD>&lt;?xml&nbsp;...&nbsp;?&gt;</KBD></NOBR> and
+<NOBR><KBD>&lt;!DOCTYPE&nbsp;...&nbsp;?&gt;</KBD></NOBR> lines are required in
+every XML file and identify what kind of XML to use and what
+program the file is for, respectively.  For now, just
+assume that the lines that we give in the example above are necessary
+at the top of every language database file.</P>
+
+</BLOCKQUOTE>
+
+<A NAME="root"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+2a. The Root Tag
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>Following the big "SpaceMonger 2.x Language Resource File" comment, you'll
+see a <NOBR><KBD>&lt;lang-database&nbsp;...&nbsp;&gt;</KBD></NOBR> tag.  This tag marks the
+beginning of the actual database and defines several important things:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#9F9FBF"><TR><TD>
+
+<TABLE BORDER=0 CELLPADDING=4 CELLSPACING=2>
+<TR VALIGN=TOP><TH BGCOLOR="#5F5F7F"><FONT COLOR="#FFFFFF">Attribute</FONT></TH>
+	<TH BGCOLOR="#5F5F7F"><FONT COLOR="#FFFFFF">What it means</FONT></TH></TR>
+<TR VALIGN=TOP><TD BGCOLOR="#DFDFEF">langid</TD>
+	<TD BGCOLOR="#FFFFFF">A unique two-character language ID, in upper-case, that
+	will be used to identify this language.  Thus "US" for
+	"U.S. English", "FR" for French, "DE" for German, etc.</TD></TR>
+<TR VALIGN=TOP><TD BGCOLOR="#DFDFEF">langname</TD>
+	<TD BGCOLOR="#FFFFFF">A human-readable name for this language.  You should
+	use this language's language to write the name; thus for "US" this
+	would contain "U.S. English", for "FR" this would contain "fran&ccedil;ais",
+	and for "DE" this would contain "Deutsch".</TD></TR>
+<TR VALIGN=TOP><TD BGCOLOR="#DFDFEF">charset</TD>
+	<TD BGCOLOR="#FFFFFF">The character set to use when displaying text in this
+	language.  The list of character sets are only those sets supported by
+	Windows.  The following options are available:
+		<UL>
+		<LI>WestEurope:  Windows' ANSI charset (equivalent to ISO Latin-1).</LI>
+		<LI>EastEurope:  Windows' Eastern-European character set.</LI>
+		<LI>Baltic:  Windows' Baltic-language character set.</LI>
+		<LI>Greek:  Windows' Greek-language character set.</LI>
+		<LI>Russian:  Windows' Russian-language character set.</LI>
+		<LI>Turkish:  Windows' Turkish-language character set.</LI>
+		</UL>
+	In general, if your native language is English, then you want "WestEurope";
+	if your native language is not English, then you probably already know which
+	encoding you'll need.  In the current version of SpaceMonger, there is no
+	support for Middle-Eastern or Far-Eastern language scripts (sorry).  Note
+	also that SpaceMonger ignores the character set given in the
+	<NOBR><KBD>&lt;?xml ... ?&gt;</KBD></NOBR> tag and uses only the one
+	listed here.</TD></TR>
+<TR VALIGN=TOP><TD BGCOLOR="#DFDFEF">app</TD>
+	<TD BGCOLOR="#FFFFFF">This must always be "SpaceMonger".</TD></TR>
+<TR VALIGN=TOP><TD BGCOLOR="#DFDFEF">appver</TD>
+	<TD BGCOLOR="#FFFFFF">This indicates which version of SpaceMonger this file
+	was designed for, and gives the program the option of displaying
+	alternative text if the file and the program don't match versions.
+	The current version of SpaceMonger is "2.1".</TD></TR>
+<TR VALIGN=TOP><TD BGCOLOR="#DFDFEF">vendor</TD>
+	<TD BGCOLOR="#FFFFFF">This must always be "Sixty-Five".</TD></TR>
+<TR VALIGN=TOP><TD BGCOLOR="#DFDFEF">import</TD>
+	<TD BGCOLOR="#FFFFFF">This optional tag lets you import the complete
+	contents of another database before starting this database.  This is
+	useful if you're writing a database for a dialect of an existing language,
+	since it lets you avoid coping the whole database.  It's also useful
+	if you want to do simple customizations for SpaceMonger, since you can
+	easily add your own entries to menus without changing the original
+	XML file.  For an example of dialects, look at the database for
+	British English ("uk.xml"): it imports the U.S. English database
+	("us.xml") and adds some spelling changes to certain words
+	("color" becomes "colour", for example).  For an example of customization,
+	look at the database named "zz.xml", which inherits the U.S. English
+	database and adds menu buttons for several common programs.
+	</TD></TR>
+</TABLE>
+
+</TD></TR></TABLE>
+
+<P>At the end of the database, there is a closing <NOBR><KBD>&lt;/lang-database&gt;</KBD></NOBR>
+tag.  This tag must be the last text in the file.</P>
+
+<P>Within the root tag, there are <NOBR><KBD>&lt;group&gt;</KBD></NOBR> tags,
+<NOBR><KBD>&lt;string&gt;</KBD></NOBR> tags, and  <NOBR><KBD>&lt;menu&gt;</KBD></NOBR>
+tags, in no particular order.  These form the majority of the database file.</P>
+
+</BLOCKQUOTE>
+
+<A NAME="group"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+2b. Group Tags
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>A group tag is used to contain other tags in a logical grouping and looks
+like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<group name="common">                                                          
+	...
+</group>
+</XMP>
+</TD></TR></TABLE>
+
+<P>Group tags may contain <NOBR><KBD>&lt;string&gt;</KBD></NOBR> tags
+and other <NOBR><KBD>&lt;group&gt;</KBD></NOBR> tags.  You should never change
+the name of a group unless you have a really, really good reason to,
+since SpaceMonger uses the group's name to locate its contents.</P>
+
+</BLOCKQUOTE>
+
+<!--************************************************************************-->
+
+<NO-SPACEMONGER>
+	</TD><TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD></TR></TABLE>
+
+	<NOBR>[ Prev: <A HREF="custom.html">Contents</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom-3.html">3. Strings</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<BR>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#7F7F7F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#BFBFBF" WIDTH=100% ALIGN=CENTER>
+	Copyright &copy; 2006 by <A HREF="http://www.werkema.com/software">Sixty-Five,
+		Inc.</A>  All Rights Reserved.
+	<BR></TD></TR>
+	</TABLE>
+
+	</BODY>
+</NO-SPACEMONGER>
+
+</HTML>

@@ -1,0 +1,198 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=comm,hidemycomp,hiderecentdoc,dishistory,clearhistory,nofolders,remlogoff,notaskbar,remrun,remsearch,remfavor,noclose
+flags=
+Languages=english,russian 
+
+[execute]
+refreshwindow=Desktop
+
+
+[english]
+name=Start Menu Restrictions
+info=Start Menu Restrictions
+comm_title=Remove Common Program Groups from Start Menu
+comm_info=Disables the display of common groups when the user selects Programs from the Start menu.
+hidemycomp_title=Remove My Computer from the Start Menu and Desktop
+hidemycomp_info=This restriction removes My Computer from the desktop and Start menu.
+hiderecentdoc_title=Remove Recent Documents from the Start Menu
+hiderecentdoc_info=This setting can be used to remove the recent Documents folder from the Start Menu.
+dishistory_title=Disable Recent Documents History
+dishistory_info=Normally when you open or access a document or file it is added to the list of recent documents on the Start Menu. This tweak will stop files from being added to the list.
+clearhistory_title=Clear Recent Documents When Windows Exits
+clearhistory_info=This restriction will clear the list of recent documents on the Start Menu when Windows exits.
+nofolders_title=Remove Folders from Settings on the Start Menu
+nofolders_info=Removes the Control Panel and Printers folders from the Settings menu. Removing the Taskbar, Control Panel, and Printer folders causes the Settings menu to be removed completely. This tweak may also disable the Windows Explorer hotkey shortcut (Windows + E).
+remlogoff_title=Remove Log Off from the Start Menu
+remlogoff_info=This tweak allows you to remove the Log Off [Username] option from the Start menu. 
+notaskbar_title=Remove the Taskbar from Settings on the Start Menu
+notaskbar_info=This restriction removes the Taskbar and Start Menu item from the Control Panel, and it also removes the Properties item from the Start menu context menu.
+remrun_title=Remove Run from the Start Menu
+remrun_info=Removes the ability to launch commands or processes from the Start menu by removing the Run option. If the user still has access to the MS-DOS prompt icon or command prompt, the user may start unauthorized applications.
+remsearch_title=Remove Search from the Start Menu
+remsearch_info=This restriction removes the Search feature from the Start Menu.
+remfavor_title=Remove Favorites from the Start Menu
+remfavor_info=This tweak allows you to remove the Favorites folder from the Start Menu.
+noclose_title=Disable the Shut Down Command
+noclose_info=This option allows you to stop users from being able to shutdown the computer by disabling the shut down command.
+Restrictions=You may need to restart or log out of Windows for the change to take effect. 
+
+[english_subjects]
+0=System\Start Menu
+1=Restrictions
+
+[Russian]
+name=Запреты Меню "Пуск"
+info=Запреты Меню "Пуск"
+comm_title=Удалить общие ярлыки из меню "Пуск"->"Программы"
+comm_info=Если вы хотите скрыть приложения из выпадающего меню кнопки Пуск из папки "C:\Documents and Settings\All Users\Главное меню\Программы, то включите этот параметр.
+hidemycomp_title=Удалить Мой компьютер из Меню "Пуск" и Рабочего стола
+hidemycomp_info=Убрает Мой компьютер из Меню "Пуск" и Рабочего стола.
+hiderecentdoc_title=Удалить папки "Документы" из меню "Пуск"
+hiderecentdoc_info=Этот параметр удалит папку последних открытых документов из меню "Пуск".
+dishistory_title=Не запоминать открываемые документы
+dishistory_info=Если Вы хотите, чтобы открываемые Вами документы не запоминались и соответственно не добавлялись список в меню Пуск -> Документы, то включите этот параметр.
+clearhistory_title=Очищать список Документы при выходе
+clearhistory_info=Чтобы очищать список недавно открытых документов каждый раз при выключении компьютера включите этот параметр.
+nofolders_title=Удалить пункт "Настройка" из меню "Пуск"
+nofolders_info=Удаляет папки "Панель управления" и "Принтеры" из меню "Настройка". Обратите внимание: Удаление пунктов "Панель задач", "Панель управления" и "Принтеры" удалит полностью и само меню "Настройка". Установка этого ключа также удалит эти папки из окна "Мой компьютер". Этот параметр также может заретить комбинацию клавиш (Win + E).
+remlogoff_title=Удалить пункт "Завершение сеанса ..." из меню "Пуск"
+remlogoff_info=Удаляет команду "Завершение сеанса <Имя пользователя>" из меню "Пуск".
+notaskbar_title=Удалить пункт "Панель задач" в меню "Настройки" из меню "Пуск"
+notaskbar_info=Включение этого параметра, удаляет пункт "Панель задач" в меню "Настройка" из меню "Пуск", и не дает пользователям изменять свойства Панели задач.
+remrun_title=Удалить команду "Выполнить" из меню "Пуск"
+remrun_info=Этот параметр не дает пользователям запускать программы или процессы из меню "Пуск",  удаляя этот пункт полностью.братите внимание: Если пользователь имеет доступ к командной строке МС-ДОС, он все равно сможет запускать любые программы.
+remsearch_title=Удалить команду "Найти" из меню "Пуск"
+remsearch_info=Когда включен этот параметр команда 'Найти' будет удалена  из меню "Пуск". После перезагрузки пункт Поиск исчезнет из меню кнопки Пуск, а также исчезнет команда Найти из контекстного меню кнопки Пуск при нажатии на нее правой кнопкой. Также не будет работать клавиша F3, используемая для поиска. Кроме того, в Проводнике не будет работать кнопка Поиск (хотя сама кнопка будет на месте).
+remfavor_title=Удалить папку "Избранное" из меню "Пуск"
+remfavor_info=Удаляет папку "Избранное" из меню "Пуск".
+noclose_title=Запретить пункт Завершение работы
+noclose_info=Выключить компьютер можно двумя способами: Используя команду Завершение работы меню кнопки Пуск, Открывая окно Завершение работы программы нажатием кнопок Ctrl+Alt+Del и нажимая кнопку Завершить работу. Windows позволяет запретить выключение этими способами для текущего пользователя. Кнопка Завершить работу в окне Завершение работы программы станет недоступной сразу же после изменения в реестре. После перезагрузки пункт Завершение работы исчезнет из меню кнопки Пуск. Это относится только к стандартным средствам Windows. Специальные программы или утилиты по-прежнему могут выключать компьютер.
+Restrictions=Возможно потребуется перезагрузка Explorer или Windows.
+
+[Russian_subjects]
+0=Система\Меню "Пуск"
+1=Запреты
+
+[comm]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoCommonGroups
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[hidemycomp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\NonEnum
+ValName={20D04FE0-3AEA-1069-A2D8-08002B30309D}
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[hiderecentdoc]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoRecentDocsMenu
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[dishistory]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoRecentDocsHistory
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[clearhistory]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=ClearRecentDocsOnExit
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[nofolders]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoSetFolders
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[remlogoff]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoLogOff
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[notaskbar]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoSetTaskbar
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[remrun]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoRun
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[remsearch]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoFind
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[remfavor]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoFavoritesMenu
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[noclose]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoClose
+valtype=REG_DWORD
+ValTrue=1
+Default=0

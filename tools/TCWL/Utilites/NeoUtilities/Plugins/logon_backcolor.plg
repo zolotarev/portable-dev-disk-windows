@@ -1,0 +1,40 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=backcolor
+languages=english,russian 
+flags=
+
+[english]
+name=Change the Logon Screen Background Color
+backcolor_title=Background Color (Red Green Blue)
+backcolor_info=When you change the color scheme and appearance of your desktop it does not change the background color of the logon screen to match. This tweak allows you to change that color as well. Modify the parametr according to the color you would like in RGB (Red/Green/Blue) format. For example, "0 0 0" for black or "255 255 255" for white, and every other color in between.
+restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Login
+1=Colors
+2=Login
+
+[russian]
+name=Изменение цвета фона при входе в систему
+backcolor_title=Цвет фона (Red Green Blue)
+backcolor_info=Изменяет заданный по умолчанию цвет фона экрана, при входе в систему. Измените значение согласно цвету, который Вы хотите использовать: "0 0 0" для черного, "255 255 255" для белого, и остальные значения лежат между ними. Ниже приводится список некоторых цветов: красный - 255 0 0, желтый - 255 255 0, зеленый - 0 255 0, голубой - 0 255 255, синий - 0 0 255, сиреневый - 255 0 255.
+restrictions=Требуется перезагрузка Windows.
+
+[russian_subjects]
+0=Система\Логин
+1=Цвета
+2=Логин
+
+[backcolor]
+Type=edit
+rootkey=HKEY_USERS
+keypath=\.DEFAULT\Control Panel\Colors
+ValName=Background
+width=80
+delete_value_if_empty=1
+defaultXP=58 110 165
+color=1

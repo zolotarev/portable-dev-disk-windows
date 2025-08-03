@@ -1,0 +1,3816 @@
+REGEDIT4
+
+;--------------- Windows registry file -----------;
+;  File created by Neo Utilities - Tweak Manager  ;
+;---------- Copyright 2005 Kostenjuk K.V. --------;
+;--------------- http://www.neo.twi.ru -----------;
+
+;Файл Фонового рисунка
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Desktop\General]
+"Wallpaper"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,4C,6F,63,61,6C,20,53,65,74,74,69,6E,67,73,5C,41,70,70,6C,69,63,61,74,69,6F,6E,20,44,61,74,61,5C,4D,69,63,72,6F,73,6F,66,74,5C,57,61,6C,6C,70,61,70,65,72,31,2E,62,6D,70,00
+
+;Разрешить использование панели ALT+TAB
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"CoolSwitch"="1"
+
+;Кол-во колонок в окне
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"CoolSwitchColumns"="7"
+
+;Кол-во строк в окне
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"CoolSwitchRows"="3"
+
+;Время ожидания в секундах
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager]
+"AutoChkTimeOut"=-
+
+;Запретить автоматическую проверку дисков после сбоя системы
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager]
+"BootExecute"=autocheck autochk *
+
+;Отключить автоматическое исправление ошибок
+[-HKEY_USERS\.DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Applets\Check Drive]
+
+;Запретить автозапуск на сменных носителях (Floppy, ZIP, Flashdrive)
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=dword:145
+
+;Запретить автозапуск на Жестких дисках
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=dword:145
+
+;Запретить автозапуск на Сетевых дисках
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=dword:145
+
+;Запретить автозапуск на CD-ROM
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=dword:145
+
+;Запретить автозапуск на Виртуальных дисках (RAM)
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=dword:145
+
+;Запретить автозапуск на сменных носителях (Floppy, ZIP, Flashdrive)
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=-
+
+;Запретить автозапуск на Жестких дисках
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=-
+
+;Запретить автозапуск на Сетевых дисках
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=-
+
+;Запретить автозапуск на CD-ROM
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=-
+
+;Запретить автозапуск на Виртуальных дисках (RAM)
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDriveTypeAutoRun"=-
+
+;Автоматически выгружать неиспользуемые DLL
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\AlwaysUnloadDLL]
+
+;Автоматически проигрывать видео файл при выборе в проводнике
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{87D62D94-71B3-4b9a-9489-5FE6850DC73E}\InProcServer32]
+@=hex(2):25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,73,79,73,74,65,6D,33,32,5C,73,68,6D,65,64,69,61,2E,64,6C,6C,00
+
+;Включить автомат. дописывание имен файлов по клавише TAB
+[HKEY_CURRENT_USER\Software\Microsoft\Command Processor]
+"CompletionChar"=dword:9
+
+;Включить Быстрое редактирование в командной строке
+[HKEY_CURRENT_USER\Console]
+"QuickEdit"=dword:0
+
+;Включить Быстрое редактирование в командной строке
+[HKEY_USERS\.DEFAULT\Console]
+"QuickEdit"=dword:0
+
+;Включить 48-разрядный режим для Hdd более 137 Гб
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Atapi\Parameters]
+"EnableBigLba"=-
+
+;Показывать синий экран смерти при нажатии Ctrl+2Scroll Lock
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\i8042prt\Parameters]
+"CrashOnCtrlScroll"=-
+
+;Разрешить автоматическую оптимизацию загрузочного диска
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Dfrg\BootOptimizeFunction]
+"Enable"="Y"
+
+;Команда для запуска
+[HKEY_CLASSES_ROOT\AudioCD\Shell\Play\Command]
+@="\"C:\\Program Files\\Windows Media Player\\wmplayer.exe\" /prefetch:3 /device:AudioCD \"%L\""
+
+;Отключить автозапуск CD-ROM
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\CDRom]
+"Autorun"=dword:0
+
+;Отключить автозапуск Audio CD
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\AudioCD\shell]
+@=""
+
+;Включить автоматический запуск CD-R и DVD-R дисков
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"CDRAutoRun"=-
+
+;Формат показа времени
+[HKEY_CURRENT_USER\Control Panel\International]
+"sTimeFormat"="H:mm:ss"
+
+;Запреты для командной строки
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Windows\System]
+
+;Заменить кодовую страницу 1252 на 1251
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\control\Nls\Codepage]
+"1252"="c_1251.nls"
+
+;Заменить кодовую страницу 1250 на 1251
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\control\Nls\Codepage]
+"1250"="c_1251.nls"
+
+;Путь к командном файлу
+[HKEY_CURRENT_USER\Software\Microsoft\Command Processor]
+"AutoRun"=-
+
+;Формат показа даты
+[HKEY_CURRENT_USER\Control Panel\International]
+"sLongDate"="d MMMM yyyy 'г.'"
+
+;Фиксированный шрифт Windows
+[-HKEY_LOCAL_MACHINE\Config\0001\Display\Settings]
+
+;OEM Шрифт Windows (шрифт для DOS кодировки)
+[-HKEY_LOCAL_MACHINE\Config\0001\Display\Settings]
+
+;Главный системный шрифт Windows
+[-HKEY_LOCAL_MACHINE\Config\0001\Display\Settings]
+
+;макс. размер нефрагментируемого блока данных на диске (кб)
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem]
+"ContigFileAllocSize"=-
+
+;Запретить запуск экранной заставки во время дефрагментации
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Applets\Defrag\Settings\DisableScreenSaver]
+
+;Спрятать пункт "Создать"
+[HKEY_CLASSES_ROOT\Directory\Background\shellex\ContextMenuHandlers\New]
+@="{D969A300-E7FF-11d0-A93B-00A0C90F2719}"
+
+;Показывать иконку Корзина на рабочем столе
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{645FF040-5081-101B-9F08-00AA002F954E}]
+
+;Показывать иконку Административные утилиты на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524153}]
+
+;Показывать иконку Портфель на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{85BBD92O-42A0-1O69-A2E4-08002B30309D}]
+
+;Показывать иконку Панель Управления на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{21EC2O2O-3AEA-1O69-A2DD-08002b30309d}]
+
+;Показывать иконку Шрифты на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524152}]
+
+;Показывать иконку Журнал на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{FF393560-C2A7-11CF-BFF4-444553540000}]
+
+;Показывать иконку Входящие на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{00020D75-0000-0000-C000-000000000046}]
+
+;Показывать иконку Сеть Microsoft на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{00028B00-0000-0000-C000-000000000046}]
+
+;Показывать иконку Мой компьютер на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{20D04FE0-3AEA-1069-A2D8-08002B30309D}]
+
+;Показывать иконку Мои документы на рабочем столе
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{450D8FBA-AD25-11D0-98A8-0800361B1103}]
+
+;Показывать иконку Сеть на рабочем столе
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{1f4de370-d627-11d1-ba4f-00a0c91eedba}]
+
+;Показывать иконку Сетевые подключения на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{7007ACC7-3202-11D1-AAD2-00805FC1270E}]
+
+;Показывать иконку Принтеры и Факсы на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{2227A280-3AEA-1069-A2DE-08002B30309D}]
+
+;Показывать иконку Программы на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{7be9d83c-a729-4d97-b5a7-1b7313c39e0a}]
+
+;Показывать иконку Сканеры и камеры на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{E211B736-43FD-11D1-9EFB-0000F8757FCD}]
+
+;Показывать иконку Назначенные задания на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}]
+
+;Показывать иконку Меню пуск на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{48e7caab-b918-4e58-a94d-505519c795dc}]
+
+;Показывать иконку Временные файлы интернет на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{7BD29E00-76C1-11CF-9DD0-00A0C9034933}]
+
+;Показывать иконку Web на рабочем столе
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{BDEADF00-C265-11d0-BCED-00A0C90AB50F}]
+
+;Корзина
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}]
+@=-
+
+;Добавить в контекстное меню "Корзины" Пункты Переименовать и Удалить
+[HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\ShellFolder]
+"Attributes"=hex:0
+
+;Мой компьютер
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}]
+
+;Добавить в контекстное меню "Мой компьютер" Пункты Переименовать и Удалить
+[HKEY_CLASSES_ROOT\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}\ShellFolder]
+"Attributes"=-
+
+;Панель управления
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{21EC2020-3AEA-1069-A2DD-08002B30309D}]
+
+;Сетевое окружение
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{208D2C60-3AEA-1069-A2D7-08002B30309D}]
+
+;Сеть Microsoft
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{00028B00-0000-0000-C000-000000000046}]
+
+;Принтеры
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{2227A280-3AEA-1069-A2DE-08002B30309D}]
+
+;Портфель
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{85BBD920-42A0-1069-A2E4-08002B30309D}]
+
+;Удаленный доступ к сети
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{992CFFA0-F557-101A-88EC-00DD010CCC48}]
+
+;Интернет
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{FBF23B42-E3F0-101B-8488-00AA003E56F8}]
+
+;Назначенные задания
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}]
+
+;Шрифты
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{BD84B380-8CA2-1069-AB1D-08000948F534}]
+
+;Показывать версию Windows на Рабочем столе
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"PaintDesktopVersion"=dword:0
+
+;Запретить соединение удаленного доступа
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Запретить соединение удаленного доступа
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Запретить Объекты Групповых политик
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\System]
+
+;Запретить автозагрузку из ключа HKLM->Run
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableLocalMachineRun"=-
+
+;Запретить автозагрузку из ключа HKLM->RunOnce
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableLocalMachineRunOnce"=-
+
+;Запретить автозагрузку из ключа HKCU->Run
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableCurrentUserRun"=-
+
+;Запретить автозагрузку из ключа HKCU->RunOnce
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableCurrentUserRunOnce"=-
+
+;Запретить автозагрузку из ключа HKLM->Run
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableLocalMachineRun"=-
+
+;Запретить автозагрузку из ключа HKLM->RunOnce
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableLocalMachineRunOnce"=-
+
+;Запретить автозагрузку из ключа HKCU->Run
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableCurrentUserRun"=-
+
+;Запретить автозагрузку из ключа HKCU->RunOnce
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableCurrentUserRunOnce"=-
+
+;Размер иконок на рабочем столе (в пикселах)
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"Shell Icon Size"="32"
+
+;Кол-во цветов иконок
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"Shell Icon BPP"="16"
+
+;Показывать стрелки на lnk файлах
+[HKEY_CLASSES_ROOT\lnkfile]
+"IsShortcut"=""
+
+;Показывать стрелки на pif файлах
+[HKEY_CLASSES_ROOT\piffile]
+"IsShortcut"=""
+
+;Показывать стрелки на url файлах
+[HKEY_CLASSES_ROOT\InternetShortcut]
+"IsShortcut"=""
+
+;Путь к иконке значка стрелки
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Shell Icons]
+"29"="C:\\Program Files\\TCWL\\Utilites\\TweakUI.exe,3"
+
+;Не показывать "Ярлык для..." при создании новой иконки.
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"link"=hex:0
+
+;Переносить слова в имени иконок
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"IconTitleWrap"="1"
+
+;Не показывать "Ярлык для..." при создании новой иконки.
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"link"=-
+
+;Запретить запуск мастера Очистки каждые 60 дней
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Desktop\CleanupWiz]
+"NoRun"=dword:1
+
+;Включить переключ-е на русскую раскладку в DOS-приложениях
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout\DosKeybCodes]
+"00000409"="us"
+
+;Показ букв дисков
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer]
+"ShowDriveLettersFirst"=-
+
+;Отключить отладчик Dr.Watson
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AeDebug]
+"Auto"="0"
+
+;Установка альтернативного отладчика
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AeDebug]
+"Debugger"="drwtsn32 -p %ld -e %ld -g"
+
+;Запретить шифрование файловой системы EFS
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\EFS]
+"EfsConfiguration"=-
+
+;Показать пункты "Зашифровать", "Расшифровать" в контекстном меню
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"EncryptionContextMenu"=-
+
+;Автоматически завершать зависшие программы
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"AutoEndTasks"="1"
+
+;Время, по истечении которого программу считать зависшей (сек)
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"HungAppTimeout"="5000"
+
+;Завершать зависшее приложение через (сек)
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"WaitToKillAppTimeout"="10000"
+
+;Завершать зависший сервис через (сек)
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"WaitToKillServiceTimeout"="5000"
+
+;Автоматически завершать зависшие программы
+[HKEY_USERS\.DEFAULT\Control Panel\Desktop]
+"AutoEndTasks"="1"
+
+;Время, по истечении которого программу считать зависшей (сек)
+[HKEY_USERS\.DEFAULT\Control Panel\Desktop]
+"HungAppTimeout"="5000"
+
+;Завершать зависшее приложение через (сек)
+[HKEY_USERS\.DEFAULT\Control Panel\Desktop]
+"WaitToKillAppTimeout"="10000"
+
+;Завершать зависший сервис через (сек)
+[HKEY_USERS\.DEFAULT\Control Panel\Desktop]
+"WaitToKillServiceTimeout"="5000"
+
+;Расположение файлов HOST, LMHOST
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters]
+"DatabasePath"=hex(2):25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,53,79,73,74,65,6D,33,32,5C,64,72,69,76,65,72,73,5C,65,74,63,00
+
+;Запускать Оболочку и Проводник как раздельные процессы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"DesktopProcess"=-
+
+;Запускать папки в Проводнике как раздельные процессы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"SeparateProcess"=dword:0
+
+;Показывать колонку аттрибутов файла в Проводнике
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"ShowAttribCol"=-
+
+;Отображать в меню пункт "Отправить..."
+[HKEY_CLASSES_ROOT\AllFilesystemObjects\shellex\ContextMenuHandlers\Send To]
+@="{7BA4C740-9E81-11CF-99D3-00AA004AE837}"
+
+;Добавить пункт меню "Копировать в папку..."
+[-HKEY_CLASSES_ROOT\AllFilesystemObjects\shellex\ContextMenuHandlers\Copy To]
+
+;Добавить пункт меню "Переместить в папку..."
+[-HKEY_CLASSES_ROOT\AllFilesystemObjects\shellex\ContextMenuHandlers\Move To]
+
+;Добавить пункт "Коммандная строка..." в контекстное меню папок
+[-HKEY_CLASSES_ROOT\Directory\shell\Коммандная строка...\Command]
+
+;Отключить создание имен файлов в формате 8.3
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem]
+"NtfsDisable8dot3NameCreation"=dword:0
+
+;Отключить марку времени последнего доступа
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem]
+"NtfsDisableLastAccessUpdate"=-
+
+;Пускать 16-битные программы в отдельном адресном пространстве
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\WOW]
+"DefaultSeparateVDM"="no"
+
+;Команда для открытия всех типов файлов
+[-HKEY_CLASSES_ROOT\*\shell\open\command]
+
+;Название  пункта меню для открытия всех типов файлов
+[-HKEY_CLASSES_ROOT\*\shell\open]
+
+;Команда для открытия неизвестных типов файлов
+[-HKEY_CLASSES_ROOT\Unknown\shell\open\command]
+
+;Название пункта меню для открытия неизвестных типов файлов
+[-HKEY_CLASSES_ROOT\Unknown\shell\open]
+
+;Запускать Блокнот по вводу на bat-файлах
+[HKEY_CLASSES_ROOT\batfile\shell]
+@=-
+
+;Открывать Проводник при нажатии на "Мой компьютер"
+[-HKEY_CLASSES_ROOT\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}\shell\Open\Command]
+
+;Для ocx-файлов добавить пункт "Регистрация..."
+[-HKEY_CLASSES_ROOT\ocxfile\Shell\Регистрация...\command]
+
+;Для ocx-файлов добавить пункт "Отмена регистрации..."
+[-HKEY_CLASSES_ROOT\ocxfile\Shell\Отмена регистрации...\command]
+
+;Для dll-файлов добавить пункт "Регистрация..."
+[-HKEY_CLASSES_ROOT\dllfile\Shell\Регистрация...\command]
+
+;Для dll-файлов добавить пункт "Отмена регистрации..."
+[-HKEY_CLASSES_ROOT\dllfile\Shell\Отмена регистрации...\command]
+
+;Запретить доступ к файлам
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Запретить доступ к принтерам
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть управление доступом к файлам
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть управление доступом к принтерам
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Запретить доступ к файлам
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Запретить доступ к принтерам
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть управление доступом к файлам
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть управление доступом к принтерам
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Использовать классический вид поиска
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\CabinetState]
+"Use Search Asst"=-
+
+;Искать во всех типах файлов
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\ContentIndex]
+"FilterFilesWithUnknownExtensions"=dword:0
+
+;Поиск с учетом регистра
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"CaseSensitive"=dword:0
+
+;Просматривать вложенные папки
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"IncludeSubFolders"=dword:1
+
+;Поиск в скрытых файлах и папках
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"SearchHidden"=dword:1
+
+;Поиск во внешних хранилищах
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"SearchSlowFiles"=dword:1
+
+;Поиск в системных папках
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"SearchSystemDirs"=dword:1
+
+;Найти Файлы и Папки
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FindExtensions\Static\ShellSearch\0]
+@="&Файлы и папки..."
+
+;Найти Людей
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FindExtensions\Static\WabFind\0]
+@="&Людей..."
+
+;Найти в Интернете
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FindExtensions\Static\WebSearch\0]
+
+;Размер кеша настроек отображения папок (шаг 1)
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell]
+"BagMRU Size"=dword:5000
+
+;Размер кеша настроек отображения папок (шаг 2)
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam]
+"BagMRU Size"=dword:5000
+
+;Корректно отображать русские шрифты в программах
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\Fontmapper]
+@=-
+
+;Cглаживания экранных шрифтов
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"FontSmoothingType"=dword:1
+
+;Сглаживать неровности экранных шрифтов
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"FontSmoothing"="2"
+
+;Сглаживать неровности экранных шрифтов
+[HKEY_USERS\.DEFAULT\Control Panel\Desktop]
+"FontSmoothing"="2"
+
+;Разрешить расширенные настройки доступа к расшареным ресурсам
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Lsa]
+"ForceGuest"=dword:1
+
+;Емкость диска в процентах
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\LanmanServer\Parameters]
+"DiskSpaceThreshold"=-
+
+;Не обрабатывать прерывания контроллера жесткого диска
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\FileSystem]
+"VirtualHDIRQ"=-
+
+;При выходе из ждущего режима запрашивать пароль
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Windows\System\Power]
+
+;При выходе из ждущего режима запрашивать пароль
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\System\Power]
+
+;Не показывать Окно "Первое знакомство" при первом входе в систему
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoWelcomeScreen"=-
+
+;Не показывать Окно "Первое знакомство" при первом входе в систему
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoWelcomeScreen"=-
+
+;Скрыть апплет Административные утилиты в Панель Управления
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524153}]
+
+;Скрыть апплет Назначенные задания в Панель Управления
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}]
+
+;Скрыть апплет Принтеры и факсы в Панель Управления
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{2227A280-3AEA-1069-A2DE-08002B30309D}]
+
+;Скрыть апплет Сканеры и камеры в Панель Управления
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{E211B736-43FD-11D1-9EFB-0000F8757FCD}]
+
+;Скрыть апплет Папка меню "Пуск" в Панель Управления
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{48e7caab-b918-4e58-a94d-505519c795dc}]
+
+;Скрыть апплет Панель задач и меню "Пуск" в Панель Управления
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{0DF44EAA-FF21-4412-828E-260A8728E7F1}]
+
+;Скрыть апплет Сетевые подключения в Панель Управления
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{7007ACC7-3202-11D1-AAD2-00805FC1270E}]
+
+;Скрыть апплет Шрифты в Панель Управления
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524152}]
+
+;Скрыть апплет Свойства папки в Панель Управления
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{6DFD7C5C-2451-11d3-A299-00C04F8EF6AF}]
+
+;Скрыть апплет Специальные возможности
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"access.cpl"=-
+
+;Скрыть апплет Установка и удаление программ
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"appwiz.cpl"=-
+
+;Скрыть апплет Console Applet
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"console.cpl"=-
+
+;Скрыть апплет Дата и время
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"timedate.cpl"=-
+
+;Скрыть апплет Экран (Дисплей)
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"desk.cpl"=-
+
+;Скрыть апплет Факс
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"fax.cpl"=-
+
+;Скрыть апплет Установка оборудования
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"hdwwiz.cpl"=-
+
+;Скрыть апплет Инфракрасные порты
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"irprops.cpl"=-
+
+;Скрыть апплет Язык и региональные стандарты
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"intl.cpl"=-
+
+;Скрыть апплет Свойства обозревателя
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"inetcpl.cpl"=-
+
+;Скрыть апплет Игровые устройства
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"joy.cpl"=-
+
+;Скрыть апплет Лицензирование
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"liccpa.cpl"=-
+
+;Скрыть апплеты Мышь и Клавиатура
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"main.cpl"=-
+
+;Скрыть апплет Почта
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"mlcfg32.cpl"=-
+
+;Скрыть апплет Звуки и аудиоустройства
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"mmsys.cpl"=-
+
+;Скрыть апплет Настройки телефонии
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"modem.cpl"=-
+
+;Скрыть апплет Сетевые подключения
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"ncpa.cpl"="No"
+
+;Скрыть апплет Удаленный доступ
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"netcpl.cpl"=-
+
+;Скрыть апплет Netware Client
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"nwc.cpl"=-
+
+;Скрыть апплет Источники данных (ODBC)
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"odbccp32.cpl"="No"
+
+;Скрыть апплет PC Card
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"devapps.cpl"=-
+
+;Скрыть апплет Порты
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"ports.cpl"=-
+
+;Скрыть апплет Электропитание
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"powercfg.cpl"=-
+
+;Скрыть апплет Сканеры и камеры
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"sticpl.cpl"=-
+
+;Скрыть апплет Управление сервером
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"srvmgr.cpl"=-
+
+;Скрыть апплет Речь
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"sapi.cpl"=-
+
+;Скрыть апплет Система
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"sysdm.cpl"=-
+
+;Скрыть апплет Телефон и модем
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"telephon.cpl"=-
+
+;Скрыть апплет DirectX
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"directx.cpl"=-
+
+;Скрыть апплет Темы
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"themes.cpl"=-
+
+;Скрыть апплет TweakUI
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"tweakui.cpl"=-
+
+;Скрыть апплет Учетные записи пользователей
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"nusrmgr.cpl"=-
+
+;Скрыть апплет WSP Client
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"wspcpl32.cpl"=-
+
+;Скрыть апплет QuickTime
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"quicktime.cpl"=-
+
+;Скрыть апплет Norton Live Update
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"S32LUCP1.cpl"=-
+
+;Скрыть апплет Compaq Insight Agents
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"cpqmgmt.cpl"=-
+
+;Скрыть апплет X-Setup
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"xqxsetup.cpl"=-
+
+;Скрыть апплет X-Setup Pro
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"dcXSPApplet.cpl"=-
+
+;Скрыть апплет Настройки RealPlayer
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"prefscpl.cpl"=-
+
+;Скрыть апплет Быстрый поиск Office
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"findfast.cpl"=-
+
+;Скрыть апплет Window Blinds
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"wbcpl.cpl"=-
+
+;Скрыть апплет BDE Administrator
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"bdeadmin.cpl"=-
+
+;Скрыть апплет WinCustomizer
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"mxctlpnl.cpl"=-
+
+;Скрыть апплет SiSoftware Sandra
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"sancpl.cpl"=-
+
+;Скрыть апплет Neo Tweaker Professional
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"neotweaker.cpl"=-
+
+;Скрыть апплет AC3 Filter
+[HKEY_CURRENT_USER\Control Panel\don't load]
+"ac3filter.cpl"=-
+
+;A
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;B
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;C
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;D
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;E
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;F
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;G
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;H
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;I
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;J
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;K
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;L
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;M
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;N
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;O
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;P
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;Q
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;R
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;S
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;T
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;U
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;V
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;W
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;X
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;Y
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;Z
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;A
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;B
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;C
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;D
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;E
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;F
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;G
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;H
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;I
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;J
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;K
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;L
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;M
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;N
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;O
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;P
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;Q
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;R
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;S
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;T
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;U
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;V
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;W
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;X
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;Y
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;Z
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDrives"=-
+
+;Скрыть вкладку "Оборудование"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoHardwareTab"=-
+
+;Скрыть кнопку "Поиск" из панели инструментов проводника
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoShellSearchButton"=-
+
+;Скрыть кнопку "Поиск" из панели инструментов проводника
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoShellSearchButton"=-
+
+;Показывать изображение руки на расшаренных ресурсах
+[HKEY_CLASSES_ROOT\Network\SharingHandler]
+@="ntshrui.dll"
+
+;Показывать иконки bmp в виде содержимого файлов
+[HKEY_CLASSES_ROOT\Paint.Picture\DefaultIcon]
+@="shimgvw.dll,1"
+
+;Показывать *.dll файлы в виде первой найденной иконки
+[HKEY_CLASSES_ROOT\dllfile\DefaultIcon]
+@=hex(2):25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,53,79,73,74,65,6D,33,32,5C,73,68,65,6C,6C,33,32,2E,64,6C,6C,2C,2D,31,35,34,00
+
+;Показывать *.cpl файлы в виде иконки апплета
+[-HKEY_CLASSES_ROOT\cplfile\DefaultIcon]
+
+;Показывать *.ani файлы в виде иконок
+[HKEY_CLASSES_ROOT\anifile\DefaultIcon]
+@="%1"
+
+;Показывать *.cur файлы в виде иконок
+[HKEY_CLASSES_ROOT\curfile\DefaultIcon]
+@="%1"
+
+;Показывать *.drv файлы в виде иконок
+[-HKEY_CLASSES_ROOT\drvfile\DefaultIcon]
+
+;Показывать *.icl файлы в виде иконок
+[-HKEY_CLASSES_ROOT\iclfile\DefaultIcon]
+
+;Показывать *.il файлы в виде иконок
+[-HKEY_CLASSES_ROOT\ilfile\DefaultIcon]
+
+;Показывать *.nil файлы в виде иконок
+[-HKEY_CLASSES_ROOT\nilfile\DefaultIcon]
+
+;Показывать *.ocx файлы в виде иконок
+[-HKEY_CLASSES_ROOT\ocxfile\DefaultIcon]
+
+;Показывать *.scr файлы в виде иконок
+[-HKEY_CLASSES_ROOT\scrfile\DefaultIcon]
+
+;Показывать *.vbx файлы в виде иконок
+[-HKEY_CLASSES_ROOT\vbxfile\DefaultIcon]
+
+;Запускать окна Internet Explorer отдельными процессами
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\BrowseNewProcess]
+
+;Автозаполнение в строке адреса.
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\AutoComplete]
+"AutoSuggest"=-
+
+;Автозаполнение форм
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Main]
+"Use FormSuggest"=-
+
+;Автозаполнение имен пользователей и паролей в формах
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Main]
+"FormSuggest Passwords"=-
+
+;Выводить Запрос на сохранение пароля
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Main]
+"FormSuggest PW Ask"=-
+
+;Запретить изменение параметров Оформления
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Общие"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Безопасность"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Содержание"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Подключения"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Программы"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Конфиденциальность"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Дополнительно"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать только одну кнопку "Сертификаты"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать только одну кнопку "Сертификаты2"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать только одну кнопку "Издатели"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать настроеку уровней безопасности для Зон Интернета
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить добавлять сайты для Безопасности
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать доступ к изменению настроек Параметров безопасности
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить сохранение паролей для Автозаполнения
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Отключить Запрос на сохранение пароля
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить Мастер подключения к интернету
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить "Временнные файлы интернета" на вкладке "Общие"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Отключить кнопку "Сброс веб-параметров" на вкладке Программы
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить изменение параметров Оформления
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Общие"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Безопасность"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Содержание"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Подключения"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Программы"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Конфиденциальность"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Cкрыть вкладку "Дополнительно"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать только одну кнопку "Сертификаты"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать только одну кнопку "Сертификаты2"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать только одну кнопку "Издатели"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать настроеку уровней безопасности для Зон Интернета
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить добавлять сайты для Безопасности
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать доступ к изменению настроек Параметров безопасности
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить сохранение паролей для Автозаполнения
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Отключить Запрос на сохранение пароля
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить Мастер подключения к интернету
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить "Временнные файлы интернета" на вкладке "Общие"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Отключить кнопку "Сброс веб-параметров" на вкладке Программы
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить редактирование вкладки "Дополнительно"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать автоматическую настройку соединения
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Блокировать кнопку "Переместить"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Отключить "Календарь" и "Адресная кника" на вкладке Программы
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Блокировать кнопки "Сертификаты" и "Издатели" на вкладке Содержание
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить правку опции проверки броузера по умолчанию
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Цветов
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать доступ к изменению параметров Подключения
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить Мастер подключения
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Шрифтов
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Журнала
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить редактирование домашней страницы
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Языков
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Ссылок
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Отключить Электронная почта, Группы новостей и Связь по Интернету
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить редактирования Личных Сведений
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить изменение настроек Прокси-сервера
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать доступ к кнопкам "Ограничения доступа"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить редактирование Wallet
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить редактирование вкладки "Дополнительно"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать автоматическую настройку соединения
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Блокировать кнопку "Переместить"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Отключить "Календарь" и "Адресная кника" на вкладке Программы
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Блокировать кнопки "Сертификаты" и "Издатели" на вкладке Содержание
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить правку опции проверки броузера по умолчанию
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Цветов
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать доступ к изменению параметров Подключения
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить Мастер подключения
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Шрифтов
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Журнала
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить редактирование домашней страницы
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Языков
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить настройку Ссылок
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Отключить Электронная почта, Группы новостей и Связь по Интернету
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить редактирования Личных Сведений
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить изменение настроек Прокси-сервера
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Заблокировать доступ к кнопкам "Ограничения доступа"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить редактирование Wallet
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Блокировать пункт Справка
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Скрыть подпункт "Для пользователей Netscape" в меню Справка
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Скрыть подпункт "Отзывы и предложения" в меню Справка
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Скрыть подпункт "Полезный совет" в меню Справка
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Скрыть подпункт "Tutorial" в меню Справка
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Блокировать пункт Справка
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Скрыть подпункт "Для пользователей Netscape" в меню Справка
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Скрыть подпункт "Отзывы и предложения" в меню Справка
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Скрыть подпункт "Полезный совет" в меню Справка
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Скрыть подпункт "Tutorial" в меню Справка
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Путь к файлу Большого анимационного логотипа
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Toolbar]
+"BrandBitmap"=-
+
+;Путь к файлу Маленького анимационного логотипа
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Toolbar]
+"SmBrandBitmap"=-
+
+;Путь к файлу Большого статического логотипа
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Internet Explorer\Main]
+"BigBitmap"=-
+
+;Путь к файлу Маленького статического логотипа
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Internet Explorer\Main]
+"SmallBitmap"=-
+
+;Заголовок окна Internet Explorer
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Main]
+"Window Title"=-
+
+;Фон в панели инструментов в Internet Explorer
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Toolbar]
+"BackBitmap"=-
+
+;Фон в панели инструментов в Internet Explorer 5.0 и выше
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Toolbar]
+"BackBitmapIE5"=-
+
+;Страница запуска
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Main]
+"Start Page"="http://www.fargus.com/"
+
+;Страница поиска по умолчанию
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Main]
+"Search Page"="http://go.microsoft.com/fwlink/?LinkId=54896"
+
+;Система поиска по умолчанию
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\SearchUrl]
+@=-
+
+;Изменение пункта меню "Windows Update"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer]
+
+;Альтернативный Редактор кода HTML
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Internet Explorer\View Source Editor\Editor Name]
+@="C:\\Program Files\\Notepad++\\nppIExplorerShell.exe"
+
+;Использовать классический поиск в Internet Explorer (XP)
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Main]
+"Use Search Asst"=-
+
+;Всегда выводить подтверждение при скачивании
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить изменение Панелей кнопок
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить закрытие броузера
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить контекстное меню в окне броузера
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить изменение настроек броузера
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду Файл->Сохранить как...
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить Избранное
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду Файл->Создать новый файл
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить расширенное меню для пункта Создать
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoExpandedNewMenu"=-
+
+;Запретить команду Файл->Открыть
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду Файл->Найти файл
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить кнопки навигации "Назад" и "Вперед"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду "Открыть в новом окне"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Удалить пункты "Печать" и "Предварительный просмотр" из меню Файл
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить возможность загружать файлы из интернета
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить сохранение страницы вместе с картинками и скриптами
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Infodelivery\Restrictions]
+
+;Запретить полноэкранный режим
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду "Смотреть код HTML"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Удалить пункты "Почта" и "Новости"
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить Импорт и Экспорт настроек IE
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer]
+
+;Всегда выводить подтверждение при скачивании
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить изменение Панелей кнопок
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить закрытие броузера
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить контекстное меню в окне броузера
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить изменение настроек броузера
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду Файл->Сохранить как...
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить Избранное
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду Файл->Создать новый файл
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить расширенное меню для пункта Создать
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoExpandedNewMenu"=-
+
+;Запретить команду Файл->Открыть
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду Файл->Найти файл
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить кнопки навигации "Назад" и "Вперед"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду "Открыть в новом окне"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Удалить пункты "Печать" и "Предварительный просмотр" из меню Файл
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить возможность загружать файлы из интернета
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить сохранение страницы вместе с картинками и скриптами
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Infodelivery\Restrictions]
+
+;Запретить полноэкранный режим
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить команду "Смотреть код HTML"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Удалить пункты "Почта" и "Новости"
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Restrictions]
+
+;Запретить возможность настройки панелей
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions]
+
+;Запретить Адресную строку
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions]
+
+;Запретить панель кнопок
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions]
+
+;Запретить панель Ссылки
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions]
+
+;Удалить опцию выбора отображения панелей
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoBandCustomize"=-
+
+;Запретить возможность настройки Панелей IE
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoToolbarCustomize"=-
+
+;Запретить возможность настройки панелей
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions]
+
+;Запретить Адресную строку
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions]
+
+;Запретить панель кнопок
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions]
+
+;Запретить панель Ссылки
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions]
+
+;Удалить опцию выбора отображения панелей
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoBandCustomize"=-
+
+;Запретить возможность настройки Панелей IE
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoToolbarCustomize"=-
+
+;Название продукта
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion]
+"ProductName"="Microsoft Windows XP"
+
+;Имя пользователя
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion]
+"RegisteredOwner"="Admin"
+
+;Название организации
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion]
+"RegisteredOrganization"="Microsoft"
+
+;Показывать аттрибуты файлов в подсказках
+[HKEY_CLASSES_ROOT\*]
+"InfoTip"="prop:Type;DocAuthor;DocTitle;DocSubject;DocComments;Write;Size"
+
+;Включить анимацию окон Windows
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"MinAnimate"="0"
+
+;Запретить функцию гладкой прокрутки в Windows
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"SmoothScroll"=dword:0
+
+;Разрешить Перемещение всего окна
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"DragFullWindows"="1"
+
+;Перенос фокуса за мышью
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;При активации делать окно поверх всех
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Анимация меню
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Анимация раскрывающихся списков
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Плавный скроллинг в списках
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Градиент заголовков окна
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Подчеркивания в меню
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Показывать подсказки для кнопок в заголовке окна
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Плавное исчезновение меню
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Плавное исчезновение выбора
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Плавное появление посказок
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Плавное исчезновение посказок
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Тень курсора
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:0
+
+;Макс. число страниц
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management]
+"IoPageLockLimit"=-
+
+;Размер кэша второго уровня (Кб)
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management]
+"SecondLevelDataCache"=dword:0
+
+;Оптимизировать работу кеша для Серверов
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management]
+"LargeSystemCache"=dword:0
+
+;Заголовок окна
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"LegalNoticeCaption"=""
+
+;Текст в окне
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"LegalNoticeText"=""
+
+;A
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;B
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;C
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;D
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;E
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;F
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;G
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;H
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;I
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;J
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;K
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;L
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;M
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;N
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;O
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;P
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;Q
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;R
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;S
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;T
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;U
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;V
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;W
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;X
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;Y
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;Z
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;A
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;B
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;C
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;D
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;E
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;F
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;G
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;H
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;I
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;J
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;K
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;L
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;M
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;N
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;O
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;P
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;Q
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;R
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;S
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;T
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;U
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;V
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;W
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;X
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;Y
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;Z
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewOnDrive"=-
+
+;Файл Фонового рисунка
+[HKEY_USERS\.DEFAULT\Control Panel\Desktop]
+"Wallpaper"="%WINDIR%\\Startup.bmp"
+
+;Файл Фонового рисунка
+[HKEY_CURRENT_USER\Software\Microsoft\Internet Explorer\Desktop\SafeMode\General]
+"Wallpaper"=hex(2):25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,57,65,62,5C,53,61,66,65,4D,6F,64,65,2E,68,74,74,00
+
+;Запретить новый вид экрана приветствия XP
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"LogonType"=dword:1
+
+;Разрешить быстрое переключение пользователей
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"AllowMultipleTSSessions"=dword:1
+
+;Показывать аккаунт Администратора в окне Приветствия
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon\SpecialAccounts\UserList]
+"Administrator"=-
+
+;Альтернативный Экран приветствия Windows XP
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"UIHost"=hex(2):6C,6F,67,6F,6E,75,69,2E,65,78,65,00
+
+;Запретить показ кол-ва непрочитанных сообщений Windows Messenger
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\UnreadMail]
+
+;Цвет фона (Red Green Blue)
+[HKEY_USERS\.DEFAULT\Control Panel\Colors]
+"Background"="0 78 152"
+
+;Текст в заголовке окна диалога
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"Welcome"=-
+
+;Текст сообщения
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"LogonPrompt"=-
+
+;Отключить сообщение о недостатке свободного места на диске
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoLowDiskSpaceChecks"=dword:1
+
+;Отключить сообщение о недостатке свободного места на диске
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoLowDiskSpaceChecks"=-
+
+;Размер кэша для хранения иконок в Кб
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer]
+"Max Cached Icons"=-
+
+;Показывать всплывающие меню слева от курсора
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"MenuDropAlignment"=-
+
+;Задержка показа меню
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"MenuShowDelay"="200"
+
+;Запретить запуск консоли управления в авторском режиме
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\MMC]
+
+;Запрет запуск любой оснастки консоли управления
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\MMC]
+
+;Регенерации порта мыши PS/2
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\i8042prt\Parameters]
+"SampleRate"=-
+
+;Включить прослеживание активного окна курсором
+[HKEY_CURRENT_USER\Control Panel\Mouse]
+"ActiveWindowTracking"=dword:0
+
+;Высота площадки в пикселах
+[HKEY_CURRENT_USER\Control Panel\Mouse]
+"DoubleClickHeight"="4"
+
+;Ширина площадки в пикселах
+[HKEY_CURRENT_USER\Control Panel\Mouse]
+"DoubleClickWidth"="4"
+
+;Назначение функции Double click
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Logitech\MouseWare\CurrentVersion\SerialV\DoubleClick]
+
+;Цвет файла при подведении мыши
+[HKEY_CURRENT_USER\Control Panel\Colors]
+"HotTrackingColor"="0 0 128"
+
+;Включить автомат. перемещение курсора мыши на активную кнопку
+[HKEY_CURRENT_USER\Control Panel\Mouse]
+"SnapToDefaultButton"="0"
+
+;Число линий прокручиваемых при вращении колеса мыши
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"WheelScrollLines"="3"
+
+;Запускать файлы *.msi
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\Installer]
+"DisableMSI"=-
+
+;Запретить запуск msi-файлов со сменных носителей
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Windows\Installer]
+
+;Спрятать пункт "Управление" в контекстном меню "Мой компьютер"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoManageMyComputerVerb"=-
+
+;Показывать пункт "Сервисы..." в контекстном меню.
+[-HKEY_CLASSES_ROOT\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}\shell\Сервисы...\command]
+
+;Показывать папки общих документов в "Моем компьютере"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\DelegateFolders\{59031a47-3f72-44a7-89c5-5595fe6b30ee}]
+
+;Показывать иконку Корзина в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{645FF040-5081-101B-9F08-00AA002F954E}]
+
+;Показывать иконку Административные утилиты в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524153}]
+
+;Показывать иконку Панель Управления в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{21EC2O2O-3AEA-1O69-A2DD-08002b30309d}]
+
+;Показывать иконку Шрифты в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524152}]
+
+;Показывать иконку Сетевые подключения в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{7007ACC7-3202-11D1-AAD2-00805FC1270E}]
+
+;Показывать иконку Принтеры и Факсы в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{2227A280-3AEA-1069-A2DE-08002B30309D}]
+
+;Показывать иконку Программы в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{7be9d83c-a729-4d97-b5a7-1b7313c39e0a}]
+
+;Показывать иконку Сканеры и камеры в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{E211B736-43FD-11D1-9EFB-0000F8757FCD}]
+
+;Показывать иконку Назначенные задания в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}]
+
+;Показывать иконку Меню пуск в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{48e7caab-b918-4e58-a94d-505519c795dc}]
+
+;Показывать иконку Временные файлы интернет в Мой компьютер
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{7BD29E00-76C1-11CF-9DD0-00A0C9034933}]
+
+;Удалять символ ~ в коротких именах файлов
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem]
+"NameNumericTail"=-
+
+;Имя компа
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\ComputerName\ComputerName]
+"ComputerName"="POPRYGUN"
+
+;Рабочая группа
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"DefaultDomainName"="POPRYGUN"
+
+;Комментарии
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+@=-
+
+;Текущий юзверь
+[-HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\VxD\MSTCP]
+
+;Автоматически логиниться при загрузке Novell Netware
+[-HKEY_LOCAL_MACHINE\SOFTWARE\NOVELL\NWGINA\Login]
+
+;Имя пользователя
+[-HKEY_LOCAL_MACHINE\SOFTWARE\NOVELL\NWGINA\Login]
+
+;Пароль пользователя
+[-HKEY_LOCAL_MACHINE\SOFTWARE\NOVELL\NWGINA\Login]
+
+;Недоступность паролей Dial-Up
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Network\Real Mode Net]
+
+;Запретить обход Автоматического входа в систему
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"ForceAutoLogon"=-
+
+;Скрывать последнее имя пользователя
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"DontDisplayLastUserName"=dword:0
+
+;Ограничить кол-во автологинов
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"AutoLogonCount"=-
+
+;Автоматически логиниться при загрузке
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"AutoAdminLogon"="1"
+
+;Имя пользователя
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"DefaultUserName"="Admin"
+
+;Пароль пользователя
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"DefaultPassword"=-
+
+;Имя домена
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"DefaultDomainName"="POPRYGUN"
+
+;Запретить обработку клавиши SHIFT при входе в систему
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"IgnoreShiftOverride"=-
+
+;Не требовать нажатия Ctrl+Alt+Delete перед входом в систему
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"DisableCAD"=-
+
+;Удалить вкладку DFS
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDFSTab"=-
+
+;Скрыть Сервер или Рабочую станцию в общем списке
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters]
+"Hidden"=-
+
+;Скрыть значок "Вся сеть" из Сетевого окружения
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Запретить перечисление содержимого рабочей группы
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть значок "Вся сеть" из Сетевого окружения
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Запретить перечисление содержимого рабочей группы
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Cкрыть "Соседние компьютеры" в Сетевом окружении
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\NetworkCrawler\Objects\WorkgroupCrawler]
+"WorkgroupOnly"=-
+
+;Включить перезагрузку по <Shift>+<Ctrl>+<Alt>+<Delete>
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"EnableQuickReboot"=-
+
+;Разрешить кнопку [Завершить работу...] в диалоге аутентификации
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"ShutdownWithoutLogon"="0"
+
+;Не искать Назначенные задания на удаленых компьютерах
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\RemoteComputer\NameSpace\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}]
+
+;Не искать Принтеры задания на удаленых компьютерах
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\RemoteComputer\NameSpace\{2227A280-3AEA-1069-A2DE-08002B30309D}]
+
+;Запретить сетевой доступ к дисководам
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"AllocateFloppies"="0"
+
+;Запретить сетевой доступ к CD-ROM
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"AllocateCDRoms"="0"
+
+;Запретить сетевой доступ к сменным носителям
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"AllocateDASD"="0"
+
+;Поддержка больших TCP окон
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters]
+"Tcp1323Opts"=-
+
+;Разрешить повторную передачу данных (SACK - RFC 2018)
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters]
+"SackOpts"=-
+
+;Максимальное время Default Time to Live Setting
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters]
+"DefaultTTL"=-
+
+;Автоматически определять MTU
+[-HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\VxD\MSTCP]
+
+;Максимальный размер окна для приёма пакетов TCP/IP
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters]
+"TcpWindowSize"=-
+
+;Максимальный размер передаваемого блока данных MTU
+[-HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\0000]
+
+;Права анонимных пользователей
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\LSA]
+"RestrictAnonymous"=dword:0
+
+;Запретить новый алгоритм сортировки файлов в Проводнике
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStrCmpLogical"=-
+
+;Запретить новый алгоритм сортировки файлов в Проводнике
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStrCmpLogical"=-
+
+;Запретить встроенные функции записи CD
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoCDBurning"=-
+
+;Запретить встроенные функции записи CD
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoCDBurning"=-
+
+;Запретить редактирование вкладки "Типы файлов"
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoFileAssociate"=-
+
+;Запретить редактирование вкладки "Типы файлов"
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoFileAssociate"=-
+
+;Подчеркнутый шрифт по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"lfUnderline"=dword:0
+
+;Зачеркнутый шрифт по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"lfStrikeOut"=dword:0
+
+;Наклонный шрифт по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"lfItalic"=dword:0
+
+;Перенос по словам по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"fWrap"=dword:1
+
+;Показывать строку состояния по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"StatusBar"=dword:0
+
+;Num Lock включен при загрузке
+[HKEY_USERS\.DEFAULT\Control Panel\Keyboard]
+"InitialKeyboardIndicators"="0"
+
+;Запретить панель буфера обмена - Office 2000
+[-HKEY_CURRENT_USER\Software\Microsoft\Office\9.0\Common\General]
+
+;Запретить панель буфера обмена - Office XP
+[-HKEY_CURRENT_USER\Software\Microsoft\Office\10.0\Common\General]
+
+;Запретить панель буфера обмена - Office 2003
+[HKEY_CURRENT_USER\Software\Microsoft\Office\11.0\Common\General]
+"AcbControl"=dword:1
+
+;Запретить адаптивные меню в Office 2000
+[-HKEY_CURRENT_USER\Software\Microsoft\Office\9.0\Common\Toolbars]
+
+;Отключить отправку данных
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\10.0\Common]
+
+;Отключить соединение с сервером Майкрософт
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\10.0\Common]
+
+;Не высылать запрашиваемые файлы
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\10.0\Common]
+
+;Не высылать файлы особого рода
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Office\10.0\Common]
+
+;Отключить отправку данных
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Office\10.0\Common]
+
+;Отключить соединение с сервером Майкрософт
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Office\10.0\Common]
+
+;Не высылать запрашиваемые файлы
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Office\10.0\Common]
+
+;Не высылать файлы особого рода
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Office\10.0\Common]
+
+;Путь к acs-файлу персонажа
+[HKEY_CURRENT_USER\Software\Microsoft\Office\Common\Assistant]
+"AsstFile"=-
+
+;Путь к acs-файлу персонажа
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Office\Common\Assistant]
+
+;Запретить флажок "Использовать для всех файлов такого типа"
+[HKEY_CLASSES_ROOT\Unknown\shell\openas\command]
+@=hex(2):25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,73,79,73,74,65,6D,33,32,5C,72,75,6E,64,6C,6C,33,32,2E,65,78,65,20,25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,73,79,73,74,65,6D,33,32,5C,73,68,65,6C,6C,33,32,2E,64,6C,6C,2C,4F,70,65,6E,41,73,5F,52,75,6E,44,4C,4C,20,25,31,00
+
+;Спрятать окно системных папок слева
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32]
+
+;Убрать список файлов
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32]
+
+;Убрать кнопку Назад
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32]
+
+;Первая папка на панели быстрого доступа
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Вторая папка на панели быстрого доступа
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Третья папка на панели быстрого доступа
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Четвертая папка на панели бытсрого доступа
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Пятая папка на панели быстрого доступа
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Восстановить стандартную Панель быстрого доступа
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Спрятать окно системных папок слева
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32]
+
+;Убрать список файлов
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32]
+
+;Убрать кнопку Назад
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32]
+
+;Первая папка на панели быстрого доступа
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Вторая папка на панели быстрого доступа
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Третья папка на панели быстрого доступа
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Четвертая папка на панели бытсрого доступа
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Пятая папка на панели быстрого доступа
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Восстановить стандартную Панель быстрого доступа
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar]
+
+;Запретить редактирование Учетных записей
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Outlook Express]
+"No Modify Accts"=-
+
+;Расположение файлов почты и новостей Outlook Express 3.x,4.x
+[HKEY_CURRENT_USER\Software\Microsoft\Outlook Express]
+"Store Root"=-
+
+;Заголовок окна Outlook Express 4.0
+[HKEY_CURRENT_USER\Software\Microsoft\Outlook Express]
+"WindowTitle"=-
+
+;Показывать автоматически Панель параметров шрифта
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Applets\Paint\Text]
+
+;Разрешить обработку файла Autoexec.bat
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"ParseAutoexec"=-
+
+;Требовать алфавитно цифровой пароль Windows
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Отменить кэширование паролей
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Показывать пароли к расшаренным ресурсам звездочками
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Требовать алфавитно цифровой пароль Windows
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Отменить кэширование паролей
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Показывать пароли к расшаренным ресурсам звездочками
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Запретить сохранение паролей в Dial-Up-соединениях
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\RasMan\Parameters]
+"DisableSavePassword"=-
+
+;Запретить кнопку "Сменить пароль"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Запретить кнопку "Заблокировать"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Запретить кнопку "Сменить пароль"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"DisableChangePassword"=-
+
+;Запретить кнопку "Заблокировать"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"DisableLockWorkstation"=-
+
+;Путь к дистрибутиву Windows
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Setup]
+"SourcePath"="G:\\"
+
+;Директория загрузки системы
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Setup]
+"BootDir"="C:\\"
+
+;Директория Windows
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Setup]
+"WinDir"=-
+
+;Директория System32
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Setup]
+"SysDir"=-
+
+;Директория Program Files
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion]
+"ProgramFilesDir"="C:\\Program Files"
+
+;Директория Common Files
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion]
+"CommonFilesDir"="C:\\Program Files\\Common Files"
+
+;Директория Шрифтов
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"Fonts"="C:\\WINDOWS\\Fonts"
+
+;Директория Мои документы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"Personal"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,CC,EE,E8,20,E4,EE,EA,F3,EC,E5,ED,F2,FB,00
+
+;Директория Мои рисунки
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"My Pictures"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,CC,EE,E8,20,E4,EE,EA,F3,EC,E5,ED,F2,FB,5C,CC,EE,E8,20,F0,E8,F1,F3,ED,EA,E8,00
+
+;Директория Моя музыка
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"My Music"=-
+
+;Директория Рабочего стола
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"Desktop"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,D0,E0,E1,EE,F7,E8,E9,20,F1,F2,EE,EB,00
+
+;Директория Истории
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"History"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,4C,6F,63,61,6C,20,53,65,74,74,69,6E,67,73,5C,48,69,73,74,6F,72,79,00
+
+;Директория Главное меню\Программы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"Programs"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,C3,EB,E0,E2,ED,EE,E5,20,EC,E5,ED,FE,5C,CF,F0,EE,E3,F0,E0,EC,EC,FB,00
+
+;Директория Главное меню
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"Start Menu"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,C3,EB,E0,E2,ED,EE,E5,20,EC,E5,ED,FE,00
+
+;Директория Главное меню\Программы\Автозагрузка
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"Startup"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,C3,EB,E0,E2,ED,EE,E5,20,EC,E5,ED,FE,5C,CF,F0,EE,E3,F0,E0,EC,EC,FB,5C,C0,E2,F2,EE,E7,E0,E3,F0,F3,E7,EA,E0,00
+
+;Директория Документы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"Recent"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,52,65,63,65,6E,74,00
+
+;Директория Отправить...
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"SendTo"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,53,65,6E,64,54,6F,00
+
+;Директория Избранное
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders]
+"Favorites"=hex(2):25,55,53,45,52,50,52,4F,46,49,4C,45,25,5C,C8,E7,E1,F0,E0,ED,ED,EE,E5,00
+
+;Директория Мои документы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"Personal"="C:\\Documents and Settings\\Admin\\Мои документы"
+
+;Директория Мои рисунки
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"My Pictures"="C:\\Documents and Settings\\Admin\\Мои документы\\Мои рисунки"
+
+;Директория Моя музыка
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"My Music"=""
+
+;Директория Рабочего стола
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"Desktop"="C:\\Documents and Settings\\Admin\\Рабочий стол"
+
+;Директория Истории
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"History"="C:\\Documents and Settings\\Admin\\Local Settings\\History"
+
+;Директория Главное меню\Программы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"Programs"="C:\\Documents and Settings\\Admin\\Главное меню\\Программы"
+
+;Директория Главное меню
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"Start Menu"="C:\\Documents and Settings\\Admin\\Главное меню"
+
+;Директория Главное меню\Программы\Автозагрузка
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"Startup"="C:\\Documents and Settings\\Admin\\Главное меню\\Программы\\Автозагрузка"
+
+;Директория Документы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"Recent"="C:\\Documents and Settings\\Admin\\Recent"
+
+;Директория Отправить...
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"SendTo"="C:\\Documents and Settings\\Admin\\SendTo"
+
+;Директория Избранное
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders]
+"Favorites"="C:\\Documents and Settings\\Admin\\Избранное"
+
+;Запретить звуковое оповещение при системных ошибках
+[HKEY_CURRENT_USER\Control Panel\Sound]
+"Beep"="yes"
+
+;Состояние службы защиты файлов Windows
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"SFCDisable"=dword:0
+
+;Директория для файлов отката
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"SFCDllCacheDir"=-
+
+;Максим. размер папки защищенных файлов
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"SFCQuota"=dword:-1
+
+;Использовать прокси
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings]
+"ProxyEnable"=dword:0
+
+;Прокси сервер и порт
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings]
+"ProxyServer"=-
+
+;Не использование прокси сервер для локальных адресов
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings]
+"ProxyOverride"="*.local"
+
+;Запретить изменение настроек прокси
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;Запретить мастер подключения к интернету
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\Internet Explorer\Control Panel]
+
+;% Ограничение пропускной способности
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\Psched]
+
+;Число пакетов
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\Psched]
+
+;Запретить запуск редактора реестра
+[-HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Последний открытый ключ
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Applets\Regedit]
+"LastKey"="Мой компьютер\\HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\JuniperAccessService"
+
+;Команда для редактирования *.reg файлов
+[HKEY_CLASSES_ROOT\regfile\shell\edit\command]
+@=hex(2):25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,73,79,73,74,65,6D,33,32,5C,4E,4F,54,45,50,41,44,2E,45,58,45,20,25,31,00
+
+;Импортировать *.reg файлы без подтверждения
+[HKEY_CLASSES_ROOT\regfile\shell\open\command]
+@="regedit.exe \"%1\""
+
+;По умолчанию редактировать *.reg файлы а не импортировать в реестр
+[HKEY_CLASSES_ROOT\regfile\shell]
+@=-
+
+;Запретить запуск редактора реестра
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System]
+"DisableRegistryTools"=-
+
+;Запретить удаленное выключение Computer Browser Service
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\MrxSmb\Parameters]
+"RefuseReset"=-
+
+;Разрешение экрана (x,y)
+[-HKEY_LOCAL_MACHINE\Config\0001\Display\Settings]
+
+;Полностью отключить восстановление системы
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRestore]
+"DisableSR"=dword:1
+
+;Запрещает доступ к настройкам Восстановления системы
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows NT\SystemRestore]
+
+;Запретить запуск утилит Восстановления системы
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows NT\SystemRestore]
+
+;Время жизни точек восстановления (сек)
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRestore]
+"RPLifeInterval"=-
+
+;Запретить Active Desktop
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoActiveDesktop"=-
+
+;Запретить именение настроек Active Desktop
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoActiveDesktopChanges"=-
+
+;Принудительно использовать Active Desktop
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"ForceActiveDesktopOn"=-
+
+;Запретить изменение фонового рисунка
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить компоненты
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить добавление компонентов.
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить удаление компонентов
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить редактирование компонентов
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить закрытие панелей Active Desktop
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить перемещение панелей Active Desktop
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить фоновые рисунки разных форматов
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить Active Desktop
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoActiveDesktop"=-
+
+;Запретить именение настроек Active Desktop
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoActiveDesktopChanges"=-
+
+;Принудительно использовать Active Desktop
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"ForceActiveDesktopOn"=-
+
+;Запретить изменение фонового рисунка
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить компоненты
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить добавление компонентов.
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить удаление компонентов
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить редактирование компонентов
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить закрытие панелей Active Desktop
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить перемещение панелей Active Desktop
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Запретить фоновые рисунки разных форматов
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop]
+
+;Скрытие апплета Установка и удаление программ
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Запретить Изменение или удаление программ
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Запретить Добавление Программ
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Запретить Установку компонентов Windows
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Скрыть раздел Установка программы с CD-ROM или дискеты
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Скрыть раздел Установка программы от Майкрософт
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Спрятать опцию "Добавить программу из Сети"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Запускать по умолчанию визард компонентов Windows
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Скрыть Сведения о поддержке
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Скрытие апплета Установка и удаление программ
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Запретить Изменение или удаление программ
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Запретить Добавление Программ
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Запретить Установку компонентов Windows
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Скрыть раздел Установка программы с CD-ROM или дискеты
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Скрыть раздел Установка программы от Майкрософт
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Спрятать опцию "Добавить программу из Сети"
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Запускать по умолчанию визард компонентов Windows
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Скрыть Сведения о поддержке
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall]
+
+;Запретить изменение расположения папки Мои документы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisablePersonalDirChange"=-
+
+;Запретить изменение расположения папки Мои рисунки
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableMyPicturesDirChange"=-
+
+;Запретить изменение расположения папки Моя музыка
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableMyMusicDirChange"=-
+
+;Запретить изменение расположения папки Избранное
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableFavoritesDirChange"=-
+
+;Запретить изменение расположения папки Мои документы
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisablePersonalDirChange"=-
+
+;Запретить изменение расположения папки Мои рисунки
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableMyPicturesDirChange"=-
+
+;Запретить изменение расположения папки Моя музыка
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableMyMusicDirChange"=-
+
+;Запретить изменение расположения папки Избранное
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"DisableFavoritesDirChange"=-
+
+;Спрятать Панель Управления в меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoControlPanel"=-
+
+;Спрятать Панель Управления в меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoControlPanel"=-
+
+;Использовать классический вид панели управления
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"ForceClassicControlPanel"=-
+
+;Скрыть все элементы на Рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDesktop"=-
+
+;Отключить контекстное меню Проводника
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewContextMenu"=-
+
+;Удалить Мой компьютер с Рабочего стола и меню Пуск
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\NonEnum]
+
+;Cкрыть значок "Мое сетевое окружение" на Рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoNetHood"=-
+
+;Скрыть все элементы на Рабочем столе
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDesktop"=-
+
+;Отключить контекстное меню Проводника
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoViewContextMenu"=-
+
+;Удалить Мой компьютер с Рабочего стола и меню Пуск
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\NonEnum]
+"{20D04FE0-3AEA-1069-A2D8-08002B30309D}"=-
+
+;Cкрыть значок "Мое сетевое окружение" на Рабочем столе
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoNetHood"=-
+
+;Запретить настройку Дисплея
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрыть вкладку "Оформление"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрыть вкладку "Фон"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрыть вкладку "Заставка"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрыть вкладки "Настройка","Эффекты","Интернет"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Запретить настройку Дисплея
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoDispCPL"=-
+
+;Скрыть вкладку "Оформление"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoDispAppearancePage"=-
+
+;Скрыть вкладку "Фон"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoDispBackgroundPage"=-
+
+;Скрыть вкладку "Заставка"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoDispScrSavPage"=-
+
+;Скрыть вкладки "Настройка","Эффекты","Интернет"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoDispSettingsPage"=-
+
+;Заблокировать настройку клавиатуры
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoChangeKeyboardNavigationIndicators"=-
+
+;Заблокировать настройку "Видеоэффекты для меню и подсказок"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoChangeAnimation"=-
+
+;Заблокировать настройку клавиатуры
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoChangeKeyboardNavigationIndicators"=-
+
+;Заблокировать настройку "Видеоэффекты для меню и подсказок"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoChangeAnimation"=-
+
+;Запретить изменение стиля "Окон и кнопок"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Запретить изменение Цветов
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Запретить изменение Размера шрифта
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Спрятать вкладку "Экран:Темы"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoThemesTab"=-
+
+;Спрятать вкладку "Экран:Темы"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoThemesTab"=-
+
+;Использовать классический вид в Проводнике
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"ClassicShell"=-
+
+;Отключить сохранение параметров настройки при выходе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSaveSettings"=-
+
+;Фон Панели инструментов
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Internet Explorer\Toolbar]
+"BackBitmapShell"=-
+
+;Использовать маленькие иконки на панели инструментов
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"SmallIcons"=-
+
+;Запретить настройку панели инструментов
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoToolbarCustomize"=-
+
+;Удалить возможность изменять и скрывать панели инструментов
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoBandCustomize"=-
+
+;Удалить пункт меню "Файл" из Проводника
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoFileMenu"=-
+
+;Показывать скрытые системные файлы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"ShowSuperHidden"=dword:0
+
+;Показывать скрытые файлы и папки
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"Hidden"=dword:2
+
+;Удалить пункт Свойства папки
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoFolderOptions"=-
+
+;Учитывать регистр при показе файлов и папок
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"DontPrettyPath"=dword:0
+
+;Автоматически раскрывать папки в дереве каталогов
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"FriendlyTree"=dword:1
+
+;Использовать классический вид в Проводнике
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"ClassicShell"=-
+
+;Отключить сохранение параметров настройки при выходе
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSaveSettings"=-
+
+;Использовать маленькие иконки на панели инструментов
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"SmallIcons"=-
+
+;Запретить настройку панели инструментов
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoToolbarCustomize"=-
+
+;Удалить возможность изменять и скрывать панели инструментов
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoBandCustomize"=-
+
+;Удалить пункт меню "Файл" из Проводника
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoFileMenu"=-
+
+;Убрать пункт меню "Перезагрузить компьютер в режиме MS-DOS"
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\WinOldApp]
+
+;Запретить запуск MS-DOS-приложений
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\WinOldApp]
+
+;Запретить запуск MS-DOS-приложений
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\WinOldApp]
+
+;Отключение доступа к сети в Панели управления
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть вкладку "Идентификация"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть вкладку "Управление доступом"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть диалоговое окно "Управления совместным использованием файлов и принтеров"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Отключение доступа к сети в Панели управления
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть вкладку "Идентификация"
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть вкладку "Управление доступом"
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Скрыть диалоговое окно "Управления совместным использованием файлов и принтеров"
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Network]
+
+;Отключение доступа к паролям в Панели управления
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрыть вкладку "Удаленное управление"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрыть вкладку "Профили пользователей"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрыть вкладку "Смена паролей"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Отключение доступа к паролям в Панели управления
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoSecCPL"=-
+
+;Скрыть вкладку "Удаленное управление"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoAdminPage"=-
+
+;Скрыть вкладку "Профили пользователей"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoProfilePage"=-
+
+;Скрыть вкладку "Смена паролей"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoPwdPage"=-
+
+;Отключение добавления принтеров
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoAddPrinter"=-
+
+;Отключение удаления принтеров
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDeletePrinter"=-
+
+;Отключение добавления принтеров
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoAddPrinter"=-
+
+;Отключение удаления принтеров
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoDeletePrinter"=-
+
+;Отключение доступа к принтерам в Панели управления
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoPrinters"=-
+
+;Скрыть вкладки "Общие" и "Сведения" в свойствах принтера
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoPrinterTabs"=-
+
+;Отключение доступа к принтерам в Панели управления
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoPrinters"=-
+
+;Скрыть вкладки "Общие" и "Сведения" в свойствах принтера
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoPrinterTabs"=-
+
+;Удалить общие ярлыки из меню "Пуск"->"Программы"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoCommonGroups"=-
+
+;Удалить Мой компьютер из Меню "Пуск" и Рабочего стола
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\NonEnum]
+
+;Удалить папки "Документы" из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoRecentDocsMenu"=hex:0
+
+;Не запоминать открываемые документы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoRecentDocsHistory"=-
+
+;Очищать список Документы при выходе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"ClearRecentDocsOnExit"=-
+
+;Удалить пункт "Настройка" из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSetFolders"=-
+
+;Удалить пункт "Завершение сеанса ..." из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoLogOff"=-
+
+;Удалить пункт "Панель задач" в меню "Настройки" из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSetTaskbar"=-
+
+;Удалить команду "Выполнить" из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoRun"=-
+
+;Удалить команду "Найти" из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoFind"=-
+
+;Удалить папку "Избранное" из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoFavoritesMenu"=-
+
+;Запретить пункт Завершение работы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoClose"=-
+
+;Удалить общие ярлыки из меню "Пуск"->"Программы"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoCommonGroups"=-
+
+;Удалить Мой компьютер из Меню "Пуск" и Рабочего стола
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\NonEnum]
+"{20D04FE0-3AEA-1069-A2D8-08002B30309D}"=-
+
+;Удалить папки "Документы" из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoRecentDocsMenu"=-
+
+;Не запоминать открываемые документы
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoRecentDocsHistory"=-
+
+;Очищать список Документы при выходе
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"ClearRecentDocsOnExit"=-
+
+;Удалить пункт "Настройка" из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSetFolders"=-
+
+;Удалить пункт "Завершение сеанса ..." из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoLogOff"=-
+
+;Удалить пункт "Панель задач" в меню "Настройки" из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSetTaskbar"=-
+
+;Удалить команду "Выполнить" из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoRun"=-
+
+;Удалить команду "Найти" из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoFind"=-
+
+;Удалить папку "Избранное" из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoFavoritesMenu"=-
+
+;Запретить пункт Завершение работы
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoClose"=-
+
+;Убрать из меню "Пуск" группу "Административные утилиты"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"StartMenuAdminTools"="YES"
+
+;Запретить удаление и скрытие пункта "Завершение сеанса..."
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"ForceStartMenuLogoff"=-
+
+;Запретить удаление и скрытие пункта "Завершение сеанса..."
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"ForceStartMenuLogoff"=-
+
+;Запретить контекстное меню кнопки Пуск
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoChangeStartMenu"=-
+
+;Скрыть папки и файлы из верхней части меню
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuSubFolders"=-
+
+;Запретить скроллинг в меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"StartMenuScrollPrograms"="NO"
+
+;Запретить контекстное меню кнопки Пуск
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoChangeStartMenu"=-
+
+;Скрыть папки и файлы из верхней части меню
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuSubFolders"=-
+
+;Кол-во запоминаемых документов
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"MaxRecentDocs"=-
+
+;Скрыть пункт "Отображать команду "Завершение сеанса"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"StartMenuLogoff"=-
+
+;Удалить пункт Справка из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSMHelp"=-
+
+;Удалить пункт Сетевые соединения из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoNetworkConnections"=-
+
+;Удалить пункт Мои документы из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSMMyDocs"=-
+
+;Удалить пункт Мои рисунки из меню "Пуск".
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSMMyPictures"=-
+
+;Удалить пункт Моя музыка из меню "Пуск".
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuMyMusic"=-
+
+;Кол-во запоминаемых документов
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"MaxRecentDocs"=-
+
+;Скрыть пункт "Отображать команду "Завершение сеанса"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"StartMenuLogoff"=-
+
+;Удалить пункт Справка из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSMHelp"=-
+
+;Удалить пункт Сетевые соединения из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoNetworkConnections"=-
+
+;Удалить пункт Мои документы из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSMMyDocs"=-
+
+;Удалить пункт Мои рисунки из меню "Пуск".
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSMMyPictures"=-
+
+;Удалить пункт Моя музыка из меню "Пуск".
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuMyMusic"=-
+
+;Принудительно использовать классический вид кнопки Пуск
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSimpleStartMenu"=-
+
+;Удалить фиксированный список программ
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuPinnedList"=-
+
+;Удалить список часто используемых программ
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuMFUprogramsList"=-
+
+;Удалить имя пользователя из меню "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoUserNameInStartMenu"=-
+
+;Удалить команду Все программы кнопки "Пуск"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuMorePrograms"=-
+
+;Удаление пункта Сетевое окружение
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuNetworkPlaces"=-
+
+;Принудительно использовать классический вид кнопки Пуск
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoSimpleStartMenu"=-
+
+;Удалить фиксированный список программ
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuPinnedList"=-
+
+;Удалить список часто используемых программ
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuMFUprogramsList"=-
+
+;Удалить имя пользователя из меню "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoUserNameInStartMenu"=-
+
+;Удалить команду Все программы кнопки "Пуск"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuMorePrograms"=-
+
+;Удаление пункта Сетевое окружение
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoStartMenuNetworkPlaces"=-
+
+;Скрытие кнопки "Виртуальная память..."
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрытие кнопки "Файловая система..."
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрытие вкладки "Профили оборудования"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрытие вкладки "Устройства"
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Скрытие кнопки "Виртуальная память..."
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoVirtMemPage"=-
+
+;Скрытие кнопки "Файловая система..."
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoFileSysPage"=-
+
+;Скрытие вкладки "Профили оборудования"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoConfigPage"=-
+
+;Скрытие вкладки "Устройства"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+"NoDevMgrPage"=-
+
+;Кол-во кнопок для группировки
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"TaskbarGroupSize"=-
+
+;Скрыть область уведомлений
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer]
+
+;Удалить все панели инструментов с Панели задач
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer]
+
+;Заблокировать Панель задач
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer]
+
+;Скрыть часы на Панели задач
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer]
+
+;Кол-во кнопок для группировки
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"TaskbarGroupSize"=-
+
+;Скрыть область уведомлений
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer]
+
+;Удалить все панели инструментов с Панели задач
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer]
+
+;Заблокировать Панель задач
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer]
+
+;Скрыть часы на Панели задач
+[-HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer]
+
+;Запретить контекстное меню панели задач
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoTrayContextMenu"=-
+
+;Запретить контекстное меню панели задач
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoTrayContextMenu"=-
+
+;Разрешить маршрутизацию (роутинг)
+[-HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\VxD\MSTCP]
+
+;Размер буфера для хранения маршрутизируемых пакетов
+[-HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\VxD\MSTCP]
+
+;Количество одновременно маршрутизируемых пакетов
+[-HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\VxD\MSTCP]
+
+;Добавляет флажок "Запустить в отдельной области памяти"
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"MemCheckBoxInRunDlg"=-
+
+;Добавляет флажок "Запустить в отдельной области памяти"
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"MemCheckBoxInRunDlg"=-
+
+;Запретить запуск экранной заставки login.scr
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"ScreenSaveActive"="0"
+
+;Запретить запуск экранной заставки login.scr
+[HKEY_USERS\.DEFAULT\Control Panel\Desktop]
+"ScreenSaveActive"="1"
+
+;Показывать ресурсы С$ admin$ на Рабочей станции
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\LanmanServer\Parameters]
+"AutoShareWks"=-
+
+;Показывать ресурсы С$ admin$ на Сервере
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\LanmanServer\Parameters]
+"AutoShareServer"=-
+
+;Файл для запуска оболочки Windows
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"Shell"="Explorer.exe"
+
+;Показывать подсказки на эл-тах Проводника и Рабочего стола
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"ShowInfoTip"=dword:1
+
+;Корзина
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam\MUICache]
+"@C:\\WINDOWS\\system32\\SHELL32.dll,-22915"=-
+
+;Мой компьютер
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam\MUICache]
+"@%SystemRoot%\\system32\\SHELL32.dll,-22913"=-
+
+;Мои документы
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam\MUICache]
+"@C:\\WINDOWS\\system32\\SHELL32.dll,-22914"=-
+
+;Сеть
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam\MUICache]
+"@C:\\WINDOWS\\system32\\SHELL32.dll,-22912"=-
+
+;Панель Управления
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam\MUICache]
+"@C:\\WINDOWS\\system32\\SHELL32.dll,-31361"=-
+
+;Портфель
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam\MUICache]
+"@C:\\WINDOWS\\system32\\SHELL32.dll,-22978"=-
+
+;Internet Explorer 4.x
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam\MUICache]
+"@shdoclc.dll,-880"=-
+
+;Internet Explorer 5.x
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\ShellNoRoam\MUICache]
+"@shdoclc.dll,-881"=-
+
+;Запретить всплывающие подсказки Windows XP
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"EnableBalloonTips"=-
+
+;Выводить окно для ввода причины завершения работы
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Reliability]
+"ShutdownReasonUI"=dword:0
+
+;кол-во одновременных подключений
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings]
+"MaxConnectionsPer1_0Server"=-
+
+;кол-во подключений к сереверам в internet
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings]
+"MaxConnectionsPerServer"=-
+
+;Файл Заставки
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"scrnsave.exe"=-
+
+;Отключить оценку пароля ScreenSaver'а
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"ScreenSaveUsePassword"=-
+
+;Не использовать файл подкачки для хранения ядра системы
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management]
+"DisablePagingExecutive"=dword:0
+
+;Очищать файл подкачки при выходе из Windows
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management]
+"ClearPageFileAtShutdown"=dword:0
+
+;Автоматическая перезагрузка при сбое системы
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CrashControl]
+"AutoReboot"=dword:0
+
+;Автоматическая Перезагрузка только оболочки
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon]
+"AutoRestartShell"=dword:1
+
+;Отправлять административное оповещение
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CrashControl]
+"SendAlert"=dword:0
+
+;Записывать событие в системный журнал при сбое системы
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CrashControl]
+"LogEvent"=dword:1
+
+;Запись отладочной информации
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CrashControl]
+"CrashDumpEnabled"=dword:0
+
+;Расположение надписи в SysTray
+[HKEY_CURRENT_USER\Control Panel\International]
+"sTimeFormat"="H:mm:ss"
+
+;Техт надписи возле часов до 12:00
+[HKEY_CURRENT_USER\Control Panel\International]
+"s1159"=""
+
+;Техт надписи возле часов после 12:00
+[HKEY_CURRENT_USER\Control Panel\International]
+"s2359"=""
+
+;Время, отведенное на мигание (в секундах)
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"ForegroundLockTimeout"=dword:200000
+
+;Количество миганий
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"ForegroundFlashCount"=dword:3
+
+;Запретить Диспетчер задач
+[-HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System]
+
+;Запретить кеширование картинок(Thumbnail)
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"DisableThumbnailCache"=dword:1
+
+;Размер картинок в пикселах
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"ThumbnailSize"=-
+
+;Качество картинок в процентах %
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer]
+"ThumbnailQuality"=-
+
+;Интервал синхронизации часов компьютера с time-сервером в часах.
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\NtpClient]
+"SpecialPollInterval"=dword:604800
+
+;Включить режим UDMA66 на материнских платах Intel
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Class\{4D36E96A-E325-11CE-BFC1-08002BE10318}\0000]
+"EnableUDMA66"=-
+
+;Включить поддержку модемов Unimodem.
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\RAS\PROTOCOLS]
+
+;Обновление содержимого окон
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Update]
+"UpdateMode"=dword:1
+
+;Утилита архивации данных
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\BackupPath]
+@=hex(2):25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,73,79,73,74,65,6D,33,32,5C,6E,74,62,61,63,6B,75,70,2E,65,78,65,00
+
+;Утилита проверки дисков (chkdsk,scandisk)
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\ChkDskPath]
+
+;Утилита очистки системы
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\CleanupPath]
+@=hex(2):25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,73,79,73,74,65,6D,33,32,5C,63,6C,65,61,6E,6D,67,72,2E,65,78,65,20,2F,44,20,25,63,00
+
+;Утилита дефрагментации диска
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\DefragPath]
+@=hex(2):25,73,79,73,74,65,6D,72,6F,6F,74,25,5C,73,79,73,74,65,6D,33,32,5C,64,66,72,67,2E,6D,73,63,20,25,63,3A,00
+
+;Показывать выполняемые команды при запуске и выходе из системы
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System]
+"verbosestatus"=-
+
+;Автоматически раскрывать окна Code и Object
+[HKEY_CURRENT_USER\Software\Microsoft\Visual Basic\6.0]
+"MDIMaximized"=-
+
+;Файл Фонового рисунка
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"Wallpaper"="C:\\Documents and Settings\\Admin\\Local Settings\\Application Data\\Microsoft\\Wallpaper1.bmp"
+
+;Разрешить Tile Wallpaper
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"TileWallpaper"="0"
+
+;Способ вывода фонового рисунка
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"WallpaperStyle"="2"
+
+;Горизонтальная координата
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"Wallpaperoriginx"=-
+
+;Вертикальная координата
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"Wallpaperoriginy"=-
+
+;Дополнительный каталог обоев рабочего стола
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion]
+"WallPaperDir"=hex(2):25,53,79,73,74,65,6D,52,6F,6F,74,25,5C,57,65,62,5C,57,61,6C,6C,70,61,70,65,72,00
+
+;Отключить работу скриптов WSH
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows Script Host\Settings]
+"Enabled"=-
+
+;Отключить показ версии WSH
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows Script Host\Settings]
+"DisplayLogo"="1"
+
+;Запретить запуск удаленных скриптов (NT/2K/XP)
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows Script Host\Settings]
+"Remote"=-
+
+;Защита от вирусов в WHS скриптах
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows Script Host\Settings]
+"TrustPolicy"=-
+
+;Заголовок в Windows Media Player
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\WindowsMediaPlayer]
+
+;Разрешить Media Player'у проигрывать DVD диски
+[HKEY_CURRENT_USER\Software\Microsoft\MediaPlayer\Player\Settings]
+"EnableDVDUI"="yes"
+
+;Запретить смену скинов Windows Media Player
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\WindowsMediaPlayer]
+
+;Скин по умолчанию
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\WindowsMediaPlayer]
+
+;Высшее качество
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MediaPlayer\Settings\MP3Encoding]
+"HighRate"=dword:320000
+
+;Выше среднего
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MediaPlayer\Settings\MP3Encoding]
+"MediumHighRate"=dword:256000
+
+;Среднее качество
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MediaPlayer\Settings\MP3Encoding]
+"MediumRate"=dword:192000
+
+;Низкое качество
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MediaPlayer\Settings\MP3Encoding]
+"LowRate"=dword:128000
+
+;Cкрыть вкладку Сеть (Сервис-Параметры)
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\WindowsMediaPlayer]
+
+;Запретить автоматическое обновление Windows Media 7.0, 7.1 и 8.0
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\WindowsMediaPlayer]
+"DisableAutoUpdate"=dword:0
+
+;Запретить автоматическое обновление Windows Media 6.4
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MediaPlayer]
+"EnableAutoUpgrade"="no"
+
+;Запретить автоматическое скачивание кодеков
+[-HKEY_CURRENT_USER\Software\Policies\Microsoft\WindowsMediaPlayer]
+
+;Подтверждение при скачивании кодеков из интернета
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\MediaPlayer\Preferences]
+"UpgradeCodecPrompt"=dword:1
+
+;Посылать GUID Media Player в Microsoft
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\MediaPlayer\Preferences]
+"SendUserGUID"=hex:0
+
+;Заголовок в Windows Media Player
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\WindowsMediaPlayer]
+"TitleBar"=-
+
+;Запретить смену скинов Windows Media Player
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\WindowsMediaPlayer]
+"SetAndLockSkin"=-
+
+;Скин по умолчанию
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\WindowsMediaPlayer]
+"DefaultSkin"=-
+
+;Запретить Windows Update
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\WindowsUpdate\AU]
+
+;Параметры автоматического обновления
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\WindowsUpdate\AU]
+
+;День обновления по расписанию
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\WindowsUpdate\AU]
+
+;Время обновления в 24-часовом формате
+[-HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\WindowsUpdate\AU]
+
+;Отключить главное меню WinRAR
+[-HKEY_CURRENT_USER\Software\WinRAR\Policy]
+
+;Отключить диалог "Параметры", команды импорта/экспорта параметров
+[-HKEY_CURRENT_USER\Software\WinRAR\Policy]
+
+;Отключить главное меню WinRAR
+[-HKEY_LOCAL_MACHINE\Software\WinRAR\Policy]
+
+;Отключить диалог "Параметры", команды импорта/экспорта параметров
+[-HKEY_LOCAL_MACHINE\Software\WinRAR\Policy]
+
+;Разрешить плавную прокрутку в Word 97
+[-HKEY_CURRENT_USER\Software\Microsoft\Office\8.0\Word\Options]
+
+;Разрешить плавную прокрутку в Word 2000
+[-HKEY_CURRENT_USER\Software\Microsoft\Office\9.0\Word\Options]
+
+;Разрешить плавную прокрутку в Word XP
+[-HKEY_CURRENT_USER\Software\Microsoft\Office\10.0\Word\Options]
+
+;Разрешить плавную прокрутку в Word 2003
+[HKEY_CURRENT_USER\Software\Microsoft\Office\11.0\Word\Options]
+"NoLiveScrolling"=-
+
+;Спрятать иконку Корзина на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{645FF040-5081-101B-9F08-00AA002F954E}"=-
+
+;Спрятать иконку Административные утилиты на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{D20EA4E1-3957-11d2-A40B-0C5020524153}"=-
+
+;Спрятать иконку Портфель на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{85BBD92O-42A0-1O69-A2E4-08002B30309D}"=-
+
+;Спрятать иконку Панель Управления на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{21EC2O2O-3AEA-1O69-A2DD-08002b30309d}"=-
+
+;Спрятать иконку Шрифты на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{D20EA4E1-3957-11d2-A40B-0C5020524152}"=-
+
+;Спрятать иконку Журнал на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{FF393560-C2A7-11CF-BFF4-444553540000}"=-
+
+;Спрятать иконку Входящие на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{00020D75-0000-0000-C000-000000000046}"=-
+
+;Спрятать иконку Сеть Microsoft на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{00028B00-0000-0000-C000-000000000046}"=-
+
+;Спрятать иконку Мой компьютер на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{20D04FE0-3AEA-1069-A2D8-08002B30309D}"=dword:0
+
+;Спрятать иконку Мои документы на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{450D8FBA-AD25-11D0-98A8-0800361B1103}"=dword:0
+
+;Спрятать иконку Сеть на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{1f4de370-d627-11d1-ba4f-00a0c91eedba}"=-
+
+;Спрятать иконку Сетевые подключения на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{7007ACC7-3202-11D1-AAD2-00805FC1270E}"=-
+
+;Спрятать иконку Принтеры и Факсы на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{2227A280-3AEA-1069-A2DE-08002B30309D}"=-
+
+;Спрятать иконку Программы на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{7be9d83c-a729-4d97-b5a7-1b7313c39e0a}"=-
+
+;Спрятать иконку Сканеры и камеры на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{E211B736-43FD-11D1-9EFB-0000F8757FCD}"=-
+
+;Спрятать иконку Назначенные задания на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{D6277990-4C6A-11CF-8D87-00AA0060F5BF}"=-
+
+;Спрятать иконку Меню пуск на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{48e7caab-b918-4e58-a94d-505519c795dc}"=-
+
+;Спрятать иконку Временные файлы интернет на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{7BD29E00-76C1-11CF-9DD0-00A0C9034933}"=-
+
+;Спрятать иконку Web на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{BDEADF00-C265-11d0-BCED-00A0C90AB50F}"=-
+
+;Спрятать иконку Internet explorer на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\ClassicStartMenu]
+"{871C5380-42A0-1069-A2EA-08002B30309D}"=dword:1
+
+;Спрятать иконку Корзина на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{645FF040-5081-101B-9F08-00AA002F954E}"=-
+
+;Спрятать иконку Административные утилиты на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{D20EA4E1-3957-11d2-A40B-0C5020524153}"=-
+
+;Спрятать иконку Портфель на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{85BBD92O-42A0-1O69-A2E4-08002B30309D}"=-
+
+;Спрятать иконку Панель Управления на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{21EC2O2O-3AEA-1O69-A2DD-08002b30309d}"=-
+
+;Спрятать иконку Шрифты на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{D20EA4E1-3957-11d2-A40B-0C5020524152}"=-
+
+;Спрятать иконку Журнал на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{FF393560-C2A7-11CF-BFF4-444553540000}"=-
+
+;Спрятать иконку Входящие на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{00020D75-0000-0000-C000-000000000046}"=-
+
+;Спрятать иконку Сеть Microsoft на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{00028B00-0000-0000-C000-000000000046}"=-
+
+;Спрятать иконку Мой компьютер на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{20D04FE0-3AEA-1069-A2D8-08002B30309D}"=dword:0
+
+;Спрятать иконку Мои документы на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{450D8FBA-AD25-11D0-98A8-0800361B1103}"=dword:0
+
+;Спрятать иконку Сеть на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{1f4de370-d627-11d1-ba4f-00a0c91eedba}"=-
+
+;Спрятать иконку Сетевые подключения на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{7007ACC7-3202-11D1-AAD2-00805FC1270E}"=-
+
+;Спрятать иконку Принтеры и Факсы на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{2227A280-3AEA-1069-A2DE-08002B30309D}"=-
+
+;Спрятать иконку Программы на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{7be9d83c-a729-4d97-b5a7-1b7313c39e0a}"=-
+
+;Спрятать иконку Сканеры и камеры на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{E211B736-43FD-11D1-9EFB-0000F8757FCD}"=-
+
+;Спрятать иконку Назначенные задания на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{D6277990-4C6A-11CF-8D87-00AA0060F5BF}"=-
+
+;Спрятать иконку Меню пуск на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{48e7caab-b918-4e58-a94d-505519c795dc}"=-
+
+;Спрятать иконку Временные файлы интернет на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{7BD29E00-76C1-11CF-9DD0-00A0C9034933}"=-
+
+;Спрятать иконку Web на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{BDEADF00-C265-11d0-BCED-00A0C90AB50F}"=-
+
+;Спрятать иконку Internet explorer на рабочем столе
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel]
+"{871C5380-42A0-1069-A2EA-08002B30309D}"=dword:1
+
+;Отключить отчет об ошибках
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PCHealth\ErrorReporting]
+"DoReport"=dword:0
+
+;Сообщение об ошибках
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PCHealth\ErrorReporting]
+"ShowUI"=dword:0
+
+;Включить в Отчет об ошибках (ошибки ядра)
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PCHealth\ErrorReporting]
+"IncludeKernelFaults"=dword:0
+
+;Включить в Отчет об ошибках (программ от Майкрософт)
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PCHealth\ErrorReporting]
+"IncludeMicrosoftApps"=dword:0
+
+;Включить в Отчет об ошибках (компонентов Windows XP)
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PCHealth\ErrorReporting]
+"IncludeWindowsApps"=dword:0
+
+;Показ ошибок
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Windows]
+"ErrorMode"=dword:0
+
+;Отключить слежение Windows XP за пользователем
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"NoInstrumentation"=-
+
+;Windows Prefetcher сервис
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters]
+"EnablePrefetcher"=dword:0
+

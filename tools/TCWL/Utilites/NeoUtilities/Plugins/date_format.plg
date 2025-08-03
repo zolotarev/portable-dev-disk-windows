@@ -1,0 +1,44 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=date1,button
+flags=
+languages=english,russian 
+
+[english]
+name=Date format
+date1_title=Date format
+date1_info=
+button_title=Language
+
+[english_subjects]
+0=System\Date and Time
+1=Clock and Time
+
+[russian]
+name=Формат показа даты
+date1_title=Формат показа даты
+date1_info=Когда вы наводите на часы в системном трее то появляется подсказка, в которой отображается текущая дата. Вы можете изменить формат этой подсказки, так чтобы показывался день недели. Например измените данную строку на "dd MMMM yyyy 'г. - ' dddd" без двойных кавычек, или "ddd MMMM yyyу 'г.'"
+button_title=Язык и стандарты
+
+[russian_subjects]
+0=Система\Дата и Время
+1=Часы и Время
+
+[execute]
+refreshwindow=time
+
+[date1]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\International
+valname=sLongDate
+recommended=dd MMMM yyyy 'г. - ' dddd
+delete_value_if_empty=1
+default=
+
+[button]
+type=button
+run=control.exe INTL.CPL

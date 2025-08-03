@@ -1,0 +1,35 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=shell
+Languages=english,russian 
+
+[English]
+name=Alternative User Interface
+shell_title=Shell file path
+shell_info=This setting allows you to specify an alternate shell to use as the Windows user interface instead of the default explorer shell. Sample: progman.exe
+Restrictions=You may need to restart computer for the change to take effect.
+
+[English_subjects]
+0=System\Explorer
+
+[Russian]
+name=Использование альтернативной оболочки Windows
+shell_title=Файл для запуска оболочки Windows
+shell_info=Надоел Проводник в качестве оболочки Windows? Можно поставить любую программу, которая может случить в качестве такой оболочки, например, progman.exe, входящий в стандартную поставку Windows.
+Restrictions=Установки вступят в силу после перезагрузки компьютера.
+
+[Russian_subjects]
+0=Система\Проводник
+
+[shell]
+type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=Shell
+valtype=REG_SZ
+dialogbutton=open_file
+dialogfiltr=Exe files *.exe,*.com,*.bat|*.exe;*.com;*.bat
+default=explorer.exe

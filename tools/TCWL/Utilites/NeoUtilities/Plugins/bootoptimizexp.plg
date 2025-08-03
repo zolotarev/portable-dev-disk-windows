@@ -1,0 +1,51 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=bootopt,optim_flag
+languages=english,russian 
+flags=
+
+[english]
+name=Control Automatic Boot Disk Optimization
+bootopt_title=Enable Automatic Boot Disk Optimization
+bootopt_info=Windows XP includes a new feature that will automatically optimize the the disks on boot if required. This setting controls whether this feature is enabled.
+optim_flag_title=Automatic Boot Disk Optimization flag
+Restrictions=Restart Windows to take effect.
+
+[english_subjects]
+0=System\File system
+1=System SpeedUp
+
+[russian]
+name=Автоматическая оптимизация загрузочного диска
+bootopt_title=Разрешить автоматическую оптимизацию загрузочного диска
+bootopt_info=Windows XP включает новую особенность, которая автоматически оптимизирует загрузочный диск. Однако, по умолчанию эта функция заблокирована. Включение этой функции позволит на некоторое время уменьшить время загрузки, но со временем она будет становиться все медленнее. Происходит автоматическая дефрагментация при простое системы - если пользователь 10-30 минут после загрузки ОС не производил никаких операций. А потому может случиться так, что на вашей интенсивно используемой системе файлы окажутся не оптимизированы. Проверить, произошла ли оптимизация, можно посмотрев ниже следующий параметр. Если параметр включен то оптимизация произошла, иначе просто перегрузите ПК и оставьте его минут на тридцать в одиночестве - Windows сама все сделает, и ускорение следующей загрузки будет заметно даже на глаз. 
+optim_flag_title=Оптимизация загрузочного сектора успешно выполнена!
+optim_flag_info=Этот флаг показывает была ли выполнена оптимизация загрузочного сектора.
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+
+[bootopt]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Dfrg\BootOptimizeFunction
+ValName=Enable
+valtype=REG_SZ
+ValTrue=Y
+Default=0
+recommended=1
+
+[optim_flag]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Dfrg\BootOptimizeFunction
+ValName=OptimizeComplete
+valtype=REG_SZ
+ValTrue=Yes
+Default=0
+readonly=1

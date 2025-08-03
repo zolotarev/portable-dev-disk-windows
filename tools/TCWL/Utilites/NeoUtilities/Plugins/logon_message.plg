@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=Welcome
+languages=english,russian 
+flags=
+
+[english]
+name=Customize the Windows Logon and Security Dialog Title
+Welcome_title=Text in Windows Logon title
+Welcome_info=This setting allows you to add addition text to the title of the standard Windows Logon and Windows Security dialog boxes.
+Restriction=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\Login
+1=Names, titles, descriptions
+2=Dialogs
+
+[russian]
+name=Заголовок диалогов ввода паролей
+Welcome_title=Текст в заголовке окна диалога
+Welcome_info=Этот параметр дает вам возможность добавить любую надпись к заголовку стандартных диалогов ввода паролей и диалогов Безопасности. Т.е. при следующей смене юзера или при загрузке системы к заголовку окна прибавиться надпись которую вы напишите.
+Restriction=Для получения эффекта возможно потребуется перезагрузка Windows.
+
+[russian_subjects]
+0=Система\Логин
+1=Названия, надписи, описания
+2=Диалоги
+
+[Welcome]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=Welcome
+titletype=top
+default=

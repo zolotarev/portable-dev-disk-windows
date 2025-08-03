@@ -1,0 +1,91 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=autoendtasks,AppTimeout,WaitTimeout,WaitTimeoutSrv
+Languages=english,russian 
+
+[English]
+name=Control Non-Responding Applications
+autoendtasks_title=Automatically Close Non-Responding Applications
+autoendtasks_info=Occasionally when Windows NT shuts down, a task will return as 'Not Responding' and you are given the option to end the task. This tweak automatically closes any non-responding applications.
+AppTimeout_title=Timeout for Non-Responding Applications (sec)
+AppTimeout_info=This setting controls the amount of time to wait before the system task manager automatically terminates hung applications. Time in seconds.
+WaitTimeout_title=The default time-out before ending the task (sec)
+WaitTimeout_info=
+WaitTimeoutSrv_title=The default time-out before ending the service (sec)
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[Russian]
+name=Контроль над зависшими программами
+info=Примечание: При установке слишком малых значений в указанных ключах могут возникнуть проблемы с автозавершением запущенных задач, так как приложение может длительное время не отвечать на запросы в случае достаточно большой загруженности процессора или работой с другими программами.
+autoendtasks_title=Автоматически завершать зависшие программы
+autoendtasks_info=Вы можете разрешить системе автоматически завершать зависшие процессы. Система ожидает, когда процесс завершится, и если время завершения процесса превышает значение таймаута (см. ниже), то появлятеся диалоговое окно Завершение работы, указывающее, что приложение зависло.
+AppTimeout_title=Время, по истечении которого программу считать зависшей (сек)
+AppTimeout_info=Иногда программа зависает, т.е. не реагирует на обращение к ней. Приходится принудительно закрывать его (например, через Диспетчер задач. Этот параметр определяет время, по прошествии которого не отвечающее приложение считается зависшим (по умолчанию 20 секунд). Измените данный строковый параметр на необходимое значение. Время в секундах.
+WaitTimeout_title=Завершать зависшее приложение через (сек)
+WaitTimeout_info=Этот параметр задает время ожидания перед завершением зависшего приложения. Измените данный строковый параметр на необходимое значение. Меньшее значение ускоряет процесс завершения работы, но это может привести к тому, что будут закрываться не зависшие приложения. По умолчанию интервал равен 20 сек.
+WaitTimeoutSrv_title=Завершать зависший сервис через (сек)
+WaitTimeoutSrv_info=Помните, что слишком значительное уменьшение значения этого параметра не позволит системе корректно завершить запущенные сервисы, что может сказаться на стабильности загрузки. Во время завершения работы, система уведомляет все сервисы и дает каждому сервису время на корректное закрытие. По истечении этого времени система уничтожает сервис. При этом некоторые параметры настройки сервиса могут быть не сохранены. Поэтому, если при уменьшении значения система становится нестабильной, рекомендуется попробовать увеличить это значение до тех пор, пока система не будет полностью стабильной. Restrictions=Установки вступят в силу после перезагрузки системы.
+
+
+[autoendtasks]
+type=checkbox
+rootkeyallusers=HKEY_USERS
+keypathallusers=\.DEFAULT\Control Panel\Desktop
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=AutoEndTasks
+valtype=REG_SZ
+valtrue=1
+Default=0
+
+[AppTimeout]
+type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+rootkeyallusers=HKEY_USERS
+keypathallusers=\.DEFAULT\Control Panel\Desktop
+ValName=HungAppTimeout
+valtype=REG_SZ
+scale=0.001
+Default=5
+recommended=1
+
+
+[WaitTimeout]
+type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+rootkeyallusers=HKEY_USERS
+keypathallusers=\.DEFAULT\Control Panel\Desktop
+ValName=WaitToKillAppTimeout
+valtype=REG_SZ
+scale=0.001
+Default=20
+recommended=3
+
+[WaitTimeoutSrv]
+type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+rootkeyallusers=HKEY_USERS
+keypathallusers=\.DEFAULT\Control Panel\Desktop
+ValName=WaitToKillServiceTimeout
+valtype=REG_SZ
+scale=0.001
+Default=20
+recommended=3
+
+[russian_subjects]
+0=Система\Ошибки
+1=Ускорение работы системы
+2=Решение проблем
+3=Часы и Время
+
+[english_subjects]
+0=System\Errors
+1=System SpeedUp
+2=Troubleshooting
+3=Clock and Time

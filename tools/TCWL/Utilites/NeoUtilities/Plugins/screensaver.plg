@@ -1,0 +1,43 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=ssactive
+flags=
+languages=english,russian 
+
+[english]
+name=Preventing the Logon Screensaver from Launching
+ssactive_title=Disable Launching Logon Screensaver
+ssactive_info=Windows has a default screen saver called login.scr, which runs even if no screen saver has been selected. This can present a security risk, as it can allow a local user to replace login.scr with another program and have it launched with system privileges. If disabling is not an option an alternative screen saver can be used by modifying the value of 'SCRNSAVE.EXE' in the same to key, to equal the full path of the screen saver you wish to use.
+Restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\ScreenSaver
+1=Security
+2=Multimedia
+
+[russian]
+name=Запрет на запуск экранной заставки
+ssactive_title=Запретить запуск экранной заставки login.scr
+ssactive_info=Windows NT,2000,XP имеет заданный по умолчанию хранитель экрана login.scr, который запускается, даже если хранитель экрана не был выбран. Это может создать угрозу защите, поскольку позволяет локальному пользователю заменить login.scr другой программой, связанной с системными привилегиями.
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Система\Экранная заставка
+1=Безопасность
+2=Мультимедиа
+
+[ssactive]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_USERS
+keypath=\Control Panel\Desktop
+keypathallusers=\.DEFAULT\Control Panel\Desktop
+valtype=reg_sz
+ValName=ScreenSaveActive
+recommended=1
+ValTrue=0
+valfalse=1
+Default=0

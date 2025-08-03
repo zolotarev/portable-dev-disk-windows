@@ -1,0 +1,40 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=showservices
+languages=english,russian 
+flags=
+
+[english]
+name=Show Verbose Security Status Messages
+showservices_title=Show Verbose Security Status Messages
+showservices_info=This setting allows you to configure Windows so that you receive verbose startup, shutdown, logon, and logoff status messages. This may be helpful to in troubleshooting slow startup, shutdown, logon, or logoff behaviour.
+Restriction=Restart Windows for the change to take effect.
+
+
+[russian]
+name=ѕоказ выполн€емых команд при запуске и выходе из системы
+showservices_title=ѕоказывать выполн€емые команды при запуске и выходе из системы
+showservices_info=ѕоказывает информацию о выполн€емых процессах во врем€ загрузки системы. ѕоможет быстро вы€снить, на запуск чего система тратит много времени и если возможно, отключить не нужные сервисы.
+Restriction=“ребуетс€ перезагрузка системы дл€ вступлени€ изменений в силу.
+
+
+[showservices]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
+valtype=reg_dword
+ValName=verbosestatus
+valtrue=1
+valfalse=0
+Default=0
+recommended=1
+
+[russian_subjects]
+0=—истема\«агрузка
+
+[english_subjects]
+0=System\Run
+

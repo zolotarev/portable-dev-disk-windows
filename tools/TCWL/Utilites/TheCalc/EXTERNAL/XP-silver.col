@@ -1,0 +1,16 @@
+[Main]
+Name=XP-серебристая
+[Form]
+Form=$00e3dfe0
+TopBorderEnd=$00e4e4e4
+TopBorderStart=$00b6b6b6
+BottomBorderStart=$00dbdbdb
+BottomBorderEnd=$006d6d6d
+Picture=$006d6d6d
+Display=clWhite
+DisplayFont=$00000000
+Menus=$00ffffff
+[AllButtons]
+Start=$00ffffff
+End=$00c9b8b4
+NonActive=$00e3dfe0

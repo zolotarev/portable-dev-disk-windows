@@ -1,0 +1,35 @@
+[main]
+plugintype=ini
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+inifilename=boot.ini
+objects=timeout
+languages=english,russian 
+
+[english]
+name=Duration that the Startup List is Displayed
+timeout_title=Duration that the Startup List is Displayed (Time in seconds)
+timeout_info=This setting allows you to change the default 30 second timeout for the Startup List which normally allows you time to choose and boot an alternative operating system. Set the value to the number of seconds between 1 and 999. To make Windows boot instantly change this value to "0" (i.e. timeout=0). To make Windows wait indefinitely change this value to "-1" (i.e. timeout=-1). 
+
+[russian]
+name=»зменение значени€ по умолчанию времени ожидани€ выбора OS
+timeout_title=¬рем€ ожидани€ выбора OS в секундах
+timeout_info=Ёта установка управл€ет временем, в течении которого Windows, будет ожидать выбора установленной по умолчанию OS, перед загрузкой системы. »зменить значение параметра "timeout" (по умолчанию равное '30'), на количество секунд времени ожидани€. „тобы Windows не загружалась, пока выбор не определен, измените Ётот параметр на -1.
+
+[timeout]
+type=spinedit
+section=boot loader
+valname=timeout
+recommended=5
+default=30
+
+[russian_subjects]
+0=—истема\«агрузка
+1=”скорение загрузки системы
+2=„асы и ¬рем€
+[english_subjects]
+0=System\Run
+1=System start faster
+2=Clock and Time

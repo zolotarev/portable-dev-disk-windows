@@ -1,0 +1,75 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=98,ME,2000,XP,2003
+objects=disautorun,disautorun1,disautorun2,disautorun3
+languages=english,russian 
+flags=
+
+[english]
+name=Disable Run Commands Specified in the Registry
+info=This restriction is used to disable the ability to run startup programs specified in the registry when Windows launches.
+disautorun_title=Disable HKLM->Run section
+disautorun1_title=Disable HKLM->RunOnce section
+disautorun2_title=Disable HKCU->Run section
+disautorun3_title=Disable HKCU->RunOnce section
+Restrictions=Restart Windows for change to take effect
+
+[english_subjects]
+0=System\Run
+1=System start faster
+2=Restrictions
+
+[russian]
+name=Запрет на автозагрузку из ключей реестра
+info=Существуют способы наложения запрета на автозагрузку программ через записи в реестре: например вы можете запретить запуск программ, прописанных в подраздел Run раздела LOCAL MACHINE и т.д.
+disautorun_title=Запретить автозагрузку из ключа HKLM->Run
+disautorun1_title=Запретить автозагрузку из ключа HKLM->RunOnce
+disautorun2_title=Запретить автозагрузку из ключа HKCU->Run
+disautorun3_title=Запретить автозагрузку из ключа HKCU->RunOnce
+Restrictions=Перезагрузите Windows для получения эффекта
+
+[disautorun]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+valtype=reg_dword
+ValName=DisableLocalMachineRun
+valtrue=1
+Default=0
+
+[disautorun1]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+valtype=reg_dword
+ValName=DisableLocalMachineRunOnce
+valtrue=1
+Default=0
+
+[disautorun2]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+valtype=reg_dword
+ValName=DisableCurrentUserRun
+valtrue=1
+Default=0
+
+[disautorun3]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+valtype=reg_dword
+ValName=DisableCurrentUserRunOnce
+valtrue=1
+Default=0
+
+[russian_subjects]
+0=Система\Загрузка
+1=Запреты

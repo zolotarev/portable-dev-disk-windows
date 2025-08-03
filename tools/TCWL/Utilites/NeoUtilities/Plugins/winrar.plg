@@ -1,0 +1,56 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=Menu,Settings
+languages=english,russian 
+flags=
+
+[english] 
+name=WinRAR
+Menu_title=Disable WinRAR Main menu
+Menu_info=
+Settings_title=Disable change Options in WinRar
+Settings_info=
+Restrictions=Restart WinRAR.
+
+[english_subjects]
+0=Programs
+1=Restrictions
+2=Multimedia
+
+[russian]
+name=WinRAR
+Menu_title=Отключить главное меню WinRAR
+Menu_info=При работе в многопользовательской среде может потребоваться запретить доступ к меню и настройкам WinRAR, оставив в распоряжении пользователя лишь основной набор функций, доступных с панели инструментов. Этот параметр отключает главное меню WinRAR.
+Settings_title=Отключить диалог "Параметры", команды импорта/экспорта параметров
+Settings_info=При работе в многопользовательской среде может потребоваться запретить доступ к меню и настройкам WinRAR, оставив в распоряжении пользователя лишь основной набор функций, доступных с панели инструментов. Этот параметр отключает диалог "Параметры", команды импорта/экспорта параметров и контекстное меню панели инструментов.
+Restrictions=Перезапустите WinRAR.
+
+[russian_subjects]
+0=Программы
+1=Запреты
+2=Мультимедиа
+
+[Menu]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\WinRAR\Policy
+ValName=Menu
+ValType=Reg_dword
+valtrue=0
+valfalse=1
+default=0
+
+[Settings]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\WinRAR\Policy
+ValName=Settings
+ValType=Reg_dword
+valtrue=0
+valfalse=1
+default=0

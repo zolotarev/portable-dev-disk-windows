@@ -1,0 +1,88 @@
+[main]
+version=2.2
+date=30.07.2004
+author=Copyright Kostenjuk K. V. 
+support=XP,2003
+objects=restoredis,DisableSR,DisableConfig,RPLifeInterval,button
+languages=english,russian 
+
+[english]
+name=Disable System Restore Tools and Settings
+info=Note: These settings will not stop Windows from making automatic System Checkpoints, but will disable access to restore them.
+DisableConfig_title=Disable System Restore on Start Menu
+DisableConfig_info=Disable the System Restore tools on the Start menu (Start > Programs > Accessories > System Tools > System Restore).
+DisableSR_title=Restrict Access to System Restore Settings
+DisableSR_info=Disable System Restore Settings link in the System Restore interface and the Control Panel > System > System Restore page.
+RPLifeInterval_title=Restore points life time (seconds)
+RPLifeInterval_info=
+restoredis_title=Disable System Restore completely
+restoredis_info=
+button_title=System Restore
+restrictions=Changes take effect immediately.
+
+[english_subjects]
+0=System\File system
+1=Security
+
+[russian]
+name=Запреты Восстановления системы
+info=Замечание: эти запреты не остановят создание автоматических точек восстановления Windows, но запрещают доступ к их восстановлению.
+DisableConfig_title=Запретить запуск утилит Восстановления системы
+DisableConfig_info=Запрещает запуск утилит восстановления системы в меню пуск (Пуск > Прогаммы > Стандартные > Системные утилиты > Восстановление системы).
+DisableSR_title=Запрещает доступ к настройкам Восстановления системы
+DisableSR_info=Запрещает запуск утилиты восстановления системы в меню пуск (Пуск > Прогаммы > Стандартные > Системные утилиты > Восстановление системы) и скрывавет вкладку Панель управления > Система > Восстановление системы.
+RPLifeInterval_title=Время жизни точек восстановления (сек)
+RPLifeInterval_info=
+restoredis_title=Полностью отключить восстановление системы
+restoredis_info=Для восстановления системы Windows XP тратит довольно много места, даже не смотря на то, что многие пользователи не пользуются данной возможность или даже не знают что это такое. Если вы не пользуетесь восстановлением системы, можете отключить её, также компьютер не будет тратить время на создание очередных "точек восстановления". Данную опцию также можно включить/отключить в Свойствах системы на вкладке "Восстановление системы".
+button_title=Восстановление системы
+restrictions=Изменения вступают в силу немедленно.
+
+[russian_subjects]
+0=Система\Файловая система
+1=Безопасность
+
+[DisableConfig]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Policies\Microsoft\Windows NT\SystemRestore
+ValName=DisableConfig
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+
+[DisableSR]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Policies\Microsoft\Windows NT\SystemRestore
+ValName=DisableSR
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+
+[RPLifeInterval]
+Type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRestore
+ValName=RPLifeInterval
+valtype=REG_DWORD
+default=7776000
+width=80
+
+[restoredis]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRestore
+ValName=DisableSR
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+dbllist=DisableConfig,DisableSR,RPLifeInterval
+dblvalue=1
+
+[Button]
+type=button
+run={sysdir}\restore\rstrui.exe

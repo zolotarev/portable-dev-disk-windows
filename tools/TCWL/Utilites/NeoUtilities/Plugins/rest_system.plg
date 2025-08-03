@@ -1,0 +1,85 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=hidevirtual,hidefilesyst,hidehard,hidedevice,SYS	
+Languages=english,russian 
+
+[english]
+name=System
+info=System Properties Restrictions
+hidevirtual_title=Hide the Virtual Memory Button
+hidevirtual_info=This option hides the Virtual Memory button from the System icon on the Control Panel.
+hidefilesyst_title=Hide the File System Button
+hidefilesyst_info=This option hides the File System button from the System icon on the Control Panel.
+hidehard_title=Hide the Hardware Profiles Page
+hidehard_info=This setting when enabled hides the Hardware Profiles page from the System icon on the Control Panel.
+hidedevice_title=Hide the Device Manager Page
+hidedevice_info=This setting controls whether the Device Manager, under Control Panel / System is visible.
+SYS_title=System
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+
+[Russian]
+name=Система
+info=Ограничение свойств системы
+hidevirtual_title=Скрытие кнопки "Виртуальная память..."
+hidevirtual_info=Этот параметр скрывает кнопку "Виртуальная память..." на вкладке "Быстродействие" в свойствах системы.
+hidefilesyst_title=Скрытие кнопки "Файловая система..."
+hidefilesyst_info=Этот параметр скрывает кнопку "Файловая система..." на вкладке "Быстродействие" в свойствах системы.
+hidehard_title=Скрытие вкладки "Профили оборудования"
+hidehard_info=Когда этот параметр включен, вкладка "Профили оборудования" будет скрыта в свойствах системы.
+hidedevice_title=Скрытие вкладки "Устройства"
+hidedevice_info=Этот параметр управляет видимостью вкладки "Устройства" в свойствах системы.
+sys_title=Система
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+
+[hidevirtual]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoVirtMemPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[hidefilesyst]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoFileSysPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[hidehard]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoConfigPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[hidedevice]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoDevMgrPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[sys]
+Type=button
+run=control.exe Sysdm.cpl,,3

@@ -1,0 +1,104 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=NoToolbarOptions,NoAddressBar,NoToolBar,NoLinksBar,NoBandCustomize,NoToolbarCustomize
+languages=english,russian 
+flags=
+
+[english]
+name=Internet Explorer Toolbar Restrictions
+info=These restrictions allow you to selectively control which toolbars are available in Internet Explorer, including the Address, Tool and Links bars.
+NoToolbarOptions_title=Disable the ability to change toolbar selection
+NoAddressBar_title=Disable the address bar
+NoToolBar_title=Disable the tool bar
+NoLinksBar_title=Disable the links bar
+NoBandCustomize_title=Remove the Option to Change or Hide Toolbars
+NoBandCustomize_info=By default users are able to select which toolbars are displayed either be right clicking the toolbar itself, or by changing the options from the View menu. This tweak locks the toolbars, removing the ability to change which are displayed.
+NoToolbarCustomize_title=Disable the Ability to Customize Toolbars
+NoToolbarCustomize_info=By right clicking on a toolbar you are usually given the option to Customize, which allows you to change which functions are available from the toolbar. This tweak allows you to disable that function.
+Restrictions=You may need to log-off for the change to take effect.
+
+[english_subjects]
+0=Programs\Internet Explorer
+1=Internet
+3=Restrictions
+
+[russian]
+name=Запреты Панелей Internet Explorer
+info=Здесь вы можете запретить отображение некоторых панелей кнопок, строки статуса, панели ссылок, адресной панели и др.
+NoToolbarOptions_title=Запретить возможность настройки панелей
+NoAddressBar_title=Запретить Адресную строку
+NoToolBar_title=Запретить панель кнопок
+NoLinksBar_title=Запретить панель Ссылки
+NoBandCustomize_title=Удалить опцию выбора отображения панелей
+NoBandCustomize_info=По умолчанию пользователь может выбрать какие панели будут отображаться через контекстное меню Панелей или через соответствующий пункт меню "Вид"->"Панели". Этот параметр удалит контекстное меню на панелях управления и пункт "Вид"->"Панели".
+NoToolbarCustomize_title=Запретить возможность настройки Панелей IE
+NoToolbarCustomize_info=При клике правой кнопкой мыши на Панели кнопок вы обычно можете настроить какие Панели будут отображаться а какие нет. Этот параметр запретить эту возможность.
+Restrictions=Возможно потребуется перезагрузка Explorer.
+
+[russian_subjects]
+0=Программы\Internet Explorer
+1=Интернет
+3=Запреты
+
+[NoToolbarOptions]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions
+ValName=NoToolbarOptions
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoAddressBar]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions
+ValName=NoAddressBar
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoToolBar]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions
+ValName=NoToolBar
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoLinksBar]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Toolbars\Restrictions
+ValName=NoLinksBar
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoBandCustomize]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoBandCustomize
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoToolbarCustomize]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoToolbarCustomize
+Valtype=REG_DWORD
+valtrue=1
+default=0

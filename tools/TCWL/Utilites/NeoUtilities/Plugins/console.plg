@@ -1,0 +1,37 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=autorun
+Languages=english,russian 
+
+[English]
+name=Run Startup Programs in a Command Prompt
+autorun_title=Startup Programs in a Command Prompt
+autorun_info=This setting allows you to specify commands or programs to be automatically executed whenever a command processor is launched. For example, to set environment variables or parameters using a batch file. Sample: c:\batch\environ.bat
+restrictions=The changes will take effect the next time the command processor is used.
+
+[English_subjects]
+0=System\File system
+1=Console and DOS apps
+2=Dialogs
+
+[Russian]
+name=Автоматическое выполнение команды, при запуске консоли
+autorun_title=Путь к командном файлу
+autorun_info=Опция позволяет указать командный файл, который будет запускаться каждый раз при запуске консоли. Примечание: путь к файлу необходимо указывать по правилу 8.3 (например, "C:\DOCUME~1\dmc\РАБОЧИ~1\Autocm.cmd")
+restrictions=Чтобы настройка вступила в силу, необходимо перезапустить консоль.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=DOS, Консоль
+2=Диалоги
+
+[autorun]
+type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Command Processor
+ValName=AutoRun
+dialogbutton=open_file
+default=

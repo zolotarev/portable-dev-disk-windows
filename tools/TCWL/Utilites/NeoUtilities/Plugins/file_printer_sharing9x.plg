@@ -1,0 +1,85 @@
+[main]
+version=1.0
+date=30.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=FileSharing,PrinterSharing,FileSharingControl,PrinterSharingControl
+Languages=english,russian 
+
+[English]
+name=File and Printer Sharing
+FileSharing_title=Disable File Sharing 
+FileSharing_info=When file sharing is installed it allows users to make services available to other users on a network, this functionality can be disabled by changing this setting.
+PrinterSharing_title=Disable Printer Sharing 
+PrinterSharing_info=When printer sharing is installed it allows users to make services available to other users on a network, this functionality can be disabled by changing this setting.
+FileSharingControl_title=Hide the file sharing controls
+FileSharingControl_info=Enabling this options hides the file sharing controls, stopping users from disabling or creating new file shares.
+PrinterSharingControl_title=Hide the printer sharing controls
+PrinterSharingControl_info=Enabling this options hides the printer sharing controls, stopping users from disabling or creating new printer shares.
+Restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Network
+1=Security
+2=Restrictions
+
+[Russian]
+name=Сетевой доступ к файлам и принтерам
+FileSharing_title=Запретить доступ к файлам
+FileSharing_info=При включении это параметра убираются пункты меню и страницы диалогов, отвечающие за разделение файловых ресурсов. Управление разделением файлов исчезает также из приложения "Сеть" в "Панели Управления". Пока действует ограничение, внесенное политикой, файлы не только нельзя разделить, но и включить саму эту возможность. Хотя, при активизации, разделение файлов блокируется, и разделенные ресурсы перестают быть таковыми, сами списки разделенных ресурсов с параметрами доступа не обнуляются.
+PrinterSharing_title=Запретить доступ к принтерам
+PrinterSharing_info=При включенном параметре в диалоговых окнах для управления настройками принтеров убираются пункты меню и страницы, отвечающие их разделение. Как ни странно, но приложение "Сеть" в "Панели Управления" не претерпевает изменений.
+FileSharingControl_title=Скрыть управление доступом к файлам
+FileSharingControl_info=При включении это параметра из интерфейса пользователя Windows убираются пункты меню и страницы диалогов. Исчезает кнопка из приложения "Сеть" в "Панели Управления", отвечающая за разделение ресурсов. Однако разделение файловых ресурсов не блокируется, раннее разделенные ресурсы остаются таковыми; пользователь лишается возможности разделять новые ресурсы или изменять параметры разделения для уже существующих.
+PrinterSharingControl_title=Скрыть управление доступом к принтерам
+PrinterSharingControl_info=При включении это параметра из интерфейса пользователя Windows убираются пункты меню и страницы диалогов. В отличие от политики "Скрытие элементов управления для разделения файлов" кнопка из приложения "Сеть" в "Панели Управления", отвечающая за разделение ресурсов не убирается и остается доступным помещаемое окно для активизации разделения принтеров. Само разделение принтеров также не блокируется. Принтеры, разделенные раннее, остаются разделенными, просто, после активизации политики, пользователь лишен возможности разделять новые принтеры или изменять параметры разделения для уже существующих.
+Restrictions=Для вступления изменений в силу перезагрузите Windows.
+
+[russian_subjects]
+0=Система\Сеть
+1=Безопасность
+2=Запреты
+
+[FileSharing]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoFileSharing
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+
+[PrinterSharing]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoPrintSharing
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+
+[FileSharingControl]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoFileSharingControl
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+
+[PrinterSharingControl]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoFilePrintControl
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0

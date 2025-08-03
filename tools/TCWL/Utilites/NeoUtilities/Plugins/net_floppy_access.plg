@@ -1,0 +1,64 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=floppy,cdrom,DASD
+Languages=english,russian 
+
+[English]
+name=Secure Access to Drives
+floppy_title=Disable network access to floppy Drives
+floppy_info=This setting determines whether data in the floppy disk drive is accessible to other users. Because the floppy disk drive is a volume, by default it is shared as an administrative share on the network. If the value of this entry is 1, the floppy disk drive is allocated to the user as part of the interactive logon process and, therefore, only the current user can access it. This prevents administrators and remote users (and even the same user at a different workstation) from accessing the drive while the current user is logged on. The drive is shared again when the current user logs off. Note: This value entry satisfies, in part, the C2 security requirement that you must be able to secure removable media.
+cdrom_title=Disable network access to CD-ROM Drives
+cdrom_info=This setting determines whether data in the CD-ROM drive is accessible to other users. Because the CD-ROM drive is a volume, by default, it is shared as an administrative share on the network. If the value of this entry is 1, the CD-ROM drive is allocated to the user as part of the interactive logon process and, therefore, only the current user can access it. This prevents administrators and remote users (and even the same user at a different workstation) from accessing the drive while the current user is logged on to the computer. The drive is shared again when the current user logs off the computer. Note: This value entry satisfies, in part, the C2 security requirement that you must be able to secure removable media.
+DASD_title=Disable network access to Removable Drives
+DASD_info=This setting determines whether the ability to access removable drives is available to other users.
+restrictions=Restart Windows for the change to take effect.
+
+[Russian]
+name=—етевой доступ к различным типам носителей
+floppy_title=«апретить сетевой доступ к дисководам
+floppy_info=Ётот параметр определ€ет, €вл€ютс€ ли данные на гибком диске доступными дл€ других пользователей. ќн частично удовлетвор€ет требовани€м защиты C2  дл€ сменных средств. √ибкие диски по умолчанию предназначены дл€ совместного использовани€ в сети. ≈сли этот параметр включен, то только текущий пользователь сможет обращатьс€ к гибким дискам. Ёто не позволит администраторам и удаленным пользовател€м (и даже пользовател€м одной рабочей станции) получить доступ к дискам, во врем€ использовани€ текущим пользователем компьютера. ƒиски снова станут доступным, когда текущий пользователь выйдет из компьютера.
+cdrom_title=«апретить сетевой доступ к CD-ROM
+cdrom_info=Ётот параметр определ€ет, €вл€ютс€ ли данные на диске CD-ROM доступными дл€ других пользователей. ќн частично удовлетвор€ет требовани€м защиты C2 дл€ сменных средств. ƒиск CD-ROM по умолчанию предназначен дл€ совместного использовани€ в сети. ≈сли этот параметр включен, то только текущий пользователь сможет обратитьс€ к диску CD-ROM. Ёто не позволит администраторам и удаленным пользовател€м (и даже пользовател€м одной рабочей станции) получить доступ к диску, во врем€ использовани€ текущим пользователем компьютера. ƒиск снова станет доступным, когда текущий пользователь выйдет из компьютера.
+DASD_title=«апретить сетевой доступ к сменным носител€м
+DASD_info=
+restrictions=ѕерезагрузите Windows дл€ получени€ эффекта.
+
+[floppy]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=AllocateFloppies
+valtype=REG_SZ
+valtrue=1
+default=0
+
+[cdrom]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=AllocateCDRoms
+valtype=REG_SZ
+valtrue=1
+default=0
+
+[DASD]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=AllocateDASD
+valtype=REG_SZ
+valtrue=1
+valfalse=0
+default=0
+
+[russian_subjects]
+0=—истема\—еть
+1=Ѕезопасность
+2=«апреты
+[english_subjects]
+0=System\Network
+1=Security
+2=Restrictions

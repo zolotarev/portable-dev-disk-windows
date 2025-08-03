@@ -1,0 +1,42 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=pcspeak
+languages=english,russian 
+flags=
+
+[english]
+name=PC Speaker Beeping on Errors
+pcspeak_title=Disable PC Speaker Beeping on Errors
+pcspeak_info=If you get annoyed by the beeps and noises coming from your PC speaker but can't find a way to turn it off, then use this tip to disable it.
+Restrictions=You may need to log off or restart Windows for the change to take effect.
+
+[english_subjects]
+0=Hardware
+1=Errors
+2=Multimedia
+
+[russian]
+name=Динамик (PC Speaker)
+pcspeak_title=Запретить звуковое оповещение при системных ошибках
+pcspeak_info=Если Вас раздражают гудки и шумы, исходящие из вашего динамика, то включите данный параметр.
+Restrictions=Вы должны войти перезагрузить Windows для вступления изменений в силу.
+
+[russian_subjects]
+0=Железо
+1=Ошибки
+2=Мультимедиа
+
+[pcspeak]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Sound
+ValName=Beep
+valtype=REG_SZ
+ValTrue=No
+ValFalse=Yes
+CaseSensitivity=0
+default=0
+recommended=1

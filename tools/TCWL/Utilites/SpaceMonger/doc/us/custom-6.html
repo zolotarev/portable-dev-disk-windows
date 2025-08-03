@@ -1,0 +1,534 @@
+
+<HTML>
+
+<HEAD>
+<TITLE>SpaceMonger Customization / Actions</TITLE>
+<LINK REL="top" HREF="index.html" TITLE="User's Manual">
+<LINK REL="up" HREF="custom.html" TITLE="Languages and Customization">
+<LINK REL="first" HREF="custom.html#introduction" TITLE="1. Introduction">
+<LINK REL="prev" HREF="custom-5.html" TITLE="5. Key Bindings">
+<LINK REL="last" HREF="custom-6.html" TITLE="6. Actions">
+</HEAD>
+
+<NO-SPACEMONGER>
+	<BODY BGCOLOR="#FFFFFF" TEXT="#000000" LINK="#0000FF" ALINK="#FF0000" VLINK="#0000FF"
+		MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0 BOTTOMMARGIN=0 TOPMARGIN=0>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#7F7F7F" WIDTH=100% ALIGN=CENTER><FONT SIZE=-2>&nbsp;</FONT><BR><FONT SIZE=+2 COLOR="#FFFFFF"><B>
+	SpaceMonger Customization
+	</B></FONT><BR><FONT SIZE=-2>&nbsp;</FONT></TD></TR>
+	</TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F3F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+	<P ALIGN=RIGHT><NOBR>[ Prev: <A HREF="custom-5.html">5. Key Bindings</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom.html">Contents</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0><TR>
+	<TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD><TD>
+	&nbsp;<BR>
+</NO-SPACEMONGER>
+
+<A NAME="actions"></A>
+<!--************************************************************************-->
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+6. Actions
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>SpaceMonger performs its work when it receives <I>Actions</I>, which are
+short strings like <KBD>open</KBD> and <KBD>zoom-in</KBD> that tell it what
+to do.  Menus, push-buttons, key-presses, and even mouse clicks generate
+Actions.  You can set Actions for menus, push-buttons, and key-presses, but
+the Action for each mouse button is hard-wired into the program.</P>
+
+<P>There are five kinds of actions that SpaceMonger knows about.  They are
+<I>Built-In</I>, <I>Program Launcher</I>, <I>Opener</I>, <I>Help</I>, and
+<I>Composite</I>.</P>
+
+</BLOCKQUOTE>
+
+<A NAME="built-in"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+6a. Built-In Actions
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>There are lots of actions that instruct SpaceMonger to perform various
+built-in tasks:</P>
+
+<DL>
+
+<DT><TT><B>abort</B></TT></DT>
+	<DD>Exit the program immediately, without waiting for any
+		currently-active tasks (like file copying) to complete.</DD>
+
+<DT><TT><B>close</B></TT></DT>
+	<DD>Synonym for <B>exit</B> and <B>quit</B>.
+		Closes the program.  Same as pressing the X-button in the corner.</DD>
+
+<DT><TT><B>exec</B> [<I>(path)</I>] <I>program</I> <I>args...</I></TT></DT>
+	<DD>Run an external program.  See full details below.</DD>
+
+<DT><TT><B>exit</B></TT></DT>
+	<DD>Synonym for <B>close</B> and <B>quit</B>.
+		Closes the program.  Same as pressing the X-button in the corner.</DD>
+
+<DT><TT><B>help</B> <I>help-file-name</I></TT></DT>
+	<DD>Opens a file in the help window.  See full details below.</DD>
+
+<DT><TT><B>set-drive-bar</B> drives|tree|recycle-bin</TT></DT>
+	<DD>Changes the current contents of the left-side drive bar.  Same as
+		clicking on the drop-down menu above the drive bar.</DD>
+
+<DT><TT><B>set-root</B> <I>path</I></TT></DT>
+	<DD>Changes the root-location to the selected path.  Same as
+		typing a path in the root-location box and pressing Enter.</DD>
+
+</DL>
+
+</BLOCKQUOTE>
+
+<A NAME="launcher"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+6b. Program Launcher Actions
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>SpaceMonger has the ability to run other programs to perform various
+tasks.  A <I>launching</I> action looks like one of these lines:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0><TR><TD>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+exec (C:\Windows) Notepad.exe                                                   
+
+exec (C:\Windows) Notepad.exe "Some File.txt"
+
+exec C:\Windows\Explorer.exe
+
+exec (C:\) "C:\Program Files\SpaceMonger.exe" C:\
+</XMP>
+</TD></TR></TABLE>
+
+<P>In general, then, a launching action looks like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF" WIDTH=100%><TR><TD WIDTH=100%>
+<KBD>exec ( </KBD><I>initial-path</I><KBD> ) </KBD><I>program-name [parameters]</I><BR>
+<BR>
+<KBD>exec </KBD><I>program-name [parameters]</I><BR>
+<BR>
+</TD></TR></TABLE>
+
+</TD></TR></TABLE>
+
+<P>Launching actions are available in two forms; the first kind allows you
+to specify an initial path for the program to start in; the second kind
+simply assumes that the program should start in the root directory of whatever
+disk or folder you're currently browsing in the program.</P>
+
+<P>Let's look at the examples.  The first example switches into the
+<KBD>C:\Windows</KBD> directory and then runs <KBD>Notepad.exe</KBD>, searching
+for it first in the <KBD>C:\Windows</KBD> directory and then trying the
+various directories listed below.</P>
+
+<P>The second example does the same as the first, but provides a <I>parameter</I>
+to the program: <KBD>"Some File.txt"</KBD>.  Notepad knows that its first
+parameter is a file to be opened.  Other programs do different things with
+their parameters; consult their documentation to find out what.</P>
+
+<P>The third example launches the Windows Explorer in the root path of the
+currently viewed disk or folder.</P>
+
+<P>And the fourth example demonstrates that if you have a program to run that
+contains spaces in its name, you will need to surround the name with quotation
+marks to ensure that the system knows how to find it.</P>
+
+<P>If a full pathname is <I>not</I> provided for a program, then it will
+be searched for in the following order:</P>
+<OL>
+<LI>The given initial path, if any</LI>
+<LI>SpaceMonger's installation directory (usually "C:\Program Files\SpaceMonger")</LI>
+<LI>The Windows system directory (usually "C:\Windows\System" or "C:\WinNT\System32")</LI>
+<LI>The Windows 16-bit system directory (usually "C:\Windows\System" or "C:\WinNT\System")</LI>
+<LI>The Windows directory (usually "C:\Windows" or "C:\WinNT")</LI>
+<LI>The directories listed in the PATH environment variable, if any</LI>
+</OL>
+
+</BLOCKQUOTE>
+
+<A NAME="opener"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+6c. Opener Actions
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>In some cases, you don't want to run a program in an action; you simply
+want to open a specific file using whatever program may be attached, or you
+may want to open a specific folder in a new Explorer window.  This is the
+purpose of <I>opener</I> actions.</P>
+
+<P>Opener actions look like these examples:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0><TR><TD>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+open C:\Windows                                                                
+
+open nethood
+
+open "C:\My Documents\Report.doc"
+</XMP>
+</TD></TR></TABLE>
+
+<P>In general, then, an opening action looks like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF" WIDTH=100%><TR><TD WIDTH=100%>
+<KBD>open </KBD><I>file-or-folder-to-open</I><BR>
+<BR>
+<KBD>open </KBD><I>special-folder-name</I><BR>
+<BR>
+</TD></TR></TABLE>
+
+</TD></TR></TABLE>
+
+<P>When you specify a file or folder, you should provide the full path
+to the file or folder.  If you specify any relative pathnames, they will
+be measured relative to SpaceMonger's own installation folder (usually
+"C:\Program Files\SpaceMonger").</P>
+
+<P>In addition to opening specific files or folders, you can also open certain
+special folders that have no specific path, such as the Control Panel, the Printers
+folder, and the Network Neighborhood.  Below is the list of special folders:</P>
+
+<UL>
+<LI><B>admintools</B>: <I>(Windows 2000+)</I> The folder storing administrative tools for an individual user.</LI>
+<LI><B>altstartup</B>: The folder corresponding to the user's nonlocalized Startup program group.</LI>
+<LI><B>appdata</B>: <I>(Windows 98+)</I> The folder serving as a common repository for application-specific data.</LI>
+<LI><B>bitbucket</B>: The virtual folder containing the objects in the user's Recycle Bin.</LI>
+<LI><B>cdburn-area</B>: <I>(Windows XP+)</I> The folder acting as a staging area for files waiting to be written to CD.</LI>
+<LI><B>common-admintools</B>: <I>(Windows 2000+)</I> The folder containing administrative tools for all users of the computer.</LI>
+<LI><B>common-altstartup</B>: <I>(Windows NT+)</I> The folder corresponding to the nonlocalized Startup program group for all users.</LI>
+<LI><B>common-appdata</B>: <I>(Windows 2000+)</I> The folder containing application data for all users.</LI>
+<LI><B>common-desktopdirectory</B>: <I>(Windows NT+)</I> The folder containing files and folders that appear on the desktop for all users.</LI>
+<LI><B>common-documents</B>: <I>(Windows 98+)</I> The folder containing documents that are common to all users.</LI>
+<LI><B>common-favorites</B>: <I>(Windows NT+)</I> The folder serving as a common repository for favorite items common to all users.</LI>
+<LI><B>common-music</B>: <I>(Windows XP+)</I> The folder serving as a repository for music files common to all users.</LI>
+<LI><B>common-pictures</B>: <I>(Windows XP+)</I> The folder serving as a repository for image files common to all users.</LI>
+<LI><B>common-programs</B>: <I>(Windows NT+)</I> The folder containing the directories for the common program groups that appear on the Start menu for all users.</LI>
+<LI><B>common-startmenu</B>: <I>(Windows NT+)</I> The folder containing the programs and folders that appear on the Start menu for all users.</LI>
+<LI><B>common-startup</B>: <I>(Windows NT+)</I> The folder containing the programs that appear in the Startup folder for all users.</LI>
+<LI><B>common-templates</B>: <I>(Windows NT+)</I> The folder containing the templates that are available to all users.</LI>
+<LI><B>common-video</B>: <I>(Windows XP+)</I> The folder serving as a repository for video files common to all users.</LI>
+<LI><B>controls</B>: The virtual folder containing icons for the Control Panel applications.</LI>
+<LI><B>cookies</B>: The folder serving as a common repository for Internet cookies.</LI>
+<LI><B>desktop</B>: The virtual folder representing the Windows desktop, the root of the namespace.</LI>
+<LI><B>desktopdirectory</B>: The folder used to physically store file objects on the desktop (not to be confused with the desktop folder itself).</LI>
+<LI><B>drives</B>: The virtual folder representing My Computer, containing everything on the local computer: storage devices, printers, and Control Panel. The folder may also contain mapped network drives.</LI>
+<LI><B>favorites</B>: The folder serving as a common repository for the user's favorite items.</LI>
+<LI><B>fonts</B>: A virtual folder containing fonts.</LI>
+<LI><B>history</B>: The folder serving as a common repository for Internet history items.</LI>
+<LI><B>internet</B>: A virtual folder representing the Internet.</LI>
+<LI><B>internet-cache</B>: <I>(Windows 98+)</I> The folder serving as a common repository for temporary Internet files.</LI>
+<LI><B>local-appdata</B>: <I>(Windows 2000+)</I> The folder serving as a data repository for local (nonroaming) applications.</LI>
+<LI><B>mydocuments</B>: <I>(Windows XP+)</I> The virtual folder representing the My Documents desktop item.</LI>
+<LI><B>mymusic</B>: The folder serving as a common repository for music files.</LI>
+<LI><B>mypictures</B>: <I>(Windows 2000+)</I> The folder serving as a common repository for image files.</LI>
+<LI><B>myvideo</B>: <I>(Windows XP+)</I> The folder serving as a common repository for video files.</LI>
+<LI><B>nethood</B>: A file system directory containing the link objects that may exist in the My Network Places virtual folder. It is not the same as <B>network</B>, which represents the network namespace root.</LI>
+<LI><B>network</B>: A virtual folder representing Network Neighborhood, the root of the network namespace hierarchy.</LI>
+<LI><B>personal</B>: <I>(Windows XP+)</I> The virtual folder representing the My Documents desktop item. This is equivalent to <B>mydocuments</B>.<BR>
+    <I>(Before Windows XP)</I> The folder physically storing a user's common repository of documents.</LI>
+<LI><B>printers</B>: The virtual folder containing installed printers.</LI>
+<LI><B>printhood</B>: The folder containing the link objects that can exist in the Printers virtual folder.</LI>
+<LI><B>profile</B>: <I>(Windows 2000+)</I> The user's profile folder.</LI>
+<LI><B>profiles</B>: <I>(Windows XP+)</I> The folder containing user profile folders.</LI>
+<LI><B>program-files</B>: <I>(Windows 2000+)</I> The Program Files folder.</LI>
+<LI><B>program-files-common</B>: <I>(Windows NT+)</I> A folder for components that are shared across applications.</LI>
+<LI><B>programs</B>: The folder containing the user's program groups (which are themselves file system directories).</LI>
+<LI><B>recent</B>: The folder containing shortcuts to the user's most recently used documents.</LI>
+<LI><B>sendto</B>: The folder containing Send To menu items.</LI>
+<LI><B>startmenu</B>: The folder containing Start menu items.</LI>
+<LI><B>startup</B>: The folder corresponding to the user's Startup program group.</LI>
+<LI><B>system</B>: <I>(Windows 2000+)</I> The Windows System folder.</LI>
+<LI><B>templates</B>: The folder serving as a common repository for document templates.</LI>
+<LI><B>windows</B>: <I>(Windows 2000+)</I> The Windows directory or SYSROOT.</LI>
+</UL>
+
+<P>(Copyright note:  This list is derived from the Microsoft web page that lists the <TT>CSIDL_</TT>*
+values for Windows up through and including Windows Server 2003.  It was originally found
+at this address in a more extensive and detailed format:
+<TT>http://msdn.microsoft.com/library/default.asp?url=/library/en-us/shellcc/platform/shell/reference/enums/csidl.asp</TT>)</P>
+
+</BLOCKQUOTE>
+
+<A NAME="opener"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+6d. Properties Actions
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>In some cases, you don't want to open a program or object; you simply want
+to display the standard Windows "Properties" dialog for it.  You can do that
+using a <I>properties</I> action, which looks a lot like the corresponding
+<I>opener</I> action.</P>
+
+<P>Properties actions look like these examples:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0><TR><TD>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+properties C:\Windows                                                                
+
+properties mycomputer
+
+properties "C:\My Documents\Report.doc"
+</XMP>
+</TD></TR></TABLE>
+
+<P>In general, then, a properties action looks like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF" WIDTH=100%><TR><TD WIDTH=100%>
+<KBD>properties </KBD><I>file-or-folder-to-open</I><BR>
+<BR>
+<KBD>properties </KBD><I>special-folder-name</I><BR>
+<BR>
+</TD></TR></TABLE>
+
+</TD></TR></TABLE>
+
+<P>When you specify a file or folder, you should provide the full path
+to the file or folder.  If you specify any relative pathnames, they will
+be measured relative to SpaceMonger's own installation folder (usually
+"C:\Program Files\SpaceMonger").</P>
+
+<P>In addition to opening specific files or folders, you can also open certain
+special folders that have no specific path, such as the Control Panel, the Printers
+folder, and the Network Neighborhood (see the list above).</P>
+
+</BLOCKQUOTE>
+
+<A NAME="help"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+6e. Help Actions
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>It is not uncommon to want to open help documents within a program.
+SpaceMonger provides a built-in small, fast HTML renderer for displaying help
+documents.  You may be using it to read this document right now.  The HTML
+renderer is intentionally limited to make it small and fast; it can handle all
+of HTML 4.01 except scripts, style sheets, forms tags, and embedded-object tags.</P>
+
+<P>Help actions look like these examples:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0><TR><TD>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+help doc/fr/index.html                                                             
+
+help doc/us/quickref.html#keystrokes
+</XMP>
+</TD></TR></TABLE>
+
+<P>In general, then, a help action looks like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF" WIDTH=100%><TR><TD WIDTH=100%>
+<KBD>help </KBD><I>help-file</I><KBD>#</KBD><I>section</I><BR>
+<BR>
+<KBD>help </KBD><I>help-file</I><BR>
+<BR>
+</TD></TR></TABLE>
+
+</TD></TR></TABLE>
+
+<P>Help-file names are measured relative to SpaceMonger's installation
+directory.  If a section is not specified, the help file will be opened to its
+default section or the top of its document, depending on what kind of
+file it is.  Only one help window may be open at a time; if you use a
+help action and the help window is already open, it will switch to the
+new document.</P>
+
+<P>Links in the help window are handled specially.  First, SpaceMonger
+does recognize the <CODE>&lt;LINK&gt;</CODE> tag; you can use it to
+identify the <CODE>previous</CODE> section, <CODE>next</CODE> section,
+<CODE>up</CODE> section, and the table of <CODE>contents</CODE>.
+Second, <CODE>&lt;A&gt;</CODE> tags are handled specially: if the
+<CODE>HREF</CODE> attribute begins with <CODE>sm:</CODE>, then the
+succeeding text will be treated as an Action.  Relative
+<CODE>HREF</CODE>s will automatically be opened in the same help
+window; if SpaceMonger sees an absolute <CODE>HREF</CODE>, it
+will open it in the user's default web browser.</P>
+
+<P>Images are also handled specially.  SpaceMonger's help window
+can only display BMP and Targa images (optionally LZSS-compressed).
+You cannot display GIF or JPEG images in the help window.  However,
+you can use Targa's alpha channel for true transparency.</P>
+
+<P>SpaceMonger also recognizes one non-standard tag: <CODE>&lt;NO-SPACEMONGER&gt;</CODE>.
+Anything between <CODE>&lt;NO-SPACEMONGER&gt;</CODE> and <CODE>&lt;/NO-SPACEMONGER&gt;</CODE>
+will be ignored by SpaceMonger's HTML renderer, but will be displayed by
+other web browsers.</P>
+
+</BLOCKQUOTE>
+
+<A NAME="composite"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+6f. Composite Actions
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>Sometimes a simple action just isn't enough by itself.  For example, you
+might want to have a menu item that opens all three of your favorite
+spreadsheet program, word processor, and e-mail program at once.  Or you
+might want to have a keystroke that opens drive C and then zooms in on
+the Windows\Temp directory.  For these kinds of needs, there are
+<I>composite actions</I>.</P>
+
+<P>A composite action is an action that is composed of one or more other
+actions.  Think of it a little like a script or a macro, only simpler.</P>
+
+<P>A composite action looks like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+action1 ; action2 ; action3 ; action4 ...                                      
+</XMP>
+</TD></TR></TABLE>
+
+<P>Each of the individual actions may be any other action recognized by
+SpaceMonger, including other composite actions.  As shown, SpaceMonger
+will perform action1, then action2, then action3, and so on until it runs
+out of actions to perform.</P>
+
+<P>There are a few special (and very interesting cases), however.  If
+you place an ampersand after an action, that will tell SpaceMonger that
+you don't want it to wait for the action to complete.  Here is an example
+without the ampersands:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+exec Notepad.exe ; exec Calc.exe                                               
+</XMP>
+</TD></TR></TABLE>
+
+<P>After opening Notepad in this example, SpaceMonger will sit stupidly waiting
+for Notepad to exit before opening the Calculator.  Worse, SpaceMonger will
+assume that it should not do anything until both programs exit, and it
+will disable its own window until then.  You can make both programs open
+simultaneously (and prevent SpaceMonger from waiting for them to exit) by
+adding ampersands:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+exec Notepad.exe & ; exec Calc.exe &                                           
+</XMP>
+</TD></TR></TABLE>
+
+<P>In this example, SpaceMonger will open Notepad but won't wait for it to exit.
+As soon as Notepad has begun opening, SpaceMonger will immediately open the
+Calculator, and it won't wait for that either.  It will immediately return
+to ready availability for whatever additional tasks you may have.</P>
+
+<P>Note that the extra space characters in the above examples are not
+required; you can leave them out if you want.</P>
+
+<P>Note also that some actions, particularly the built-in ones, will ignore
+the ampersand because it would make no sense --- for example, a zoom-in and
+a zoom-out acting simultaneously would make no sense at all.  So SpaceMonger
+intelligently waits for the one to finish before starting the next.</P>
+
+</BLOCKQUOTE>
+
+<!--************************************************************************-->
+
+<NO-SPACEMONGER>
+	</TD><TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD></TR></TABLE>
+
+	<NOBR>[ Prev: <A HREF="custom-5.html">5. Key Bindings</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom.html">Contents</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<BR>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#7F7F7F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#BFBFBF" WIDTH=100% ALIGN=CENTER>
+	Copyright &copy; 2002-2004 by <A HREF="http://www.werkema.com/software">Sixty-Five,
+		Inc.</A>  All Rights Reserved.<BR>
+	</TD></TR>
+	</TABLE>
+</NO-SPACEMONGER>
+
+</BODY>
+
+</HTML>

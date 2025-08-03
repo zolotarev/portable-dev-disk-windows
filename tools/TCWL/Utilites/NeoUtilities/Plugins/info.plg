@@ -1,0 +1,148 @@
+[main]
+Plugintype=registry
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=Info0,Info4,Info5,info7,Info1,Info6,info2,Info3,directxver,iever,mpver
+languages=english,russian 
+flags=
+
+[english]
+name=System information
+Info0_title=Product name
+Info1_title=ID
+Info2_title=Name
+Info3_title=Organization
+Info4_title=Version
+Info5_title=Build
+Info6_title=ProductKey
+info7_title=Service Pack
+directxver_title=DirectX vertion
+iever_title=Internet Explorer version
+mpver_title=Windows Media Player version
+
+[english_subjects]
+0=System\Information
+
+[russian]
+name=Информация о системе
+Info0_title=Название продукта
+Info1_title=ID
+Info2_title=Имя пользователя
+Info3_title=Название организации
+Info4_title=Версия
+Info5_title=Сборка
+Info6_title=Серийный номер
+info7_title=Service Pack
+directxver_title=Версия DirectX
+iever_title=Версия Internet Explorer
+mpver_title=Версия Windows Media Player
+
+[russian_subjects]
+0=Система\Информация
+
+[Info0]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+keypathNT=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypath2000=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypathXP=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+ValName=ProductName
+
+[Info1]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath95=\SOFTWARE\Microsoft\Windows\CurrentVersion
+keypath98=\SOFTWARE\Microsoft\Windows\CurrentVersion
+keypathME=\SOFTWARE\Microsoft\Windows\CurrentVersion
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+ValName=ProductId
+readonly=1
+
+[Info2]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+keypathNT=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypath2000=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypathXP=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+ValName=RegisteredOwner
+
+
+[Info3]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+keypathNT=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypath2000=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypathXP=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+ValName=RegisteredOrganization
+
+
+[Info4]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+keypathNT=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypath2000=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypathXP=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+ValName=VersionNumber
+ValNameNT=CurrentVersion
+ValName2000=CurrentVersion
+ValNameXP=CurrentVersion
+readonly=1
+
+[Info5]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+keypathNT=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypath2000=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypathXP=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+ValName=SubVersionNumber
+ValNameNT=CurrentBuildNumber
+ValName2000=CurrentBuildNumber
+ValNameXP=CurrentBuildNumber
+readonly=1
+
+[Info6]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+ValName=ProductKey
+readonly=1
+
+[Info7]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypathNT=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypath2000=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypathXP=\SOFTWARE\Microsoft\Windows NT\CurrentVersion
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+ValName=CSDVersion
+readonly=1
+
+[directxver]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\DirectX
+ValName=Version
+readonly=1
+
+[iever]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Internet Explorer
+ValName=Version
+readonly=1
+
+[mpver]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\MediaPlayer\PlayerUpgrade
+\Software\Microsoft\MediaPlayer\Setup
+ValName=PlayerVersion
+SetupVersion
+readonly=1

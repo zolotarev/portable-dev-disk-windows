@@ -1,0 +1,13 @@
+{
+  "Download": "ダウンロード",
+  "Loading...": "読み込み中...",
+  "Failed to set interpreter path. Error: {0}": "インタープリターのパスの設定に失敗しました。エラー：{0}",
+  "Command {0} returned: {1}": "コマンド {0} の結果は {1} です",
+  "Selected Interpreter: {0}": "選択されたインタープリター：{0}",
+  "{0}%": "{0}%",
+  "Unpacking": "解凍中",
+  "Installation completed": "インストール完了",
+  "Installation successful!": "インストール成功！",
+  "Python language support with extension access points for IntelliSense, Debugging, linting, formatting, refactoring, unit tests, and more.": "IntelliSense、デバッグ、リンティング、フォーマット、リファクタリング、単体テストなどの拡張アクセスポイントを備えた Python 言語サポート。",
+  "Static type checking for Python": "Python の静的型チェック"
+}

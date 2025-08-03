@@ -1,0 +1,89 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=NoHelpMenu,NoHelpItemNetscapeHelp,NoHelpItemSendFeedback,NoHelpItemTipOfTheDay,NoHelpItemTutorial
+languages=english,russian 
+flags=
+
+[english]
+name=Internet Explorer Help Menu Restrictions
+info=The menu items with the Internet Explorer "Help" menu can be individually removed or the menu disabled completely using this tweak.
+NoHelpMenu_title=Disable the entire help menu
+NoHelpItemNetscapeHelp_title=Remove the "For Netscape Users" menu item
+NoHelpItemSendFeedback_title=Remove the "Send Feedback" menu item
+NoHelpItemTipOfTheDay_title=Remove the "Tip of the Day" menu item
+NoHelpItemTutorial_title=Remove the "Tour" (Tutorial) menu item
+
+[english_subjects]
+0=Programs\Internet Explorer
+1=Internet
+2=Security
+3=Restrictions
+
+[russian]
+name=Запреты меню Справка Internet Explorer
+info=
+NoHelpMenu_title=Блокировать пункт Справка
+NoHelpItemNetscapeHelp_title=Скрыть подпункт "Для пользователей Netscape" в меню Справка
+NoHelpItemSendFeedback_title=Скрыть подпункт "Отзывы и предложения" в меню Справка
+NoHelpItemTipOfTheDay_title=Скрыть подпункт "Полезный совет" в меню Справка
+NoHelpItemTutorial_title=Скрыть подпункт "Tutorial" в меню Справка
+
+[russian_subjects]
+0=Программы\Internet Explorer
+1=Интернет
+2=Безопасность
+3=Запреты
+
+[NoHelpMenu]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoHelpMenu
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoHelpItemNetscapeHelp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoHelpItemNetscapeHelp
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoHelpItemSendFeedback]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoHelpItemSendFeedback
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoHelpItemTipOfTheDay]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoHelpItemTipOfTheDay
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoHelpItemTutorial]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoHelpItemTutorial
+Valtype=REG_DWORD
+valtrue=1
+default=0
+

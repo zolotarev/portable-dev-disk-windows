@@ -1,0 +1,57 @@
+[messages]
+0=Are you really want to remove
+
+[langname]
+name=english
+
+[main]
+0=Neo Utilities - Control center
+1=Clean and Repair
+2=Tweak and Customize
+3=Protect and Administer
+4=Clean manager
+5=Autorun manager
+6=Tweak manager
+7=Paths manager
+8=Privacy manager
+9=Main menu
+10=File
+11=Exit
+12=View
+13=Use skins
+14=Select skin...
+15=Utils
+16=Resurce center
+17=Options
+18=Preference
+19=?
+20=Update
+21=About
+22=This manager help's you to cleanup your system: clean registry, temp folders and files, clean Add/Remove programms and others MRU lists.
+23=This manager help's you to control autorun programms list. There you are add, remove, disàble any programm or service which is run at Windows startup.
+24=This program will  help you to  speedup  Windows boot and working  the system as a whole, expose different forbid and restrictions, speedup working the file system, speedup internet and LAN connections.
+25=This manager will help you to associate any file with determined by command. Example: For instance to in any program when entering the command w was opened Microsoft Word.
+26=This program will  help you to allow to Disable/Enable the programs on your computer.
+27=Download more skins...
+28=Autorun
+29=Language
+30=Automatically run at system startup
+31=Hide Control Center to System Tray on run
+32=Îê
+33=Show advertisment panel
+34=Show/Hide main window
+35=Help
+36=Mimimize main form on utility run
+37=Registration
+38=System tools
+39=Backup manager
+40=This manager will help you to provide safety important to you data. He allows to adjust automatic archiving the files on timetable.
+41=My Utilites
+42=Add
+43=Edit
+44=Delete
+45=Properties
+46=Name
+47=Command
+48=Ok
+49=Cancel

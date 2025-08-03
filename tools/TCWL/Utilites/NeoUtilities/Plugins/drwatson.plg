@@ -1,0 +1,52 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,NT,XP,2003
+objects=DrWatson,alterdebuger
+flags=
+languages=english,russian 
+
+[english]
+name=Dr.Watson Utility
+DrWatson_title=Changing the Behavior of the Dr Watson Utility
+DrWatson_info=By default whenever an application error occurs in Windows NT, Dr Watson is launched and the debugger started automatically. The extra resources needed for the debugger can sometimes push the system over the edge. It is possible to stop the debugger from launching by changing this setting. Note: To disable Dr. Watson completely simply delete the AeDebug subkey and then to re-enable simple execute the command 'drwtsn32 -i'.
+alterdebuger_title=Alternate Debugging Utility
+alterdebuger_info=By default Windows uses Dr Watson as the debugger when a system crash occurs. This setting allows you to specify an alternate utility such as Visual Studio or Norton CrashGuard.
+restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Errors
+1=System SpeedUp
+2=Troubleshooting
+
+[russian]
+name=Отладчик Dr.Watson
+DrWatson_title=Отключить отладчик Dr.Watson 
+DrWatson_info=При возникновении каких-либо неполадок в работе приложений пользователю показывается окно с сообщением об ошибке и предложением закрыть приложение, при этом DrWatson (дебаггер по умолчанию) автоматически записывает информацию о сбое в log-файл. Для отключения отладчика включите данный параметр. Если опция включена, то при ошибке в программе, будет выводиться соответствующее сообщение об ошибке с кнопками ОК и Отмена, при нажатии ОК - приложение завершается, а при нажатии на отмену запускается отладчик. Для полного отключения Dr.Watson удалите ключ HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\Currentversion\AeDebug из реестра, а для восстановления выполните команду 'drwtsn32 -i' без кавычек. Если текущим отладчиком не является Dr. Watson, он будет также отключен.
+
+alterdebuger_title=Установка альтернативного отладчика
+alterdebuger_info=По умолчанию Windows использует в качестве отладчика утилиту Dr.Watson при сбоях в системе. Этот параметр позволяет заменить Dr.Watson альтернативным отладчиком типа Visual Studio или Norton CrashGuard. Здесь введите команду для запуска отладчика.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Система\Ошибки
+1=Решение проблем
+2=Ускорение работы системы
+
+[DrWatson]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AeDebug
+ValName=Auto
+valtype=REG_SZ
+valtrue=0
+valfalse=1
+default=0
+
+[alterdebuger]
+Type=Edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AeDebug
+ValName=Debugger
+defaultXP=drwtsn32 -p %ld -e %ld -g

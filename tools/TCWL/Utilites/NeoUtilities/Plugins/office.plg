@@ -1,0 +1,81 @@
+[main]
+version=2.2
+date=29.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=nobuffer,nobufferXP,nobuffer2003,personmenus
+languages=english,russian 
+flags=
+
+[english] 
+name=Microsoft Office
+nobuffer_title=Prevent the Office Clipboard Toolbar from Appearing - Office 2000
+nobuffer_info=When you copy multiple items in any of the Microsoft Office programs, the Office Clipboard appears, allowing you to collect and paste multiple items stored in the toolbar. This tweak allows you to prevent the toolbar from automatically appearing.
+nobufferXP_title=Prevent the Office Clipboard Toolbar from Appearing - Office XP
+nobuffer2003_title=Prevent the Office Clipboard Toolbar from Appearing - Office 2003
+personmenus_title=Use Personalized Menus in Microsoft Office 2000
+personmenus_info=Microsoft Office 2000 introduced personalized menus (or adaptive menus) that remembers which items you use regularly and hides items you don't. This tweak allows you to enable or control this functionality. 
+Restrictions=Restart the Office applications for the change to take effect.
+
+[english_subjects]
+0=Programs\Microsoft Windows Office
+1=Microsoft Office
+
+[russian]
+name=Microsoft Office
+nobuffer_title=Запретить панель буфера обмена - Office 2000
+nobuffer_info=Если при работе в MS Office вы дважды копируете что-то в буфер, то появляется панель буфера обмена. Как правило, она только мешает, а не помогает, по крайней мере никто из моих знакомых ей не пользуется.
+nobufferXP_title=Запретить панель буфера обмена - Office XP
+nobufferXP_info=В Office XP эту проблему можно решить стандартными методами. Откройте Office и выберите меню Tools - Options. Откройте вкладку Edit и отключите опции Show Paste Options buttons и Show Insert Options buttons.
+nobuffer2003_title=Запретить панель буфера обмена - Office 2003
+personmenus_title=Запретить адаптивные меню в Office 2000
+personmenus_info=В Office 2000 добавлена возможность адаптивного меню, которая прячет элементы меню оставляя наиболее часто используемые. Воспользуйтесь этим параметром чтобы отлючить эту функцию и получить доступ ко всем элементам меню сразу.
+Restrictions=Перезапустите открытые офисные приложения.
+
+[russian_subjects]
+0=Программы\Microsoft Windows Office
+1=Microsoft Office
+
+[nobuffer]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Office\9.0\Common\General
+ValName=AcbControl
+ValType=Reg_dword
+valtrue=1
+valfalse=0
+default=0
+recommended=1
+
+[nobufferXP]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Office\10.0\Common\General
+ValName=AcbControl
+ValType=Reg_dword
+valtrue=1
+valfalse=0
+default=0
+recommended=1
+
+[nobuffer2003]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Office\11.0\Common\General
+ValName=AcbControl
+ValType=Reg_dword
+valtrue=1
+valfalse=0
+default=0
+recommended=1
+
+[personmenus]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Office\9.0\Common\Toolbars
+ValName=AdaptiveMenus
+ValType=Reg_dword
+valtrue=1
+valfalse=0
+default=0
+recommended=1

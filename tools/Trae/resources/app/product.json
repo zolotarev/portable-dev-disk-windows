@@ -1,0 +1,1219 @@
+{
+	"enableTelemetry": true,
+	"nameShort": "Trae",
+	"nameLong": "Trae",
+	"applicationName": "trae",
+	"dataFolderName": ".trae",
+	"win32MutexName": "trae",
+	"licenseName": "MIT",
+	"licenseUrl": "https://github.com/microsoft/vscode/blob/main/LICENSE.txt",
+	"serverLicenseUrl": "https://github.com/microsoft/vscode/blob/main/LICENSE.txt",
+	"serverGreeting": [],
+	"serverLicense": [],
+	"serverLicensePrompt": "",
+	"serverApplicationName": "trae-server",
+	"serverDataFolderName": ".trae-server",
+	"tunnelApplicationName": "trae-tunnel",
+	"win32DirName": "Trae",
+	"win32NameVersion": "Trae",
+	"win32RegValueName": "Trae",
+	"win32x64AppId": "{{96347D30-5894-42C1-9F66-3E31E44BE18B}",
+	"win32arm64AppId": "{{0AC5137A-890C-42E9-B78A-15E6C8958CD6}",
+	"win32x64UserAppId": "{{1082AAEF-E2C3-4ABD-8789-9861082B709F}",
+	"win32arm64UserAppId": "{{4D8DF948-4662-4234-9173-915C517E7086}",
+	"win32AppUserModelId": "ByteDance.Trae",
+	"win32ShellNameShort": "Trae",
+	"win32TunnelServiceMutex": "trae-tunnelservice",
+	"win32TunnelMutex": "trae-tunnel",
+	"darwinBundleIdentifier": "com.trae.app",
+	"darwinProfileUUID": "47827DD9-4734-49A0-AF80-7E19B11495CC-trae",
+	"darwinProfilePayloadUUID": "CF808BE7-53F3-46C6-A7E2-7EDB98A5E959-trae",
+	"linuxIconName": "Trae",
+	"licenseFileName": "LICENSE.txt",
+	"reportIssueUrl": "https://juejin.cn/pin/club/7473403408615997490?utm_source=nativeide&utm_medium=trae_cn",
+	"nodejsRepository": "https://nodejs.org",
+	"urlProtocol": "trae",
+	"webviewContentExternalBaseUrlTemplate": "https://{{uuid}}.vscode-cdn.net/stable/2b35e1e6d88f1ce073683991d1eff5284a32690f/out/vs/workbench/contrib/webview/browser/pre/",
+	"builtInExtensions": [
+		{
+			"name": "ms-vscode.js-debug-companion",
+			"version": "1.1.3",
+			"sha256": "7380a890787452f14b2db7835dfa94de538caf358ebc263f9d46dd68ac52de93",
+			"repo": "https://github.com/microsoft/vscode-js-debug-companion",
+			"metadata": {
+				"id": "99cb0b7f-7354-4278-b8da-6cc79972169d",
+				"publisherId": {
+					"publisherId": "5f5636e7-69ed-4afe-b5d6-8d231fb3d3ee",
+					"publisherName": "ms-vscode",
+					"displayName": "Microsoft",
+					"flags": "verified"
+				},
+				"publisherDisplayName": "Microsoft"
+			}
+		},
+		{
+			"name": "ms-vscode.js-debug",
+			"version": "1.100.1",
+			"sha256": "8c2218df3422d45b95e96d9d28cdc4aa4426a2799aaaedd862d3f60ecab03844",
+			"repo": "https://github.com/microsoft/vscode-js-debug",
+			"metadata": {
+				"id": "25629058-ddac-4e17-abba-74678e126c5d",
+				"publisherId": {
+					"publisherId": "5f5636e7-69ed-4afe-b5d6-8d231fb3d3ee",
+					"publisherName": "ms-vscode",
+					"displayName": "Microsoft",
+					"flags": "verified"
+				},
+				"publisherDisplayName": "Microsoft"
+			}
+		},
+		{
+			"name": "ms-vscode.vscode-js-profile-table",
+			"version": "1.0.10",
+			"sha256": "7361748ddf9fd09d8a2ed1f2a2d7376a2cf9aae708692820b799708385c38e08",
+			"repo": "https://github.com/microsoft/vscode-js-profile-visualizer",
+			"metadata": {
+				"id": "7e52b41b-71ad-457b-ab7e-0620f1fc4feb",
+				"publisherId": {
+					"publisherId": "5f5636e7-69ed-4afe-b5d6-8d231fb3d3ee",
+					"publisherName": "ms-vscode",
+					"displayName": "Microsoft",
+					"flags": "verified"
+				},
+				"publisherDisplayName": "Microsoft"
+			}
+		}
+	],
+	"traeBuiltinExtensions": [
+		{
+			"id": "byted-icube.go-enhance",
+			"workspacePath": "extensions/icube-guide-go-helper"
+		},
+		{
+			"id": "byted-icube.python-enhance",
+			"workspacePath": "extensions/icube-guide-python-helper"
+		},
+		{
+			"id": "byted-icube.java-helper",
+			"workspacePath": "extensions/icube-guide-java-helper"
+		},
+		{
+			"id": "byted-icube.node-helper",
+			"workspacePath": "extensions/icube-guide-node-helper"
+		}
+	],
+	"extensionsGallery": {
+		"serviceUrl": "https://marketplace.visualstudio.com/_apis/public/gallery",
+		"controlUrl": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lkpkbvsj/ljhwZthlaukjlkulzlp/marketplace/controlUrl.json",
+		"resourceUrlTemplate": "https://{publisher}.vscode-unpkg.net/{publisher}/{name}/{version}/{path}",
+		"searchUrl": "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery"
+	},
+	"extensionRecommendations": {
+		"llvm-vs-code-extensions.vscode-clangd": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.c,**/*.cpp,**/*.cppm,**/*.cc,**/*.ccm,**/*.cxx,**/*.cxxm,**/*.c++,**/*.c++m,**/*.hh,**/*.hpp,**/*.hxx,**/*.h++,**/*.h}",
+					"important": true,
+					"whenNotInstalled": [
+						"ms-vscode.cpptools",
+						"ccls-project.ccls",
+						"cquery-project.cquery"
+					]
+				},
+				{
+					"languages": [
+						"c",
+						"cpp"
+					],
+					"important": true,
+					"whenNotInstalled": [
+						"ms-vscode.cpptools",
+						"ccls-project.ccls",
+						"cquery-project.cquery"
+					]
+				}
+			]
+		},
+		"golang.Go": {
+			"onFileOpen": [
+				{
+					"pathGlob": "**/*.go",
+					"important": true
+				},
+				{
+					"languages": [
+						"go"
+					],
+					"important": true
+				}
+			]
+		},
+		"detachhead.basedpyright": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.py}",
+					"important": true,
+					"whenNotInstalled": [
+						"ms-pyright.pyright"
+					]
+				},
+				{
+					"languages": [
+						"python"
+					],
+					"important": true,
+					"whenNotInstalled": [
+						"ms-pyright.pyright"
+					]
+				}
+			]
+		},
+		"ms-python.python": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.py}",
+					"important": true
+				},
+				{
+					"languages": [
+						"python"
+					],
+					"important": true
+				},
+				{
+					"pathGlob": "{**/*.ipynb}"
+				}
+			]
+		},
+		"muhammad-sammy.csharp": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.cs,**/*.csx,**/*.cake,**/global.json,**/*.csproj,**/*.cshtml,**/*.sln}",
+					"important": true,
+					"whenNotInstalled": [
+						"ms-dotnettools.csdevkit"
+					]
+				},
+				{
+					"languages": [
+						"csharp"
+					],
+					"important": true,
+					"whenNotInstalled": [
+						"ms-dotnettools.csdevkit"
+					]
+				}
+			]
+		},
+		"Ionide.Ionide-fsharp": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.fs,**/*.fsx,**/*.fsi,**/*.fsscript}",
+					"important": true
+				},
+				{
+					"languages": [
+						"fsharp"
+					],
+					"important": true
+				}
+			]
+		},
+		"vscjava.vscode-java-pack": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.java,**/*.jav}",
+					"important": true,
+					"whenNotInstalled": [
+						"ASF.apache-netbeans-java",
+						"Oracle.oracle-java"
+					]
+				},
+				{
+					"languages": [
+						"java"
+					],
+					"important": true,
+					"whenNotInstalled": [
+						"ASF.apache-netbeans-java",
+						"Oracle.oracle-java"
+					]
+				}
+			]
+		},
+		"fwcd.kotlin": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.kt,**/*.kts}",
+					"important": true,
+					"whenNotInstalled": [
+						"jetbrains.kotlin"
+					]
+				},
+				{
+					"languages": [
+						"kotlin"
+					],
+					"important": true,
+					"whenNotInstalled": [
+						"jetbrains.kotlin"
+					]
+				}
+			]
+		},
+		"bmewburn.vscode-intelephense-client": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.php,**/*.php4,**/*.php5,**/*.phtml,**/*.ctp,**/php.ini}",
+					"important": true
+				}
+			]
+		},
+		"xdebug.php-debug": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.php,**/*.php4,**/*.php5,**/*.phtml,**/*.ctp,**/php.ini}",
+					"important": true
+				}
+			]
+		},
+		"rust-lang.rust-analyzer": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.rs,**/*.rslib,**/Cargo.toml}",
+					"important": true
+				},
+				{
+					"languages": [
+						"rust"
+					],
+					"important": true
+				}
+			]
+		},
+		"Shopify.ruby-lsp": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.rb,**/*.erb,**/*.reek,**/.fasterer.yml,**/ruby-lint.yml,**/.rubocop.yml}",
+					"important": true
+				}
+			]
+		},
+		"sumneko.lua": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.lua}",
+					"important": true
+				},
+				{
+					"languages": [
+						"lua"
+					],
+					"important": true
+				}
+			]
+		},
+		"sas.sas-lsp": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.sas,**/*.sas7bdat,**/*.sas7bvew,**/*.sasxpt,**/*.lst,**/*.lstm}",
+					"important": true
+				},
+				{
+					"languages": [
+						"sas"
+					],
+					"important": true
+				}
+			]
+		},
+		"richterger.perl": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.pl,**/*.pm}",
+					"important": true
+				},
+				{
+					"languages": [
+						"perl"
+					],
+					"important": true
+				}
+			]
+		},
+		"REditorSupport.r": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.r}",
+					"important": true
+				},
+				{
+					"languages": [
+						"r"
+					],
+					"important": true
+				}
+			]
+		},
+		"mechatroner.rainbow-csv": {
+			"onFileOpen": [
+				{
+					"pathGlob": "**/*.csv",
+					"important": true
+				}
+			]
+		},
+		"tomoki1207.pdf": {
+			"onFileOpen": [
+				{
+					"pathGlob": "**/*.pdf",
+					"important": true
+				}
+			]
+		},
+		"dart-code.dart-code": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.dart}",
+					"important": true
+				},
+				{
+					"languages": [
+						"dart"
+					],
+					"important": true
+				}
+			]
+		},
+		"julialang.language-julia": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.jl}",
+					"contentPattern": "^#!\\s*/.*\\bjulia[0-9.-]*\\b",
+					"important": true
+				},
+				{
+					"pathGlob": "{**/*.jmd}",
+					"important": true
+				}
+			]
+		},
+		"svelte.svelte-vscode": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.svelte}",
+					"important": true
+				}
+			]
+		},
+		"ms-azuretools.vscode-docker": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/dockerfile,**/Dockerfile,**/docker-compose.yml,**/docker-compose.*.yml}",
+					"important": true
+				},
+				{
+					"languages": [
+						"dockerfile"
+					],
+					"important": true
+				}
+			]
+		},
+		"vue.volar": {
+			"onFileOpen": [
+				{
+					"pathGlob": "{**/*.vue}",
+					"important": true
+				},
+				{
+					"languages": [
+						"vue"
+					],
+					"important": true
+				}
+			]
+		}
+	},
+	"provider": "Spring",
+	"providerCode": "i18n",
+	"brandName": "Trae",
+	"appVersion": "2.0.4",
+	"quality": "stable",
+	"submitIssueUrl": "https://api.trae.ai/icube/api/v1/report/create",
+	"traeVersionCode": "20250325",
+	"iCubeApp": {
+		"endpoint": "https://api.trae.ai",
+		"setMcpSysEnvDocUrl": "https://docs.trae.ai/ide/model-context-protocol#7de32f4c",
+		"termsOfServiceUrl": "https://www.trae.ai/terms-of-service",
+		"privatePolicyUrl": "https://www.trae.ai/privacy-policy",
+		"openSourceSoftwareNoticeUrl": "https://docs.trae.ai/docs/open-source-software-notice",
+		"contactUrl": "https://docs.trae.ai/docs/support",
+		"userManualUrl": "https://docs.trae.ai/docs/what-is-trae",
+		"sshManualUrl": "https://docs.trae.ai/docs/ssh-remote",
+		"mcpManualUrl": "https://docs.trae.ai/ide/model-context-protocol",
+		"wslManualUrl": "https://docs.trae.ai/docs/wsl",
+		"oncallUrl": "https://docs.trae.ai/docs/support",
+		"aiClientErrorFAQUrl": "https://docs.trae.ai/docs/troubleshooting?_lang=en#1ea87a2a",
+		"aiLLMTaskPromptTokenExceedLimitErrorFAQUrl": "https://docs.trae.ai/ide/troubleshooting?_lang=en#6e4949fe",
+		"memoryTroubleshootingDoc": "https://docs.trae.ai/docs/troubleshooting#776fd344",
+		"troubleshootingDoc": "https://docs.trae.ai/docs/troubleshooting",
+		"ideBillingDoc": "https://docs.trae.ai/ide/billing",
+		"iCubeFallbackUrl": "https://api.trae.ai",
+		"builtinModelTipUrl": "https://docs.trae.ai/ide/billing",
+		"upgradeToProUrl": "https://www.trae.ai/pricing",
+		"purchaseExtraPackageUrl": "https://www.trae.ai/account-setting?purchase=1#usage",
+		"nativeAppConfig": {
+			"agentShareLinkAuthority": "trae.ai-ide",
+			"authProviderId": "icube.cloudide",
+			"authProviderLabel": "Trae IDE",
+			"bypassHosts": [
+				"byted.org",
+				"bytedance.net",
+				"bytedance.com",
+				"tiktok-row.org",
+				"bytednsdoc.com",
+				"byteimg.com"
+			],
+			"tron": {
+				"pid": "7409949320595642651",
+				"external": true
+			},
+			"aLog": {
+				"endpoint": "https://api.trae.ai"
+			},
+			"dsc": {
+				"agent": false,
+				"chatServer": true
+			},
+			"wsEnabled": false,
+			"windowsPwshUpgradeGuideDocUrl": "https://docs.trae.ai/docs/builder?_lang=en",
+			"memoryMonitorConfig": {
+				"memoryReportThreshold": 8,
+				"memoryNotificationThreshold": 1.5,
+				"singleExtensionMemoryThreshold": 1.5,
+				"enableExtensionMemoryHandler": true,
+				"memoryAlarmIdle": 64
+			},
+			"singleProcessMonitorEnabled": false,
+			"enableEntitlement": true,
+			"enableMessages": false,
+			"singleProcessMonitors": [
+				{
+					"reg": "^icube-manager$",
+					"memory_limit": 2048,
+					"process_prefix": "[icube-subprocess]",
+					"cpu_limit": 100,
+					"weight": 10,
+					"include_child": false
+				},
+				{
+					"reg": "ckg_server|^ckg$",
+					"memory_limit": 2048,
+					"process_prefix": "[icube-subprocess]",
+					"cpu_limit": 100,
+					"weight": 10,
+					"include_child": true
+				},
+				{
+					"reg": "ai-agent",
+					"memory_limit": 2048,
+					"process_prefix": "[icube-subprocess]",
+					"cpu_limit": 100,
+					"weight": 10,
+					"include_child": true
+				},
+				{
+					"reg": "ai-completion|ai-server",
+					"memory_limit": 2048,
+					"process_prefix": "[icube-subprocess]",
+					"cpu_limit": 100,
+					"weight": 10,
+					"include_child": true
+				},
+				{
+					"reg": "ai",
+					"memory_limit": 2048,
+					"process_prefix": "[icube-subprocess]",
+					"cpu_limit": 100,
+					"weight": 9,
+					"include_child": true
+				}
+			],
+			"extensionRegCollection": [
+				{
+					"reg": "gopls",
+					"name": "Go"
+				},
+				{
+					"reg": "ms-vscode\\.cpptools",
+					"name": "C++"
+				},
+				{
+					"reg": "ms-python\\.python",
+					"name": "Python"
+				},
+				{
+					"reg": "redhat\\.java",
+					"name": "RedHatJava"
+				},
+				{
+					"reg": "vscjava\\.vscode-gradle",
+					"name": "GradleJava"
+				},
+				{
+					"reg": "kotlin",
+					"name": "Kotlin"
+				},
+				{
+					"reg": "eslintServer\\.js",
+					"name": "Eslint"
+				},
+				{
+					"reg": "icube-volar",
+					"name": "Vue"
+				},
+				{
+					"reg": "tsserver\\.js",
+					"name": "Typescript"
+				},
+				{
+					"reg": "rust-analyzer",
+					"name": "Rust"
+				}
+			]
+		},
+		"importConfigurations": {
+			"filterExtensionIds": [
+				"byted-ide.gallery",
+				"anysphere.pyright",
+				"codeium.windsurfpyright",
+				"anysphere.cursor-pyright",
+				"ms-python.vscode-pylance"
+			],
+			"filterKeybindingCommands": [
+				"composerMode.agent"
+			]
+		},
+		"sshExtensions": [],
+		"telemetryEndpoint": "https://telemetry.trae.ai/icube/monitor/report?ide_type=r993ly67&tenant_name=d77ne8jd",
+		"telemetryBatchEndpoint": "https://telemetry.trae.ai/icube/monitor/report/batch?ide_type=r993ly67&tenant_name=d77ne8jd",
+		"desktopInnerNewExtensionsGallery": {
+			"serviceUrl": "https://ide-market-us.tiktok-row.net/extensions/vscode/gallery",
+			"controlUrl": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lkpkbvsj/ljhwZthlaukjlkulzlp/marketplace/controlUrl.json",
+			"searchUrl": "https://ide-market-us.tiktok-row.net/extensions/vscode/gallery/extensionquery",
+			"resourceUrlTemplate": "https://ide-market-us.tiktok-row.net/extensions/vscode/asset/{publisher}/{name}/{version}/Microsoft.VisualStudio.Code.WebResources/{path}"
+		},
+		"desktopInnerExtensionGalleryDomains": {
+			"cn": {
+				"server": "ide.byted.org",
+				"client": "ide-market.bytedance.net"
+			},
+			"sg": {
+				"server": "ide-us.byted.org",
+				"client": "ide-market-us.tiktok-row.net"
+			},
+			"us": {
+				"server": "ide-us.byted.org",
+				"client": "ide-market-us.tiktok-row.net"
+			}
+		},
+		"desktopOuterNewExtensionGallery": {
+			"serviceUrl": "https://api.trae.ai/extensions/vscode/gallery",
+			"controlUrl": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lkpkbvsj/ljhwZthlaukjlkulzlp/marketplace/controlUrl.json",
+			"searchUrl": "https://api.trae.ai/extensions/vscode/gallery/extensionquery",
+			"resourceUrlTemplate": "https://api.trae.ai/extensions/vscode/asset/{publisher}/{name}/{version}/Microsoft.VisualStudio.Code.WebResources/{path}"
+		},
+		"customExtensionsGalleryDomains": [
+			{
+				"domain": "marketplace.visualstudio.com",
+				"path": "/_apis/public/gallery",
+				"type": "other"
+			},
+			{
+				"domain": "open-vsx.org",
+				"path": "/vscode/gallery",
+				"type": "original"
+			},
+			{
+				"domain": "open-vsx.gitpod.io",
+				"path": "/vscode/gallery",
+				"type": "mirror"
+			},
+			{
+				"domain": "open-vsx.trae.ai",
+				"path": "/extensions/vscode/gallery",
+				"type": "mirror"
+			},
+			{
+				"domain": "open-vsx.trae.com.cn",
+				"path": "/extensions/vscode/gallery",
+				"type": "mirror"
+			}
+		],
+		"desktopInnerAgentExtensionGallery": {
+			"searchUrl": "https://ide-market-us.tiktok-row.net/extensions/api/-/agent/search",
+			"detailUrl": "https://ide-market-us.tiktok-row.net/extensions/api/-/agent/detail",
+			"batchGetUrl": "https://ide-market-us.tiktok-row.net/extensions/api/-/agent/batch-get",
+			"recordVisitUrl": "https://ide-market-us.tiktok-row.net/extensions/api/-/agent/record-visit",
+			"recordDownloadUrl": "https://ide-market-us.tiktok-row.net/extensions/api/-/agent/record-download"
+		},
+		"desktopOuterAgentExtensionGallery": {
+			"searchUrl": "https://api.trae.ai/extensions/api/-/agent/search",
+			"detailUrl": "https://api.trae.ai/extensions/api/-/agent/detail",
+			"batchGetUrl": "https://api.trae.ai/extensions/api/-/agent/batch-get",
+			"recordVisitUrl": "https://api.trae.ai/extensions/api/-/agent/record-visit",
+			"recordDownloadUrl": "https://api.trae.ai/extensions/api/-/agent/record-download"
+		},
+		"followRemoteExtensionGallery": [
+			"inner"
+		],
+		"desktopOuterExtensionGalleryDomains": {
+			"cn": {
+				"server": "api.trae.com.cn",
+				"client": "api.trae.com.cn"
+			},
+			"sg": {
+				"server": "api.trae.ai",
+				"client": "api.trae.ai"
+			},
+			"us": {
+				"server": "api.trae.ai",
+				"client": "api.trae.ai"
+			}
+		},
+		"enableExtensionOuterExtensionSpeed": true,
+		"guideOptions": {
+			"enableGuideModal": true
+		},
+		"git": {
+			"singleDiffMaxLength": 50000,
+			"diffMaxLength": 500000,
+			"ignoreFileExtensions": [
+				"jpg",
+				"png",
+				"apng",
+				"gif",
+				"webp",
+				"flif",
+				"xcf",
+				"cr2",
+				"cr3",
+				"orf",
+				"arw",
+				"dng",
+				"nef",
+				"rw2",
+				"raf",
+				"tif",
+				"bmp",
+				"icns",
+				"jxr",
+				"psd",
+				"indd",
+				"zip",
+				"tar",
+				"rar",
+				"gz",
+				"bz2",
+				"7z",
+				"dmg",
+				"mp4",
+				"mid",
+				"mkv",
+				"webm",
+				"mov",
+				"avi",
+				"mpg",
+				"mp2",
+				"mp3",
+				"m4a",
+				"oga",
+				"ogg",
+				"ogv",
+				"opus",
+				"flac",
+				"wav",
+				"spx",
+				"amr",
+				"pdf",
+				"epub",
+				"exe",
+				"swf",
+				"rtf",
+				"wasm",
+				"woff",
+				"woff2",
+				"eot",
+				"ttf",
+				"otf",
+				"ico",
+				"flv",
+				"ps",
+				"xz",
+				"sqlite",
+				"nes",
+				"crx",
+				"xpi",
+				"cab",
+				"deb",
+				"ar",
+				"rpm",
+				"Z",
+				"lz",
+				"cfb",
+				"mxf",
+				"mts",
+				"blend",
+				"bpg",
+				"docx",
+				"pptx",
+				"xlsx",
+				"3gp",
+				"3g2",
+				"jp2",
+				"jpm",
+				"jpx",
+				"mj2",
+				"aif",
+				"qcp",
+				"odt",
+				"ods",
+				"odp",
+				"mobi",
+				"heic",
+				"cur",
+				"ktx",
+				"ape",
+				"wv",
+				"dcm",
+				"ics",
+				"glb",
+				"pcap",
+				"dsf",
+				"lnk",
+				"alias",
+				"voc",
+				"ac3",
+				"m4v",
+				"m4p",
+				"m4b",
+				"f4v",
+				"f4p",
+				"f4b",
+				"f4a",
+				"mie",
+				"asf",
+				"ogm",
+				"ogx",
+				"mpc",
+				"arrow",
+				"shp",
+				"aac",
+				"mp1",
+				"it",
+				"s3m",
+				"xm",
+				"ai",
+				"skp",
+				"avif",
+				"eps",
+				"lzh",
+				"pgp",
+				"asar",
+				"stl",
+				"chm",
+				"3mf",
+				"zst",
+				"jxl",
+				"vcf"
+			],
+			"model": "deepseek-V3"
+		},
+		"customAgentHelpUrl": "https://docs.trae.ai/ide/agent",
+		"agent": {
+			"shareAgentCreateUrl": "https://api.trae.ai/icube/api/v1/share/agent/create",
+			"shareAgentGetUrl": "https://api.trae.ai/icube/api/v1/share/agent/get",
+			"randomAvatarUrl": "https://api.trae.ai/icube/api/v1/avatar/random"
+		},
+		"notification": {
+			"getCountUrl": "https://api.trae.ai/icube/api/v1/notifications/count",
+			"getListUrl": "https://api.trae.ai/icube/api/v1/notifications/list",
+			"updateStatusUrl": "https://api.trae.ai/icube/api/v1/notifications/update_status"
+		},
+		"icubeExtensionControl": [
+			{
+				"condition": {
+					"id": "ms-python.vscode-pylance"
+				},
+				"actions": {
+					"reason": "BANNED_BY_MS",
+					"level": "warning",
+					"alternative": [
+						{
+							"id": "detachhead.basedpyright",
+							"name": "BasedPyright"
+						}
+					],
+					"extHostBlockGetExtension": [
+						{
+							"fromExtId": "ms-python.python",
+							"block": true
+						},
+						{
+							"fromExtId": "detachhead.basedpyright",
+							"block": true
+						},
+						{
+							"fromExtId": "ms-pyright.pyright",
+							"block": true
+						}
+					]
+				}
+			}
+		],
+		"icubeExtensionStoreConfig": {},
+		"newVersionGuideRoute": [
+			{
+				"match": {
+					"lastVersion": "<2.0.0",
+					"currentVersion": "~2.0.0"
+				},
+				"action": "showGuide"
+			}
+		],
+		"aiFeatures": {
+			"mcpToolLimit": 40,
+			"mcpTokenLimit": 8000
+		},
+		"asr": {
+			"huoshan": {
+				"tokenApiPath": "/icube/api/v1/asr/get/a",
+				"appId": "4453746038",
+				"bigmodelResourceId": "volc.bigasr.sauc.duration",
+				"bigmodelApiUrl": "wss://openspeech.bytedance.com/api/v3/sauc/bigmodel",
+				"smallmodelApiUrl": "wss://openspeech.bytedance.com/api/v2/asr",
+				"cluster": {
+					"ja": "volcengine_streaming_ja",
+					"en": "volcengine_streaming_en",
+					"zh-cn": "volcengine_streaming"
+				}
+			},
+			"aws": {
+				"tokenApiPath": "/icube/api/v1/asr/get/b"
+			},
+			"docs": {
+				"microphonePermissionHelpUrl": "https://docs.trae.ai/ide/voice-input"
+			},
+			"tokenHost": "https://api.trae.ai"
+		},
+		"soloGuide": {
+			"bytedance": "forbidden",
+			"trae": "server",
+			"template": {
+				"button": {
+					"pro": {
+						"label": {
+							"zh-cn": "升级至 Pro",
+							"en": "Upgrade to Pro",
+							"ja": "Proにアップグレード"
+						},
+						"openInBrowser": true,
+						"tea": "upgrade_pro_click",
+						"url": "https://trae.ai/pricing",
+						"primary": true
+					},
+					"solo": {
+						"label": {
+							"zh-cn": "SOLO 邀请码",
+							"en": "Get SOLO Code",
+							"ja": "SOLO Code を取得する"
+						},
+						"openInBrowser": true,
+						"tea": "solo_code_click",
+						"url": "https://www.trae.ai/solo-code#faq",
+						"primary": false
+					},
+					"try": {
+						"label": {
+							"zh-cn": "立即体验",
+							"en": "Try now",
+							"ja": "今すぐ体験"
+						},
+						"primary": true,
+						"tea": "try_click",
+						"commandId": "soloMode"
+					},
+					"know": {
+						"label": {
+							"zh-cn": "知道了，不再提醒",
+							"en": "Dismiss and don't repeat",
+							"ja": "了解しました；もう通知しないで"
+						},
+						"primary": true,
+						"tea": "get_builder",
+						"commandId": "soloBuilder"
+					}
+				},
+				"title": {
+					"serverForbidden": {
+						"zh-cn": "::SOLO:: 模式内测中，欢迎体验！",
+						"en": "::SOLO:: mode is in beta testing. Try it!",
+						"ja": "::SOLO:: モードただいまテスト中！お試しを！"
+					},
+					"serverAccess": {
+						"zh-cn": "恭喜您成为 ::SOLO:: 抢先体验官！",
+						"en": "You’ve Got Early Access to ::SOLO::!",
+						"ja": "::SOLO:: の先行アクセスを取得しました！"
+					},
+					"access": {
+						"zh-cn": "::SOLO:: 模式，全面开放！",
+						"en": "::SOLO:: Mode, Open to All!",
+						"ja": "::SOLO:: モード、ついに全開放！"
+					},
+					"forbidden": {
+						"zh-cn": "::SOLO:: 模式即将上线，敬请期待",
+						"en": "::SOLO:: Mode Coming Soon",
+						"ja": "::SOLO:: モードまもなく登場"
+					},
+					"error": {
+						"zh-cn": "::SOLO:: 模式切换失败",
+						"en": "Failed to switch to ::SOLO:: mode ",
+						"ja": "::SOLO:: モードの切り替えに失敗しました"
+					},
+					"soloBuilder": {
+						"zh-cn": "已自动切换至 ::SOLO:: 模式",
+						"en": "Automatically switched to ::SOLO:: Mode",
+						"ja": "自動的に ::SOLO:: モードに切り替わりました"
+					}
+				},
+				"description": {
+					"access": {
+						"zh-cn": [
+							"SOLO 模式集成包括 IDE 在内的多种工具。你只需表达需求，它就会基于目标主动推进完整开发流程。立即进入 SOLO 模式，开启 AI 主导的全新开发体验！"
+						],
+						"en": [
+							"SOLO Mode brings together tools like the IDE to drive the entire dev process from your goals. Try SOLO Mode now — experience a new AI-driven way to build!"
+						],
+						"ja": [
+							"SOLO モードはIDEなど複数のツールを統合し、目標に基づいて開発プロセスを自動で進めます。今すぐSOLOモードを体験しよう。AI主導の新しい開発体験！"
+						]
+					},
+					"serverAccess": {
+						"zh-cn": [
+							"立即进入 SOLO 模式，开启 AI 主导的全新开发体验！SOLO 模式专属的 **@SOLO Builder** 支持快速搭建前端应用。快来试试吧！"
+						],
+						"en": [
+							"Enter SOLO Mode now and experience a brand-new, AI-driven development journey! The exclusive **@SOLO Builder** in SOLO Mode enables you to quickly build frontend applications. Give it a try!"
+						],
+						"ja": [
+							"今すぐSOLOモードに入り、AI主導の新しい開発体験を始めましょう！SOLOモード限定の**@SOLO Builder**で、フロントエンドアプリを素早く構築できます。ぜひお試しください！"
+						]
+					},
+					"serverForbidden": {
+						"zh-cn": [
+							"SOLO 模式集成包括 IDE 在内的多种工具。您只需表达需求，SOLO 就会基于目标自主协调所有工具，主动推进完整开发流程。",
+							"您可以通过**升级至 Pro**并获取**SOLO 邀请码**来抢先体验。[了解更多][https://www.trae.ai/solo]"
+						],
+						"en": [
+							"SOLO mode integrates multiple tools, including an IDE. Simply express your requirements, and it will proactively drive the entire development process based on your goals. ",
+							"You can gain early access by **upgrading to Pro** and obtaining a** SOLO Code**. [Learn more][https://www.trae.ai/solo]"
+						],
+						"ja": [
+							"SOLOモードはIDEをはじめとするさまざまなツールを統合しています。ご希望を伝えるだけで、目標に基づいて効率的に開発プロセス全体を自動的に進めます。",
+							"**Proにアップグレード**し、**SOLOコード**を取得することでベータテストに参加できます。[詳しくはこちらをご覧ください][https://www.trae.ai/solo]"
+						]
+					},
+					"serverForbiddenPro": {
+						"zh-cn": [
+							"SOLO 模式集成包括 IDE 在内的多种工具。您只需表达需求，SOLO 就会基于目标自主协调所有工具，主动推进完整开发流程。",
+							"您可以通过**升级至 Pro**来取得内测资格。[了解更多][https://www.trae.ai/solo]"
+						],
+						"en": [
+							"SOLO mode integrates multiple tools, including an IDE. Simply express your requirements, and it will proactively drive the entire development process based on your goals. ",
+							"You can gain early access by **upgrading to Pro**. [Learn more][https://www.trae.ai/solo]"
+						],
+						"ja": [
+							"SOLOモードはIDEをはじめとするさまざまなツールを統合しています。ご希望を伝えるだけで、目標に基づいて効率的に開発プロセス全体を自動的に進めます。",
+							"**Proにアップグレード**を取得することでベータテストに参加できます。[詳しくはこちらをご覧ください][https://www.trae.ai/solo]"
+						]
+					},
+					"serverForbiddenSoloCode": {
+						"zh-cn": [
+							"SOLO 模式集成包括 IDE 在内的多种工具。您只需表达需求，SOLO 就会基于目标自主协调所有工具，主动推进完整开发流程。",
+							"您可以通过获取** SOLO 邀请码**来取得内测资格。[了解更多][https://www.trae.ai/solo]"
+						],
+						"en": [
+							"SOLO mode integrates multiple tools, including an IDE. Simply express your requirements, and it will proactively drive the entire development process based on your goals. ",
+							"You can gain early access by obtaining a **SOLO code**. [Learn more][https://www.trae.ai/solo]"
+						],
+						"ja": [
+							"SOLOモードはIDEをはじめとするさまざまなツールを統合しています。ご希望を伝えるだけで、目標に基づいて効率的に開発プロセス全体を自動的に進めます。",
+							"**SOLOコード**を取得することでベータテストに参加できます。[詳しくはこちらをご覧ください][https://www.trae.ai/solo]"
+						]
+					},
+					"forbidden": {
+						"zh-cn": [
+							"SOLO 模式集成包括 IDE 在内的多种工具。你只需表达需求，它就会基于目标主动推进完整开发流程。[了解更多][https://www.trae.ai/solo]"
+						],
+						"en": [
+							"SOLO Mode brings together tools like the IDE to drive the entire dev process from your goals. Just describe what you need—SOLO does the rest. Stay tuned.[Learn more][https://www.trae.ai/solo]"
+						],
+						"ja": [
+							"SOLO モードはIDEなど複数のツールを統合し、目標に基づいて開発プロセスを自動で進めます。お楽しみに。[詳しくはこちらをご覧ください][https://www.trae.ai/solo]"
+						]
+					},
+					"error": {
+						"zh-cn": [
+							"请稍后再试。"
+						],
+						"en": [
+							"Please try again later."
+						],
+						"ja": [
+							"後でもう一度お試しください。"
+						]
+					},
+					"soloBuilder": {
+						"zh-cn": [
+							"SOLO Builder 仅可在 SOLO 模式使用。点击模式开关可切换回 IDE 模式。"
+						],
+						"en": [
+							"SOLO Builder is only available in SOLO Mode. You can use the mode switch to return to IDE Mode."
+						],
+						"ja": [
+							"SOLO Builder は SOLO モードでのみ使用できます。モード切り替えボタンで IDE モードに戻せます。"
+						]
+					}
+				}
+			},
+			"view": {
+				"serverAccess": {
+					"media": "media/solo_builder_intro.mp4",
+					"title": "serverAccess",
+					"description": "serverAccess",
+					"button": [
+						"try"
+					]
+				},
+				"serverForbidden": {
+					"title": "serverForbidden",
+					"media": "media/solo_builder_intro.mp4",
+					"description": "serverForbidden",
+					"button": [
+						"pro",
+						"solo"
+					]
+				},
+				"serverForbiddenPro": {
+					"title": "serverForbidden",
+					"media": "media/solo_builder_intro.mp4",
+					"description": "serverForbiddenPro",
+					"button": [
+						"pro"
+					]
+				},
+				"serverForbiddenSoloCode": {
+					"title": "serverForbidden",
+					"media": "media/solo_builder_intro.mp4",
+					"description": "serverForbiddenSoloCode",
+					"button": [
+						"solo"
+					]
+				},
+				"access": {
+					"title": "access",
+					"media": "media/solo_builder_intro.mp4",
+					"description": "access",
+					"button": [
+						"try"
+					]
+				},
+				"forbidden": {
+					"title": "forbidden",
+					"media": "media/solo_builder_intro.mp4",
+					"description": "forbidden"
+				},
+				"soloBuilder": {
+					"title": "soloBuilder",
+					"description": "soloBuilder",
+					"button": [
+						"know"
+					]
+				},
+				"waitingList": {
+					"title": "forbidden",
+					"media": "media/solo_builder_intro.mp4",
+					"description": "forbidden",
+					"button": [
+						"join"
+					]
+				},
+				"error": {
+					"title": "error",
+					"media": "media/solo_builder_intro.mp4",
+					"description": "error"
+				}
+			}
+		},
+		"smartMode": {
+			"autoModeLearnMoreDocs": "https://docs.trae.ai/ide/auto-mode"
+		}
+	},
+	"dynamicConfigServer": {
+		"endpoint": "https://api.trae.ai"
+	},
+	"appCenter": {
+		"win32-x64": "https://telemetry.trae.ai/icube/monitor/report/crashlog?ide_type=r993ly67",
+		"win32-arm64": "https://telemetry.trae.ai/icube/monitor/report/crashlog?ide_type=r993ly67",
+		"linux-x64": "https://telemetry.trae.ai/icube/monitor/report/crashlog?ide_type=r993ly67",
+		"darwin-arm64": "https://telemetry.trae.ai/icube/monitor/report/crashlog?ide_type=r993ly67",
+		"darwin": "https://telemetry.trae.ai/icube/monitor/report/crashlog?ide_type=r993ly67",
+		"darwin-universal": "https://telemetry.trae.ai/icube/monitor/report/crashlog?ide_type=r993ly67"
+	},
+	"airpodAuthToken": "D7723D961D3041DDB6D29184C97927EE",
+	"releaseNotesUrl": "https://docs.trae.ai/changelog",
+	"helpExtensionUrl": "https://docs.trae.ai/docs/manage-extensions",
+	"linkProtectionTrustedDomains": [
+		"*.twitter.com",
+		"*.larkoffice.com",
+		"*.juejin.cn",
+		"*.trae.ai",
+		"*.trae.com.cn",
+		"*.trae.cn",
+		"*.byted.org",
+		"*.bytedance.net",
+		"*.bytedance.com",
+		"*.tiktok-row.org",
+		"*.bytednsdoc.com",
+		"*.byteimg.com",
+		"*.marscode.cn",
+		"*.marscode.com",
+		"*.vercel.com",
+		"*.reddit.com"
+	],
+	"commit": "fc4188585ef157a2b304d94dbb9a72955fd69b22",
+	"tronBuildVersion": "1.0.16352",
+	"buildId": "12335845",
+	"buildBranch": "release_desktop_win32_i18n",
+	"buildPlatform": "win32",
+	"buildArch": "x64",
+	"date": "2025-07-25T13:04:48.055Z",
+	"checksums": {
+		"vs/base/parts/sandbox/electron-sandbox/preload.js": "vPTtUmNrzQFV59o/Srluey9cjNJbHePfUqAMAYO3A8k",
+		"vs/base/parts/sandbox/electron-sandbox/preload-webview.js": "860ypHn1eNx6s2/sMVRK2D8mOt7rJC5z7JSKM8R31bU",
+		"vs/workbench/workbench.desktop.main.js": "V1BPfJXbaGtTqiZWxjaXh5HYrezRTpV1Xy8tcOy40zk",
+		"vs/workbench/workbench.desktop.main.css": "Cc1I3oV5jrPY4k7gX+6sjDCYdKW4EriL8RPelOLTVYQ",
+		"vs/workbench/api/node/extensionHostProcess.js": "OfoUmYHkNXdbYJoQhdrEY7DbOt81mwXM0jN3TO8giwU",
+		"vs/code/electron-sandbox/workbench/workbench.html": "OW4aembHQN2Ml/2gaE0Z0Wbzdv7VyGfOeGPqUj7Vg8E",
+		"vs/code/electron-sandbox/workbench/workbench.js": "47ErB8vocJgSpCna7UBqArN9X5tLdam4+kp3Ncw+Lyg",
+		"vs/code/electron-sandbox/setup/setup.html": "0Weo7Gst9+Yjfh8Wk0ezFDpz+Js/yYZwd+RevHXuIiI",
+		"vs/code/electron-sandbox/setup/setup.js": "OD6C29M3ZF5etBrVQ/zc1n9XpRQiWkevvQOQ0jnQpVE",
+		"vs/code/electron-sandbox/icubeProcessExplorer/icubeProcessExplorer.js": "DVcagJrEC2lMy1cSjupx6864hVRXlwbAP9cFeoSh8xw",
+		"vs/code/electron-sandbox/icubeProcessExplorer/icubeProcessExplorer.html": "DF/J0iLQ9NhNiDQ7xMEwQUdTP+WLDxfZ0vKcFf3B2oY",
+		"vs/code/electron-sandbox/scenes/desktop.config.js": "1LU1+AtEcZlvNfmv/xTxZOqLF9ugwYO+YUlfBRux6aU"
+	},
+	"version": "1.100.3",
+	"vscodeVersion": "1.100.3",
+	"target": "user"
+}

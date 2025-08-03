@@ -1,0 +1,39 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=unloaddll
+Languages=english,russian 
+
+[English]
+name=Force Windows to Unload DLLs from Memory
+unloaddll_title=Force Windows to Unload DLLs from Memory
+unloaddll_info=Windows Explorer caches DLLs (Dynamic-Link Libraries) in memory for a period of time after the application using them has been closed. This can be an inefficient use of memory on low memory systems, and may cause problems or delays for programmers developing with Windows DLL files.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=System SpeedUp
+2=Troubleshooting
+
+[Russian]
+name=Автоматическая выгрузка DLL
+unloaddll_title=Автоматически выгружать неиспользуемые DLL 
+unloaddll_info=Оболочка Windows выгружает неиспользуемые DLL не сразу, а через некоторое время. Этот промежуток времени иногда может достигать больших интервалов (особенно при отладке программ). Для автоматической выгрузки всех DLL включите данный параметр. предупреждение: Использование этого параметра может привести к нестабильной работе некоторых программ например 1С Бухгалтерия защита (HASP).
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+2=Решение проблем
+
+[unloaddll]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\AlwaysUnloadDLL
+ValName=
+valtype=REG_SZ
+valtrue=1
+Default=0
+recommended=1

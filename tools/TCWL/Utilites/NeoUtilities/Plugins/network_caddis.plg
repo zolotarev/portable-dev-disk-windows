@@ -1,0 +1,41 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=disCAD
+flags=
+Languages=english,russian 
+
+[English]
+name=Require Users to Press Ctrl+Alt+Delete Before Logon 
+disCAD_title=Disable Press Ctrl+Alt+Delete Before Logon
+disCAD_info=This setting controls whether users are required to press Ctrl + Alt + Delete as a security precaution before logging into the system. Note: Windows XP systems must be configured to use the classic login method for this setting to work.
+restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\login
+1=Security
+2=Dialogs
+
+[Russian]
+name=Нажатие Ctrl+Alt+Delete перед входом в систему
+disCAD_title=Не требовать нажатия Ctrl+Alt+Delete перед входом в систему
+disCAD_info=Этот параметр позволит вам не нажимать Ctrl+Alt+Delete перед входом в систему, а также при разблокировке станции. ПРИМЕЧАНИЕ: в Windows XP должен быть включен классический вид, для того чтобы этот параметр заработал.
+restrictions=Перезагрузите или войдите под другим именем в систему для получения эффекта.
+
+[Russian_subjects]
+0=Система\Логин
+1=Безопасность
+2=Диалоги
+
+[disCAD]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath2003=\SOFTWARE\Microsoft\Windows\CurrentVersion\policies\system
+ValName=DisableCAD
+ValType=Reg_dword
+valtrue=1
+Default=0
+recommended=1

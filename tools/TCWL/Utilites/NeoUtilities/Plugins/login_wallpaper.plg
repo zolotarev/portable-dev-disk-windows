@@ -1,0 +1,74 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=wall
+flags=
+languages=english,russian 
+
+[english]
+name=Change the Logon Screen Wallpaper
+wall_title=Logon Screen Wallpaper file
+wall_info=When you setup a background wallpaper for your desktop, the initial logon screen wallpaper is not changed and stays as the default Windows appearance. This tweak allow you to change the default wallpaper. Modify the value of 'Wallpaper' to equal the path and filename of the bitmap (BMP) file you want to use as the background (e.g. 'c:\windows\mylogo.bmp').
+
+[english_subjects]
+0=System\Desktop
+1=System\Login
+2=Wallpaper
+
+
+[russian]
+name=Фоновый рисунок при загрузке Windows
+wall_title=Файл Фонового рисунка
+wall_info=Изменение рисунка рабочего стола не изменит Фоновый рисунок который появляется при загрузке Windows, этот параметр поможет вам изменить его.
+info=
+restrictions=
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Логин
+2=Фоновый рисунок
+
+[wall]
+Type=edit
+rootkey=HKEY_USERS
+keypath=\.DEFAULT\Control Panel\Desktop
+ValName=Wallpaper
+dialogbutton=open_picture
+default=
+recommended=
+
+[tile]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=TileWallpaper
+valtype=REG_SZ
+ValTrue=1
+Default=0
+
+[wallstyle]
+type=combobox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=WallpaperStyle
+valtype=REG_SZ
+valcase=0,1,2
+Default=0
+
+[x]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=Wallpaperoriginx
+valtype=reg_sz
+Default=0
+
+[y]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=Wallpaperoriginy
+valtype=reg_sz
+Default=0

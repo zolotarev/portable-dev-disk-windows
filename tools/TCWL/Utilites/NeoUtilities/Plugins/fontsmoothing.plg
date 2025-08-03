@@ -1,0 +1,41 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=Smoothtype
+Languages=english,russian 
+
+[English]
+name=Control the Font Smoothing Mode
+Smoothtype_title=Font Smoothing Mode
+Smoothtype_items=Disabled,Standard,ClearType
+Smoothtype_info=This setting controls what type of font smoothing is used. This allows you to select either Microsoft ClearType or the standard anti-aliased fonts.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\Interface
+1=System SpeedUp
+2=Fonts
+
+[Russian]
+name=Тип сглаживания экранных шрифтов
+Smoothtype_title=Cглаживания экранных шрифтов
+Smoothtype_items=Не использовать,Стандартное,Сглаживание ClearType
+Smoothtype_info=Если у Вас LCD монитор то шрифты будут выглядеть намного приятнее если вы включите "Сглаживание ClearType".
+Restrictions=Установки вступят в силу после перезагрузки системы или оболочки.
+
+[Russian_subjects]
+0=Система\Интерфейс
+1=Ускорение работы системы
+3=Шрифты
+
+[Smoothtype]
+type=combobox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=FontSmoothingType
+valtype=REG_DWORD
+valcase=0,1,2
+Default=1
+recommended=0

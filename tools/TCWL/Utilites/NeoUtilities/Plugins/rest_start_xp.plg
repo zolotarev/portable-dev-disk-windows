@@ -1,0 +1,111 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=classic,PinnedList,NoStartMenuMFU,NoUserName,NoMorePrograms,NoNetworkPlaces
+Languages=english,russian 
+
+[english]
+name=Start Menu Restrictions XP
+info=Start Menu Restrictions XP
+classic_title=Force the Use of the Classic Start Menu
+classic_info=This restriction forces users to use the classic Windows start menu, instead of the new format introduced with Windows XP.
+PinnedList_title=Remove Pinned Programs List from the Start Menu
+PinnedList_info=This restriction removes the pinned programs list from the Start menu. It also removes the Internet and E-mail checkboxes from the Start menu.
+NoStartMenuMFU_title=Remove Frequent Programs List from the Start Menu
+NoStartMenuMFU_info=This restriction removes the list of frequently used programs from the Start menu.
+NoUserName_title=Remove Username from the Start Menu
+NoUserName_info=This restriction hides the current username normally displayed at the top of the Windows XP Start Menu.
+NoMorePrograms_title=Remove "All Programs" Button from the Start Menu
+NoMorePrograms_info=This restriction is used to remove the "All Programs" button which displays a list of all the installed applications.
+NoNetworkPlaces_title=Remove My Network Places from the Start Menu
+NoNetworkPlaces_info=This restriction hides the My Network Places button on the Windows XP simple Start menu.
+Restrictions=This setting only applies to the Windows XP Start Menu, not the Classic Start Menu.
+
+[english_subjects]
+0=System\Start Menu
+1=Restrictions
+
+[Russian]
+name=Запреты Меню "Пуск" XP
+info=Запреты Меню "Пуск" XP
+classic_title=Принудительно использовать классический вид кнопки Пуск
+classic_info=Запретить возможность переключать внешний вид кнопки Пуск в стиль XP.
+PinnedList_title=Удалить фиксированный список программ
+PinnedList_info=В Windows XP в контекстном меню исполяемых файлов появился пункт Закрепить в меню "Пуск", который добавляет программу в фиксированный список данного меню. Также там могут находится две программы интернета и электронной почты (Пуск-Панель управления-Панель задачи меню "Пуск"-вкладка Меню "Пуск"-кнопка Настроить-рамка Отображать в меню "Пуск")
+Для удаление данного списка включите данный параметр. Также будет удален и пункт Закрепить в меню "Пуск" из контекстного меню программ.
+NoStartMenuMFU_title=Удалить список часто используемых программ
+NoStartMenuMFU_info=Удаляет список часто используемых программ в левой части меню "Пуск".
+NoUserName_title=Удалить имя пользователя из меню "Пуск"
+NoUserName_info=Удаляет имя пользователя показываемое сверху в кнопке "Пуск".
+NoMorePrograms_title=Удалить команду Все программы кнопки "Пуск"
+NoMorePrograms_info=Удаляет подменю "Все программы" из нижней части кнопки "Пуск", в котором показываются все установленные в системе программы.
+NoNetworkPlaces_title=Удаление пункта Сетевое окружение
+NoNetworkPlaces_info=Этот параметр скрывает пункт Сетевое окружение в стартовом меню Windows XP.
+Restrictions=Эти параметры работает только для меню "Пуск" в стиле XP, для классического меню эти параметры неприменимы.
+
+[Russian_subjects]
+0=Система\Меню "Пуск"
+1=Запреты
+
+[classic]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoSimpleStartMenu
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+recommended=1
+
+[PinnedList]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoStartMenuPinnedList
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoStartMenuMFU]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoStartMenuMFUprogramsList
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoUserName]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoUserNameInStartMenu
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoMorePrograms]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoStartMenuMorePrograms
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoNetworkPlaces]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoStartMenuNetworkPlaces
+valtype=REG_DWORD
+ValTrue=1
+Default=0

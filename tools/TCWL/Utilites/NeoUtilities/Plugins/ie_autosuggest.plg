@@ -1,0 +1,86 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=AutoSuggest,FormSuggest,SuggestPasswords,SuggestPWAsk
+languages=english,russian 
+
+[english]
+name=AutoSuggest in the Internet Explorer
+AutoSuggest_title=Enabled AutoComplete web-adress strings
+AutoSuggest_info=
+FormSuggest_title=Enabled AutoComplete for forms
+FormSuggest_info=
+SuggestPasswords_title=Prevents Prompt me to save password from being displayed
+SuggestPasswords_info=
+SuggestPWAsk_title=Show ask dialog to save passwords
+SuggestPWAsk_info=
+
+
+[english_subjects]
+0=Programs\Internet Explorer
+1=Internet
+
+[russian]
+name=Автозаполнение в Internet Explorer
+AutoSuggest_title=Автозаполнение в строке адреса.
+AutoSuggest_info=Включить/выключить автозаполнение веб-адресов.
+FormSuggest_title=Автозаполнение форм
+FormSuggest_info=Включить/отключить автозаполнение форм. Internet Explorer выводит подсказки, в которых можно выбрать ранее введенные данные.
+SuggestPasswords_title=Автозаполнение имен пользователей и паролей в формах
+SuggestPasswords_info=
+SuggestPWAsk_title=Выводить Запрос на сохранение пароля
+SuggestPWAsk_info=Internet Explorer выводит окно с сообщением сохранять пароль или нет. После отключения этого параметра Internet Explorer больше не будет задавать этот вопрос
+
+[russian_subjects]
+0=Программы\Internet Explorer
+1=Интернет
+
+[AutoSuggest]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\AutoComplete
+ValName=AutoSuggest
+Valtype=reg_sz
+valtrue=Yes
+valfalse=No
+CaseSensitivity=0
+default=0
+Recommended=1
+
+[FormSuggest]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Main
+ValName=Use FormSuggest
+Valtype=reg_sz
+valtrue=Yes
+valfalse=No
+CaseSensitivity=0
+default=0
+Recommended=1
+
+[SuggestPasswords]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Main
+ValName=FormSuggest Passwords
+Valtype=reg_sz
+valtrue=Yes
+valfalse=No
+CaseSensitivity=0
+default=0
+Recommended=1
+
+[SuggestPWAsk]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Main
+ValName=FormSuggest PW Ask
+Valtype=reg_sz
+valtrue=Yes
+valfalse=No
+CaseSensitivity=0
+default=1
+Recommended=1

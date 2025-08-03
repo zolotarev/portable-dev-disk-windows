@@ -1,0 +1,130 @@
+[main]
+version=1.0
+date=02.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=newfind,allfiles,l,CaseSensitive,IncludeSubFolders,SearchHidden,SearchSlowFiles,SearchSystemDirs
+Languages=english,russian 
+
+[English]
+name=Search Dialog
+newfind_title=Use Classic Search in Explorer
+newfind_info=By default, Windows uses a task-based (aka Wizard-based) search dialog. This dialog is good for new users, but might be too stupid for advanced users.Activate this option to have the new task-based search or deactivate it to search using the old-school search dialog.
+allfiles_title=Search for All File Types
+allfiles_info=Windows normally only includes registered file types when searching for files and folders. This tweak can be used to enable searching of all file types.
+l_title=Default search options
+CaseSensitive_title=Case sensitive
+CaseSensitive_info=
+IncludeSubFolders_title=Search subfolders
+IncludeSubFolders_info=
+SearchHidden_title=Search hidden files and folders
+SearchHidden_info=
+SearchSlowFiles_title=Search tape backup
+SearchSlowFiles_info=
+SearchSystemDirs_title=Search system folders
+SearchSystemDirs_info=
+Restrictions=Return to the desktop and press F5 for the change to take effect.
+
+[English_subjects]
+0=System\Interface
+1=Dialogs
+2=Explorer
+
+[Russian]
+name=Диалог "Поиск"
+newfind_title=Использовать классический вид поиска
+newfind_info=По умолчанию Windows использует Помощника по поиску. Этот мастер очень неудобен для опытных пользователей. Чтобы вернуться к классическому виду окна поиска включите этот параметр.
+allfiles_title=Искать во всех типах файлов
+allfiles_info=По умолчанию поиск производится только в зарегистрированных типах файлов. Включение этого параметра позволит осуществлять поиск по всем файлам включая незарегистрированные в системе типы.
+l_title=Параметры поиска по умолчанию
+CaseSensitive_title=Поиск с учетом регистра
+CaseSensitive_info=
+IncludeSubFolders_title=Просматривать вложенные папки
+IncludeSubFolders_info=
+SearchHidden_title=Поиск в скрытых файлах и папках
+SearchHidden_info=
+SearchSlowFiles_title=Поиск во внешних хранилищах
+SearchSlowFiles_info=
+SearchSystemDirs_title=Поиск в системных папках
+SearchSystemDirs_info=
+Restrictions=Перейдите на рабочий стол и нажмите F5 для того чтобы изменения вступили в силу.
+
+[Russian_subjects]
+0=Система\Интерфейс
+1=Диалоги
+2=Проводник
+
+[newfind]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\CabinetState
+ValName=Use Search Asst
+valtype=REG_SZ
+valtrue=no
+valfalse=yes
+Default=0
+recommended=1
+
+[allfiles]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\ContentIndex
+ValName=FilterFilesWithUnknownExtensions
+valtype=REG_dword
+valtrue=1
+Default=0
+recommended=1
+
+[CaseSensitive]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+ValName=CaseSensitive
+valtype=REG_dword
+valtrue=1
+Default=1
+recommended=0
+
+[IncludeSubFolders]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+ValName=IncludeSubFolders
+valtype=REG_dword
+valtrue=1
+Default=1
+recommended=1
+
+[SearchHidden]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+ValName=SearchHidden
+valtype=REG_dword
+valtrue=1
+Default=1
+recommended=1
+
+[SearchSlowFiles]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+ValName=SearchSlowFiles
+valtype=REG_dword
+valtrue=1
+Default=1
+recommended=1
+
+[SearchSystemDirs]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+ValName=SearchSystemDirs
+valtype=REG_dword
+valtrue=1
+Default=1
+recommended=1
+
+[l]
+type=label
+left=0

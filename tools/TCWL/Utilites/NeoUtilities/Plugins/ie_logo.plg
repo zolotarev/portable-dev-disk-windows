@@ -1,0 +1,74 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=BrandBitmap,SmBrandBitmap,BigBitmap,SmallBitmap
+languages=english,russian 
+flags=
+
+[english]
+name=Change the Internet Explorer & Outlook Express Toolbar Logo
+info=When you browse the Internet using Internet Explorer or read messages using Outlook Express, a logo is displayed indicating whether activity is taking place. With this tweak you can modify which logo is shown, customize it or reset it to the default. To restore the default logo, clear all edits.
+BrandBitmap_title=Path for Large animated logo
+BrandBitmap_info=Using an image editor, such as MS Paint, create an image similar to a roll of film, where equal sized "frames" are a stacked vertically within the one larger image. For example, a large icon, with 10 frames, would be 38 pixels wide and 380 pixels high (38 pixels x 10 frames = 380 pixels high). When active and the logo is animated, the top frame is shown first, then the next, an so on, until the last frame is reached and the image loops. Similarly, when the application is idle, the first frame is shown statically until further activity, that is unless an alternate non-animated logo has been defined using the technique below. 
+SmBrandBitmap_title=Path for Small animated logo
+SmBrandBitmap_info=Using an image editor, such as MS Paint, create an image similar to a roll of film, where equal sized "frames" are a stacked vertically within the one larger image. For example, a large icon, with 10 frames, would be 38 pixels wide and 380 pixels high (38 pixels x 10 frames = 380 pixels high). When active and the logo is animated, the top frame is shown first, then the next, an so on, until the last frame is reached and the image loops. Similarly, when the application is idle, the first frame is shown statically until further activity, that is unless an alternate non-animated logo has been defined using the technique below.
+BigBitmap_title=Path for Large Non-Animated logo
+BigBitmap_info=Use Your Own Non-Animated Logo. These images are shown when the application is idle, as with the method above there are two images one small 22 x 22 pixel and a larger 38 x 38 pixel.
+SmallBitmap_title=Path for Small Non-Animated logo
+SmallBitmap_info=Use Your Own Non-Animated Logo. These images are shown when the application is idle, as with the method above there are two images one small 22 x 22 pixel and a larger 38 x 38 pixel.
+restrictions=Restart Internet Explorer or Outlook Express for the change to take effect.
+
+[english_subjects]
+0=Programs\Internet Explorer
+1=Internet
+
+[russian]
+name=Замена логотипа в Internet Explorer
+info=Анимационный логотип по сути своей представляет собой вертикальную последовательность кадров-картинок в формате BMP-256. Таких лент должно быть две. В одной кадры должны быть 26х26 точек, в другой 38х38. Длина ленты (а стало быть и количество кадров) может быть любой длины. Важно лишь следить, чтобы длина ленты в одном случае была кратной 26 точкам, в другом - 38. Статический логотип - это просто bmp-картинки 26х26 и 38х38. Для возвращения к стандартным параметрам просто очистите все поля.
+BrandBitmap_title=Путь к файлу Большого анимационного логотипа 
+SmBrandBitmap_title=Путь к файлу Маленького анимационного логотипа
+BigBitmap_title=Путь к файлу Большого статического логотипа
+SmallBitmap_title=Путь к файлу Маленького статического логотипа
+restrictions=Требуется перезагрузка Internet Explorer.
+
+[russian_subjects]
+0=Программы\Internet Explorer
+1=Интернет
+
+[BrandBitmap]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Toolbar
+ValName=BrandBitmap
+dialogbutton=open_picture
+dialogfiltr=Bitmap files *.bmp|*.bmp
+default=
+
+[SmBrandBitmap]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Toolbar
+ValName=SmBrandBitmap
+dialogbutton=open_picture
+dialogfiltr=Bitmap files *.bmp|*.bmp
+default=
+
+[BigBitmap]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Internet Explorer\Main
+ValName=BigBitmap
+dialogbutton=open_picture
+dialogfiltr=Bitmap files *.bmp|*.bmp
+default=
+
+[SmallBitmap]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Internet Explorer\Main
+ValName=SmallBitmap
+dialogbutton=open_picture
+dialogfiltr=Bitmap files *.bmp|*.bmp
+default=

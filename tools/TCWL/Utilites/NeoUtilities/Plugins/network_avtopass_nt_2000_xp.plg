@@ -1,0 +1,149 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=hidelastusername,autologincount,Avtolog,Name,password,DomainName,ignoreshift,standartautologon
+Languages=english,russian 
+
+[English]
+name=Automatic Logon to a Windows Machine
+Avtolog_title=Enable Automatic Logon
+autolog_info=Windows includes a feature that allows you to configure the computer to automatically logon to the network, bypassing the Winlogon dialog box. For Windows 2000 the additional ForceAutoLogon setting must be enabled to stop the tweak from resetting on reboot. Note: The password is stored in registry, which means anyone who has access to the machine has access to the password. Note: You can bypass this function by holding down the SHIFT key during the boot or logoff process. It is also important to note that if the DontDisplayLastUserName value is enabled, the auto logon feature does not function.
+Name_title=User Name
+name_info=Set it to the username you wish to automatically logon as.
+Password_title=User Password
+Password_info=Set this to the password for the user entered above.
+DomainName_title=User domain name
+DomainName_info=set this to the domain of the user. Ignore this value if the NT box is not participating in NT Domain security.
+ignoreshift_title=Disable the Auto Logon Shift Override Feature
+ignoreshift_info=When using the automatic login feature it is possible for a user to hold the Shift key to bypass the login sequence and enter a username and password. This feature disables the ability to override the function.
+hidelastusername_title=Hide the Last User Name
+hidelastusername_info=Enabling this setting will blank the username box on the logon screen. This will prevent people that are logging on from knowing the last user to access the system.
+autologincount_title=Limit the Number of Automatic Logins
+autologincount_info=This setting is used to limit the number of automatic logins, once the limit has been reached the auto logon feature will be disabled and the system will display the standard authentication box. Each time the system is rebooted, the value of AutoLogonCount will be decremented by one, until it reaches zero. When AutoLogonCount reaches zero, no account will be logged on automatically, the AutoLogonCount and DefaultPassword key values will be deleted from the registry, and AutoAdminLogon will be set to zero.
+standartautologon_title=Run standart autologon dialog
+Restriction=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\Login
+1=Security
+2=Dialogs
+
+[Russian]
+name=Автоматический вход в систему
+Avtolog_title=Автоматически логиниться при загрузке
+Avtolog_info=Windows имеет особенность, которая позволяет Вам автоматически входить в систему и сеть в обход диалогового окна приглашения. ПРЕДУПРЕЖДЕНИЕ: Пароль сохраняется в системном реестре, это означает, что любой человек имеющий доступ к машине, имеет доступ и к паролю. братите внимание: Вы можете загружаться в обход этой функции,  удерживая клавишу  <Shift> в течение процесса начальной загрузки. Для Windows 2000 дополнительно должна быть отключена опция Игнорирования автологина при перезагрузке. А также если включена опция "Скрывать последнее имя пользователя", то автологин не будет работать. Если опция сбрасывается после перезагрузки, создайте пароль для своей учетной записи (Панель управления - Учетные записи пользователей) или используйте апплет control userpasswords2 (см. ниже "Запустить стандартный диалог настройки автологина")
+Name_title=Имя пользователя
+name_info=Установите значение равным имени пользователя, которое Вы желаете использовать для автоматического входа в систему.
+Password_title=Пароль пользователя
+Password_info=Установите значение равным паролю пользователя указанного выше.
+DomainName_title=Имя домена
+DomainName_info=Здесь указывается имя домена или рабочей группы к которой принадлежит пользователь указанный выше. Если ваша сеть не имеет доменов то можете просто игнорировать данный параметр.
+ignoreshift_title=Запретить обработку клавиши SHIFT при входе в систему
+ignoreshift_info=Вы можете загружаться в обход автологина,  удерживая клавишу  <Shift> в течение процесса начальной загрузки. Тем самым вместо автоматической загрузки появиться окно ввода логина и пароля, что дает возможность загрузиться пользователю под другим аккаунтом и  воспользоваться информацией данного аккаунта. Этот параметр запрещает обработку клавиши Shift при загрузке системы.
+hidelastusername_title=Скрывать последнее имя пользователя
+hidelastusername_info=Windows по умолчанию подставляет имя последнего пользователя использующего компьютер. Результатом включения этого параметра будет отображение пустого поля в блоке "Имя пользователя" при входе в систему, что позволит предотвратить вход в систему людей, использующих последнее имя пользователя системы.
+autologincount_title=Ограничить кол-во автологинов
+autologincount_info=Этот параметр используется для ограничения количества автоматических входов в систему. При каждом автоматическом логине этот параметр будет убавляться на 1 пока не достигнет нуля. Как только значение достигает нуля то при следующем входе в систему появиться окно аутентификации. Максимальное значение 4294967295
+standartautologon_title=Запустить стандартный диалог настройки автологина
+restrictions=Перезагрузитесь, теперь Windows не должена запрашивать пароль, а автоматически покажет Рабочий стол пользователя.
+
+[Russian_subjects]
+0=Система\Логин
+1=Безопасность
+2=Диалоги
+
+[Avtolog]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath95=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+keypath98=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+keypathME=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+ValName=AutoAdminLogon
+ValType=Reg_sz
+valtrue=1
+dbllist=name,password,domainname
+dblvalue=0
+Default=0
+
+[Name]
+Type=Edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath95=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+keypath98=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+keypathME=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+ValName=DefaultUserName
+
+[Password]
+Type=Edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath95=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+keypath98=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+keypathME=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+ValName=DefaultPassword
+ValName95=Default Password
+ValName98=Default Password
+ValNameME=Default Password
+password=1
+
+[DomainName]
+Type=Edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath95=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+keypath98=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+keypathME=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+ValName=DefaultDomainName
+
+[hidelastusername]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+keypath95=\Network\Logon
+keypath98=\Network\Logon
+keypathME=\Network\Logon
+keypathNT=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=DontDisplayLastUserName
+valname95=DontShowLastUser
+valname98=DontShowLastUser
+valnameME=DontShowLastUser
+valtype=Reg_sz
+ValType95=Reg_sz
+ValType98=Reg_sz
+ValTypeME=Reg_sz
+valtrue=1
+valfalse=0
+Default=0
+dbllist=Avtolog
+dblvalue=1
+recommended=0
+
+[ignoreshift]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=IgnoreShiftOverride
+ValType=Reg_sz
+valtrue=1
+Default=0
+
+[autologincount]
+Type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=AutoLogonCount
+ValType=Reg_sz
+ValTypeXP=Reg_dword
+recommended=994967295
+Default=994967295
+width=150
+dbllist=Avtolog
+dblvalue=0
+
+[standartautologon]
+type=button
+run=control userpasswords2

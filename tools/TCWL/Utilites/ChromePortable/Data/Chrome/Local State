@@ -1,0 +1,79 @@
+{
+   "StartupDNSPrefetchList": [  ],
+   "browser": {
+      "hung_plugin_detect_freq": 2000,
+      "last_known_google_url": "http://www.google.ru/",
+      "plugin_message_response_timeout": 30000,
+      "window_placement": {
+         "bottom": 705,
+         "left": 10,
+         "maximized": true,
+         "right": 1014,
+         "top": 10
+      }
+   },
+   "protocol_handler": {
+      "excluded_schemes": {
+         "afp": true,
+         "data": true,
+         "disk": true,
+         "disks": true,
+         "file": true,
+         "hcp": true,
+         "javascript": true,
+         "mailto": false,
+         "ms-help": true,
+         "news": false,
+         "nntp": true,
+         "shell": true,
+         "snews": false,
+         "vbscript": true,
+         "view-source": true,
+         "vnd": {
+            "ms": {
+               "radio": true
+            }
+         }
+      }
+   },
+   "shutdown": {
+      "num_processes": 1,
+      "num_processes_slow": 1,
+      "type": 1
+   },
+   "user_experience_metrics": {
+      "client_id": "C7B2B0C0-1EBE-4C12-B459-D558DF4861DB",
+      "client_id_timestamp": "1224938423",
+      "num_bookmarks_in_other_bookmark_folder": 0,
+      "num_bookmarks_on_bookmark_bar": 0,
+      "num_folders_in_other_bookmark_folder": 0,
+      "num_folders_on_bookmark_bar": 0,
+      "num_keywords": 3,
+      "security": {
+         "renderer_on_sbox_desktop": 44
+      },
+      "session_id": 20,
+      "stability": {
+         "breakpad_registration_ok": 21,
+         "debugger_not_present": 21,
+         "exited_cleanly": true,
+         "last_timestamp_sec": "1460702527",
+         "launch_count": 21,
+         "launch_time_sec": "1460702522",
+         "page_load_count": 144,
+         "plugin_stats": [ {
+            "crashes": 0,
+            "instances": 93,
+            "launches": 6,
+            "path": "c:\\documents and settings\\admin\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\chromeportable\\app\\chrome\\plugins\\npswf32.dll"
+         }, {
+            "crashes": 0,
+            "instances": 5,
+            "launches": 2,
+            "path": "c:\\program files\\java\\jre6\\bin\\new_plugin\\npjp2.dll"
+         } ],
+         "session_end_completed": true,
+         "uptime_sec": "11360"
+      }
+   }
+}

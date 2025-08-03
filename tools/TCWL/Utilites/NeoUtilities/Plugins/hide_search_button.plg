@@ -1,0 +1,36 @@
+[main]
+version=1.0
+date=02.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=hidebutton
+languages=english,russian
+
+[english]
+name=Hide the Search Button on the Explorer Toolbar
+hidebutton_title=Hide the Search Button on the Explorer Toolbar
+hidebutton_info=This restriction allows you to remove the search button from the "Standard Buttons" toolbar in Windows Explorer.
+restrictions=Restart Explorer for the change to take effect.
+
+[russian]
+name=Скрытие кнопки "Поиск" из панели инструментов
+hidebutton_title=Скрыть кнопку "Поиск" из панели инструментов проводника
+restrictions=Требуется перезагрузка Проводника.
+
+[russian_subjects]
+0=Система\Проводник
+1=Запреты
+
+[english_subjects]
+0=System\Explorer
+1=Restrictions
+
+[hidebutton]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoShellSearchButton
+valtype=REG_DWORD
+valtrue=1
+default=0

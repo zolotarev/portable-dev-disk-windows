@@ -1,0 +1,18 @@
+Version 1.5 (03.01.2003)
+ +: New option added: it is possible now to select the behaviour when operating
+    with 'M3U' and DiskDir ('lst') files
+ +: New option added: if you move files from the plugin you can now choose
+    whether to move or to copy the source files
+ +: Configuration dialog added
+ +: Language of messages can now be customized
+ *: Speed of deleting files and folders is increased
+ +: Import from DiskDir ('lst') files is implemented
+ +: Import from 'M3U' files is implemented
+ *: Copying method is improved - better reaction on user aborts
+ +: All data is stored between sessions (customizable)
+ +: Setting are now stored in the FSTempDrive.ini file
+ *: Speed of copying to the plugin is increased
+ +: Comments are now copied along with files (if necessary)
+
+Version 1.0
+  : Initial release

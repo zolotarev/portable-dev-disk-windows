@@ -1,0 +1,71 @@
+[main]
+version=2.2
+date=01.08.2004
+autor=copyright CraftWr vs Kostenjuk K.V.
+support=2000,XP,2003
+objects=SFcdis,SFCCacheDir,SFCQuota,button
+languages=english,russian
+
+[english]
+name=Windows File Protection
+SFcdis_title=Windows File Protection state
+SFcdis_info=Windows 2000 and XP include a feature called Windows File Protection (WFP), part of the System File Checker, which is intended to avoid some of the common DLL consistency issues. This feature may also block valid attempts to change system files and it can therefore be disabled using this tweak.
+SFcdis_items=Enabled,Disabled - prompt at boot to re-enable,Disabled at next boot only - no prompt to re-enable,Enabled - with popups disabled,Completely disabled
+SFCCacheDir_title=Directory to Store Cached SFC Files
+SFCCacheDir_info=This entry is used to specify which directory the Windows File Checker (SFC) should use to store the cached copies of protected files.
+SFCQuota_title=Size of the Windows File Protection Cache (Mb)
+SFCQuota_info=The Windows File Protection feature of Windows stores copies of common DLL files and replaces them if the original becomes damaged or lost. This tweak lets you control the maximum amount of space available to be consumed by the backup DLL's.
+button_title=System File Protection log
+restrictions=Restart Windows for the change to take effect.
+
+[english_subjects] 
+0=System\File system
+1=Security
+
+[russian]
+name=Защита системных файлов Windows
+SFcdis_title=Состояние службы защиты файлов Windows
+SFcdis_info=
+SFcdis_items=Разрешить,Запретить - запрос на включение после перезагрузки,Запретить - с последующим включением без запроса,Разрешить - без вывода предупреждений,Запретить совсем
+SFCCacheDir_title=Директория для файлов отката
+SFCCacheDir_info=
+SFCQuota_title=Максим. размер папки защищенных файлов
+SFCQuota_info=В папке %SystemRoot%\system32\dllcache хранятся защищенные системные файлы, используемые для автоматического восстановления оригиналов в случае их повреждения. Кстати, по умолчанию размер этой папки - 400 мб. Используйте этот параметр чтобы уменьшить размер этой папки. Уменьшать размер можно вплоть до нуля :).
+button_title=Лог файл работы службы защиты
+restrictions=Для появления изменений перезагрузите систему.
+
+[russian_subjects]
+0=Система\Файловая система
+1=Безопасность
+
+[SFcdis]
+Type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=SFCDisable
+valtype=reg_dword
+valcase=0,1,2,4,4294967197
+Default=0
+titletype=top
+
+[SFCCacheDir]
+Type=Edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=SFCDllCacheDir
+ValType=REG_EXPAND_SZ
+dialogbutton=open_folder
+default=%SystemRoot%\system32\dllcache
+
+[SFCQuota]
+Type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=SFCQuota
+valtype=reg_dword
+Default=-1
+recommended=200
+
+[button]
+type=button
+run={windir}\System\Sfp\sfplog.txt

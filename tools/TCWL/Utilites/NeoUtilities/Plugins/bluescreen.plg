@@ -1,0 +1,35 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=bluescreen
+Languages=english,russian 
+
+[English]
+name=Enable Manual Crash Feature
+bluescreen_title=Enable Manual Crash Feature
+bluescreen_info=Microsoft Windows 2000 includes a feature that enables you to have the system stop responding and generate a Memory.dmp file (crash to blue-screen) by using a button combination on the keyboard. This "feature" is disabled by default. After restarting the computer, you can generate a system to stop responding by holding down the right CTRL key and pressing the SCROLL LOCK key twice. Note: Pressing left CTRL key does not generate the system to stop responding.
+Restrictions=Restart your computer.
+
+[English_subjects]
+0=System\Errors
+
+[Russian]
+name=Синий Экран Смерти (BSOD)
+bluescreen_title=Показывать синий экран смерти при нажатии Ctrl+2Scroll Lock
+bluescreen_info=Если вы хотите полюбоваться на культовый Синий Экран Смерти - Blue Screen of Death (BSOD) в любое время, то включите данный параметр. По умолчанию эта возможность выключена. Удерживая правую клавишу Ctrl, нажмите два раза на клавишу Scroll Lock и вы увидите этот синий экран. Примечание: Нажатие правого Ctrl ни к чему ни приведет. Данную возможность можно использовать при зависании компьютера вместо нажатия reset.
+Restrictions=Перезагрузите компьютер.
+
+[Russian_subjects]
+0=Система\Ошибки
+
+[bluescreen]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Services\i8042prt\Parameters
+ValName=CrashOnCtrlScroll
+valtype=REG_DWORD
+valtrue=1
+Default=0
+Recommended=0

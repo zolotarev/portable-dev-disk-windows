@@ -1,0 +1,1713 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?>
+<!DOCTYPE lang-database SYSTEM "http://www.sixty-five.cc/wink-i18n.dtd">
+
+
+<!--*************************************************************************
+**  SpaceMonger 2.x Language Resource File
+**************************************************************************-->
+
+<lang-database langid="RU" langname="Russian" charset="ISO-8859-1"
+	app="SpaceMonger" appver="2.1" vendor="Sixty-Five">
+
+
+	<!--*****************************************************************
+	**  BEGIN GENERIC SECTION
+	******************************************************************-->
+
+
+	<!--*****************************************************************
+	**  Strings that are common to just about every application.
+	-->
+
+	<group name="common">
+
+		<!-- Common pushbutton text strings -->
+		<group name="buttons">
+			<string name="OK">OK</string>
+			<string name="Cancel">&#1054;&#1090;&#1084;&#1077;&#1085;&#1072;</string>
+			<string name="Apply">&#1055;&#1088;&#1080;&#1084;&#1077;&#1085;&#1080;&#1090;&#1100;</string>
+			<string name="Yes">^&#1044;&#1072;</string>
+			<string name="No">^&#1053;&#1077;&#1090;</string>
+			<string name="Close">&#1047;&#1072;&#1082;&#1088;&#1099;&#1090;&#1100;</string>
+			<string name="Stop">&#1057;&#1090;&#1086;&#1087;</string>
+			<string name="Abort">&#1055;&#1088;&#1077;&#1088;&#1074;&#1072;&#1090;&#1100;</string>
+			<string name="Retry">&#1055;&#1086;&#1074;&#1090;&#1086;&#1088;</string>
+			<string name="Fail">&#1054;&#1096;&#1080;&#1073;&#1082;&#1072;</string>
+			<string name="Default">&#1091;&#1084;&#1086;&#1083;&#1095;&#1072;&#1085;&#1080;&#1077;</string>
+			<string name="Standard">Standard</string>
+			<string name="Reset">&#1057;&#1073;&#1088;&#1086;&#1089;</string>
+			<string name="Open">^&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100;</string>
+			<string name="Save">^&#1057;&#1086;&#1093;&#1088;&#1072;&#1085;&#1080;&#1090;&#1100;</string>
+			<string name="Help">&#1057;&#1087;&#1088;&#1072;&#1074;&#1082;&#1072;</string>
+			<string name="Browse...">&#1055;&#1088;&#1086;&#1089;&#1084;&#1086;&#1090;&#1088;...</string>
+			<string name="Properties...">&#1057;&#1074;&#1086;&#1081;&#1089;&#1090;&#1074;&#1072;...</string>
+		</group>
+
+		<!-- Common conjunctions -->
+		<group name="particles">
+			<!-- Join two things ("apples and oranges") -->
+			<string name="and">$(a) &#1080; $(b)</string>
+
+			<!-- Join two things ("vanilla or chocolate") -->
+			<string name="or">$(a) &#1080;&#1083;&#1080; $(b)</string>
+		</group>
+
+		<!-- Byte Names:  From a single byte to yottabytes of data. -->
+		<group name="bytes">
+			<string name="0">&#1073;&#1072;&#1081;&#1090;</string>
+			<string name="1">&#1073;&#1072;&#1081;&#1090;</string>
+			<string name="2">&#1050;&#1073;</string>
+			<string name="3">&#1052;&#1073;</string>
+			<string name="4">&#1043;&#1073;</string>
+			<string name="5">&#1058;&#1073;</string>
+			<string name="6">PB</string>
+			<string name="7">EB</string>
+			<string name="8">ZB</string>
+			<string name="9">YB</string>
+		</group>
+
+		<!-- File descriptive names:  Used for describing parts of files -->
+		<group name="file-attr">
+			<string name="File">&#1060;&#1072;&#1081;&#1083;</string>
+			<string name="Folder">&#1055;&#1072;&#1087;&#1082;&#1072;</string>
+			<string name="Directory">&#1050;&#1072;&#1090;&#1072;&#1083;&#1086;&#1075;</string>
+			<string name="Files">&#1060;&#1072;&#1081;&#1083;&#1099;</string>
+			<string name="Folders">&#1055;&#1072;&#1087;&#1082;&#1080;</string>
+			<string name="Directories">&#1050;&#1072;&#1090;&#1072;&#1083;&#1086;&#1075;&#1080;</string>
+			<string name="Name">&#1048;&#1084;&#1103;</string>
+			<string name="Path">&#1055;&#1091;&#1090;&#1100;</string>
+			<string name="Date">&#1044;&#1072;&#1090;&#1072;</string>
+			<string name="Time">&#1042;&#1088;&#1077;&#1084;&#1103;</string>
+			<string name="Size">&#1056;&#1072;&#1079;&#1084;&#1077;&#1088;</string>
+			<string name="PhysSize">&#1060;&#1080;&#1079;. &#1056;&#1072;&#1079;&#1084;&#1077;&#1088;</string>
+			<string name="Type">&#1058;&#1080;&#1087;</string>
+			<string name="UserID">UserID(&#1080;&#1084;&#1103;)</string>
+			<string name="GroupID">ID &#1075;&#1088;&#1091;&#1087;&#1087;&#1099;</string>
+
+			<!-- File attributes, like hidden/system/read-only -->
+			<string name="Attr">Attr</string>	<!-- Short form of "Attributes" -->
+			<group name="attrs">
+				<string name="Directory">&#1055;&#1072;&#1087;&#1082;&#1072;</string>
+				<string name="Normal">&#1054;&#1073;&#1099;&#1095;&#1085;&#1099;&#1081; &#1092;&#1072;&#1081;&#1083;</string>
+				<string name="Hidden">&#1057;&#1082;&#1088;&#1099;&#1090;&#1099;&#1081;</string>
+				<string name="System">&#1057;&#1080;&#1089;&#1090;&#1077;&#1084;&#1085;&#1099;&#1081;</string>
+				<string name="ReadOnly">&#1058;&#1086;&#1083;&#1100;&#1082;&#1086; &#1076;&#1083;&#1103; &#1095;&#1090;&#1077;&#1085;&#1080;&#1103;</string>
+				<string name="Offline">&#1040;&#1074;&#1090;&#1086;&#1085;&#1086;&#1084;&#1085;&#1099;&#1081;</string>
+				<string name="Compressed">&#1057;&#1078;&#1072;&#1090;&#1099;&#1081;</string>
+				<string name="Sparse">&#1056;&#1072;&#1079;&#1088;&#1077;&#1078;&#1077;&#1085;&#1085;&#1099;&#1081;</string>
+				<string name="Temporary">&#1042;&#1088;&#1077;&#1084;&#1077;&#1085;&#1085;&#1099;&#1081;</string>
+				<string name="Encrypted">&#1064;&#1080;&#1092;&#1088;&#1086;&#1074;&#1072;&#1085;&#1099;&#1081;</string>
+				<string name="Archive">&#1040;&#1088;&#1093;&#1080;&#1074;</string>
+				<string name="Mount">Mount-Point</string>
+				<string name="Reparse">Reparse-Point</string>
+				<string name="Link">Soft-Link</string>
+				<string name="FIFO">FIFO</string>
+				<string name="Socket">&#1057;&#1086;&#1082;&#1077;&#1090;</string>
+				<string name="BlockDevice">Block-Device</string>
+				<string name="CharDevice">Char-Device</string>
+				<string name="SetGID">Set-UID</string>
+				<string name="SetUID">Set-GID</string>
+				<string name="Damaged">&#1055;&#1086;&#1074;&#1088;&#1077;&#1078;&#1076;&#1077;&#1085;</string>
+			</group>
+		</group>
+
+		<!-- Different kinds of disks -->
+		<group name="disk-types">
+			<string name="Disk">&#1044;&#1080;&#1089;&#1082;</string>
+			<string name="Disks">&#1044;&#1080;&#1089;&#1082;&#1080;</string>
+
+			<string name="unknown">&#1053;&#1077;&#1080;&#1079;&#1074;&#1077;&#1089;&#1090;&#1085;&#1086;</string>
+			<string name="floppy">&#1060;&#1083;&#1086;&#1087;&#1087;&#1080; &#1044;&#1080;&#1089;&#1082;</string>
+			<string name="removable">&#1057;&#1098;&#1077;&#1084;&#1085;&#1099;&#1081; &#1044;&#1080;&#1089;&#1082;</string>
+			<string name="hard">&#1046;&#1077;&#1089;&#1090;&#1082;&#1080;&#1081; &#1044;&#1080;&#1089;&#1082;</string>
+			<string name="network">&#1057;&#1077;&#1090;&#1100;</string>
+			<string name="cd">CD &#1080;&#1083;&#1080; DVD</string>
+			<string name="ram">RAM &#1044;&#1080;&#1089;&#1082;</string>
+			<string name="virtual">&#1042;&#1080;&#1088;&#1090;&#1091;&#1072;&#1083;&#1100;&#1085;&#1099;&#1081; &#1044;&#1080;&#1089;&#1082;</string>
+		</group>
+
+		<!-- Common text formatting/layout strings -->
+		<group name="format">
+			<string name="percent">$(x)%</string>
+			<string name="decimal">.</string>
+			<string name="thousands">,</string>
+			<string name="separator">&nbsp;&nbsp;/&nbsp;&nbsp;</string>
+		</group>
+	</group>
+
+
+	<!--*****************************************************************
+	**  Strings that are used by generic widgets (currently color
+	**  pickers)
+	-->
+
+	<group name="widgets">
+
+		<!-- Text in color-picker windows -->
+		<group name="color-picker">
+			<string name="new-color">&#1053;&#1086;&#1074;&#1099;&#1081; &#1062;&#1074;&#1077;&#1090;</string>
+			<string name="old">&#1057;&#1090;&#1072;&#1088;&#1099;&#1081;</string>
+			<string name="red">&#1050;&#1088;&#1072;&#1089;&#1085;&#1099;&#1081;</string>
+			<string name="green">&#1047;&#1077;&#1083;&#1077;&#1085;&#1099;&#1081;</string>
+			<string name="blue">&#1043;&#1086;&#1083;&#1091;&#1073;&#1086;&#1081;</string>
+			<string name="hue">&#1054;&#1090;&#1090;&#1077;&#1085;&#1086;&#1082;</string>
+			<string name="sat">Sat.</string>
+			<string name="brt">Brt.</string>
+			<string name="color-wheel">&#1062;&#1074;&#1077;&#1090;. &#1082;&#1086;&#1083;&#1077;&#1089;&#1086;</string>
+			<string name="common">&#1054;&#1073;&#1097;&#1072;&#1103;</string>
+			<string name="system">&#1057;&#1080;&#1089;&#1090;&#1077;&#1084;&#1085;&#1072;&#1103;</string>
+			<string name="recent">&#1053;&#1077;&#1076;&#1072;&#1074;&#1085;&#1080;&#1081;</string>
+		</group>
+
+		<!-- Text in various font-related things, like font-pickers -->
+		<group name="font">
+
+			<string name="face">&#1064;&#1088;&#1080;&#1092;&#1090;</string>
+			<string name="style">&#1057;&#1090;&#1080;&#1083;&#1100;</string>
+			<string name="thickness">&#1058;&#1086;&#1083;&#1097;&#1080;&#1085;&#1072;</string>
+			<string name="size">&#1056;&#1072;&#1079;&#1084;&#1077;&#1088;</string>
+			<string name="points">&#1090;&#1095;&#1082;</string>
+
+			<group name="styles">
+				<string name="italic">&#1050;&#1091;&#1088;&#1089;&#1080;&#1074;</string>
+				<string name="oblique">Oblique</string>
+				<string name="outline">&#1050;&#1086;&#1085;&#1090;&#1091;&#1088;</string>
+				<string name="shadow">&#1058;&#1077;&#1085;&#1100;</string>
+				<string name="small-caps">Small-Caps</string>
+				<string name="all-caps">All-Caps</string>
+				<string name="redline">Redline</string>
+				<string name="hidden">&#1057;&#1082;&#1088;&#1099;&#1090;&#1099;&#1081;</string>
+				<string name="superscript">&#1053;&#1072;&#1076;&#1089;&#1090;&#1088;&#1086;&#1095;&#1085;&#1099;&#1081;</string>
+				<string name="subscript">&#1055;&#1086;&#1076;&#1089;&#1090;&#1088;&#1086;&#1095;&#1085;&#1099;&#1081;</string>
+				<string name="small">&#1052;&#1072;&#1083;&#1099;&#1081;</string>
+				<string name="large">&#1041;&#1086;&#1083;&#1100;&#1096;&#1086;&#1081;</string>
+			</group>
+
+			<group name="thicknesses">
+				<string name="super-thin">Super-Thin</string>
+				<string name="very-thin">Very-Thin</string>
+				<string name="thin">&#1058;&#1086;&#1085;&#1082;&#1080;&#1081;</string>
+				<string name="fine">Fine</string>
+				<string name="heavy">Heavy</string>
+				<string name="heavier">Heavier</string>
+				<string name="bold">&#1046;&#1080;&#1088;&#1085;&#1099;&#1081;</string>
+				<string name="very-bold">Very-Bold</string>
+				<string name="super-bold">Super-Bold</string>
+			</group>
+
+			<group name="lines">
+				<string name="underline">Underline</string>
+				<string name="midline">Midline</string>
+				<string name="overline">Overline</string>
+				<string name="double">Double</string>
+				<string name="thick">Thick</string>
+				<string name="dotted">Dotted</string>
+				<string name="dashed">Dashed</string>
+				<string name="dash-dot">Dash-Dot</string>
+				<string name="dash-dot-dot">Dash-Dot-Dot</string>
+				<string name="slash">&#1050;&#1086;&#1089;&#1072;&#1103; &#1095;&#1077;&#1088;&#1090;&#1072;</string>
+				<string name="wavy">&#1042;&#1086;&#1083;&#1085;&#1086;&#1081;</string>
+			</group>
+
+		</group>
+	</group>
+
+
+	<!--*****************************************************************
+	**  Various time-and-date-related strings
+	-->
+
+	<group name="time">
+
+		<!-- Common measurements of time (short form) -->
+		<group name="measure-short">
+			<string name="nsec">&#1085;&#1089;&#1077;&#1082;</string>
+			<string name="usec">&&#1084;&#1080;&#1082;&#1088;&#1086;;&#1089;&#1077;&#1082;</string>
+			<string name="msec">&#1084;&#1089;&#1077;&#1082;</string>
+			<string name="sec">&#1089;&#1077;&#1082;</string>
+			<string name="min">&#1084;&#1080;&#1085;</string>
+			<string name="hr">&#1095;&#1072;&#1089;</string>
+			<string name="days">&#1076;&#1085;&#1077;&#1081;</string>
+		</group>
+
+		<!-- Common measurements of time (long form) -->
+		<group name="measure-long">
+			<string name="Seconds">&#1057;&#1077;&#1082;&#1091;&#1085;&#1076;</string>
+			<string name="Minutes">&#1052;&#1080;&#1085;&#1091;&#1090;</string>
+			<string name="Hours">&#1063;&#1072;&#1089;&#1072;</string>
+			<string name="Days">&#1044;&#1085;&#1077;&#1081;</string>
+			<string name="Weeks">&#1053;&#1077;&#1076;&#1077;&#1083;&#1100;</string>
+			<string name="Months">&#1052;&#1077;&#1089;&#1103;&#1094;&#1077;&#1074;</string>
+			<string name="Years">&#1051;&#1077;&#1090;</string>
+		</group>
+
+		<!-- Month names, in short form -->
+		<group name="short-months">
+			<string name="1">&#1071;&#1085;&#1074;</string>
+			<string name="2">&#1060;&#1077;&#1074;</string>
+			<string name="3">&#1052;&#1072;&#1088;&#1090;</string>
+			<string name="4">&#1040;&#1087;&#1088;</string>
+			<string name="5">&#1052;&#1072;&#1081;</string>
+			<string name="6">&#1048;&#1102;&#1085;</string>
+			<string name="7">&#1048;&#1102;&#1083;</string>
+			<string name="8">&#1040;&#1074;&#1075;</string>
+			<string name="9">&#1057;&#1077;&#1085;</string>
+			<string name="10">&#1054;&#1082;&#1090;</string>
+			<string name="11">&#1053;&#1086;&#1103;</string>
+			<string name="12">&#1044;&#1077;&#1082;</string>
+		</group>
+
+		<!-- Month names, in long form -->
+		<group name="long-months">
+			<string name="1">&#1071;&#1085;&#1074;&#1072;&#1088;&#1100;</string>
+			<string name="2">&#1060;&#1077;&#1074;&#1088;&#1072;&#1083;&#1100;</string>
+			<string name="3">&#1052;&#1072;&#1088;&#1090;</string>
+			<string name="4">&#1040;&#1087;&#1088;&#1077;&#1083;&#1100;</string>
+			<string name="5">&#1052;&#1072;&#1081;</string>
+			<string name="6">&#1048;&#1102;&#1085;&#1100;</string>
+			<string name="7">&#1048;&#1102;&#1083;&#1100;</string>
+			<string name="8">&#1040;&#1074;&#1075;&#1091;&#1089;&#1090;</string>
+			<string name="9">&#1057;&#1077;&#1085;&#1090;&#1103;&#1073;&#1088;&#1100;</string>
+			<string name="10">&#1054;&#1082;&#1090;&#1103;&#1073;&#1088;&#1100;</string>
+			<string name="11">&#1053;&#1086;&#1103;&#1073;&#1088;&#1100;</string>
+			<string name="12">&#1044;&#1077;&#1082;&#1072;&#1073;&#1088;&#1100;</string>
+		</group>
+
+		<!-- Weekday names, in short form -->
+		<group name="short-weekdays">
+			<string name="1">&#1042;&#1089;</string>
+			<string name="2">&#1055;&#1085;</string>
+			<string name="3">&#1042;&#1090;</string>
+			<string name="4">&#1057;&#1088;</string>
+			<string name="5">&#1063;&#1090;</string>
+			<string name="6">&#1055;&#1090;</string>
+			<string name="7">&#1057;&#1073;</string>
+		</group>
+
+		<!-- Weekday names, in long form -->
+		<group name="long-weekdays">
+			<string name="1">&#1042;&#1086;&#1089;&#1082;&#1088;&#1077;&#1089;&#1077;&#1085;&#1080;&#1077;</string>
+			<string name="2">&#1055;&#1086;&#1085;&#1077;&#1076;&#1077;&#1083;&#1100;&#1085;&#1080;&#1082;</string>
+			<string name="3">&#1042;&#1090;&#1086;&#1088;&#1085;&#1080;&#1082;</string>
+			<string name="4">&#1057;&#1088;&#1077;&#1076;&#1072;</string>
+			<string name="5">&#1063;&#1077;&#1090;&#1074;&#1077;&#1088;&#1075;</string>
+			<string name="6">&#1055;&#1103;&#1090;&#1085;&#1080;&#1094;&#1072;</string>
+			<string name="7">&#1057;&#1091;&#1073;&#1073;&#1086;&#1090;&#1072;</string>
+		</group>
+
+		<!-- Strings used for "AM" and "PM" -->
+		<group name="am-pm">
+			<string name="am">am</string>
+			<string name="pm">pm</string>
+			<string name="AM">AM</string>
+			<string name="PM">PM</string>
+		</group>
+
+		<!-- Times and dates use these formatting flags (mostly compatible with
+			the standard Un*x date(1) command):
+
+			%%   a literal %
+			%a   locale's abbreviated weekday name (Sun..Sat)
+			%A   locale's full weekday name, variable length (Sunday..Saturday)
+			%b   locale's abbreviated month name (Jan..Dec)
+			%B   locale's full month name, variable length (January..December)
+			%c   locale's date and time (Sat Nov 04 12:02:33 EST 1989)
+			%C   century (year divided by 100 and truncated to an integer) [00-99]
+			%d   day of month (01..31)
+			%D   date (mm/dd/yy)
+			%e   day of month, blank padded ( 1..31)
+			%F   same as %Y-%m-%d
+			%h   same as %b
+			%H   hour (00..23)
+			%I   hour (01..12)
+			%j   day of year (001..366)
+			%k   hour ( 0..23)
+			%l   hour ( 1..12)
+			%m   month (01..12)
+			%M   minute (00..59)
+			%n   a newline
+			%N   nanoseconds (000000000..999999999)
+			%p   locale's upper case AM or PM indicator (blank in many locales)
+			%P   locale's lower case am or pm indicator (blank in many locales)
+			%r   time, 12-hour (hh:mm:ss [AP]M)
+			%R   time, 24-hour (hh:mm)
+			%s   seconds since "00:00:00 1970-01-01 UTC" (a GNU extension)
+			%S   second (00..60); the 60 is necessary to accommodate a leap second
+			%t   a horizontal tab
+			%T   time, 24-hour (hh:mm:ss)
+			%u   day of week (1..7);  1 represents Monday
+			%w   day of week (0..6);  0 represents Sunday
+			%x   locale's date representation (mm/dd/yy)
+			%X   locale's time representation (%H:%M:%S)
+			%y   last two digits of year (00..99)
+			%Y   year (1970...)
+			%z   RFC-2822 style numeric timezone (-0500) (a semistandard extension)
+			%Z   time zone (e.g., "Eastern Daylight Time" or "EDT")
+
+			These standard date(1) flags are NOT supported:
+
+			%g   the 2-digit year corresponding to the %V week number
+			%G   the 4-digit year corresponding to the %V week number
+			%U   week number of year with Sunday as first day of week (00..53)
+			%V   week number of year with Monday as first day of week (01..53)
+			%W   week number of year with Monday as first day of week (00..53)
+
+			By default, date pads numeric fields with zeroes.  The date formatting
+			routine recognizes the following modifiers between '%' and a numeric
+			directive:
+
+			'-'  (hyphen) do not pad the field
+			'_'  (underscore) pad the field with spaces -->
+
+		<!-- How dates should be formatted (short and long forms). -->
+		<string name="short-date">%b %-d, %Y</string>
+		<string name="long-date">%A, %B %-d, %Y</string>
+
+		<!-- How time should be formatted (with and without seconds). -->
+		<string name="short-time">%-I:%M %p</string>
+		<string name="long-time">%-I:%M:%S %p</string>
+
+		<!-- How dates-with-times should be formatted. -->
+		<string name="short-datetime">%b %-d, %Y  %-I:%M %p</string>
+		<string name="long-datetime">%A, %B %-d, %Y  %-I:%M:%S %p</string>
+
+		<!-- Which weekday a week should start with
+		     (0=Sunday, 1=Monday, ... 6=Saturday) -->
+		<string name="weekday-offset">0</string>
+
+	</group>
+
+
+	<!--*****************************************************************
+	**  END GENERIC SECTION
+	******************************************************************-->
+
+
+	<!--*****************************************************************
+	**  BEGIN SPACEMONGER-SPECIFIC SECTION
+	*****************************************************************-->
+
+
+	<group name="spacemonger">
+
+		<!--*****************************************************************
+		**  All about SpaceMonger:  The intro page, and the about box
+		-->
+
+		<group name="about">
+
+			<!-- Introductory text displayed when program first opens -->
+			<string name="intro">
+				[CENTER]
+				[IMG SRC='sm:biglogo' WIDTH=440 HEIGHT=80 BORDER=0][BR]
+				[NOBR]&#1042;&#1077;&#1088;&#1089;&#1080;&#1103; $(version) &nbsp;
+					Copyright &copy; 1998-2006 by Sixty-Five Software, Inc.
+					&#1042;&#1089;&#1077; &#1087;&#1088;&#1072;&#1074;&#1072; &#1079;&#1072;&#1097;&#1080;&#1097;&#1077;&#1085;&#1099;.[/NOBR][BR][BR]
+				[/CENTER]
+
+				$(registration)
+
+				[HR SIZE=2]
+
+				[B]&#1053;&#1077; &#1080;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1083;&#1080; SpaceMonger &#1088;&#1072;&#1085;&#1100;&#1096;&#1077;?[/B]  &#1052;&#1099; &#1080;&#1084;&#1077;&#1077;&#1084;
+				[A HREF="sm:help doc/us/intro.html"]&#1042;&#1074;&#1077;&#1076;&#1077;&#1085;&#1080;&#1077; &#1076;&#1083;&#1103; &#1085;&#1086;&#1074;&#1099;&#1093; &#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1077;&#1083;&#1077;&#1081;[/A].
+				&#1048;&#1083;&#1080;, &#1077;&#1089;&#1083;&#1080; &#1074;&#1099; &#1075;&#1086;&#1088;&#1080;&#1090;&#1077; &#1078;&#1077;&#1083;&#1072;&#1085;&#1080;&#1077;&#1084;, &#1076;&#1074;&#1086;&#1081;&#1085;&#1086;&#1081; &#1097;&#1077;&#1083;&#1095;&#1086;&#1082; &#1087;&#1086; &#1076;&#1080;&#1089;&#1082;&#1091; C &#1089;&#1083;&#1077;&#1074;&#1072; &#1080; &#1085;&#1072;&#1073;&#1083;&#1102;&#1076;&#1072;&#1077;&#1084; &#1079;&#1072; &#1087;&#1088;&#1086;&#1080;&#1089;&#1093;&#1086;&#1076;&#1103;&#1097;&#1080;&#1084;.
+				[B]&#1048;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1091;&#1077;&#1090;&#1077; &#1089;&#1090;&#1072;&#1088;&#1091;&#1102; &#1074;&#1077;&#1088;&#1089;&#1080;&#1102;?[/B] &#1054;&#1073;&#1088;&#1072;&#1090;&#1080;&#1090;&#1077; &#1074;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077; &#1085;&#1072; &#1074;&#1089;&#1077; &#1085;&#1086;&#1074;&#1099;&#1077;
+				 [A HREF="sm:help doc/us/whatsnew.html"]&#1079;&#1074;&#1086;&#1085;&#1082;&#1080; &#1080; &#1089;&#1074;&#1080;&#1089;&#1090;&#1099;[/A].
+
+				[HR SIZE=2]
+
+				[B]&#1048;&#1084;&#1077;&#1077;&#1090;&#1077; &#1074;&#1086;&#1087;&#1088;&#1086;&#1089;&#1099;?  &#1053;&#1072;&#1096;&#1083;&#1080; &#1073;&#1072;&#1075;?  &#1053;&#1086;&#1074;&#1091;&#1102; &#1092;&#1091;&#1085;&#1082;&#1094;&#1080;&#1102;?[/B]
+				[A HREF="http://www.sixty-five.cc/contact.php"]&#1057;&#1074;&#1103;&#1078;&#1080;&#1090;&#1077;&#1089;&#1100; &#1089; &#1085;&#1072;&#1084;&#1080;[/A]
+				&#1080; &#1084;&#1099; &#1073;&#1091;&#1076;&#1077;&#1084; &#1089;&#1095;&#1072;&#1089;&#1090;&#1083;&#1080;&#1074;&#1099; &#1091;&#1089;&#1083;&#1099;&#1096;&#1072;&#1090;&#1100; &#1095;&#1090;&#1086; &#1074;&#1099; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1089;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100;.[BR]
+
+				[HR SIZE=2]
+				&#1055;&#1077;&#1088;&#1077;&#1074;&#1077;&#1076;&#1077;&#1085;&#1086; &#1085;&#1072; &#1088;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081; [A HREF="http://godcat.1000mb.ru/file"]Godcat Software[/A][BR]
+			</string>
+
+			<!-- Text displayed in unregistered SpaceMonger -->
+			<string name="info-unregistered">
+				[B]&#1055;&#1088;&#1086;&#1075;&#1088;&#1072;&#1084;&#1084;&#1072;  [I]&#1085;&#1077; &#1079;&#1072;&#1088;&#1077;&#1075;&#1080;&#1089;&#1090;&#1088;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1072;[/I][/B].  &#1055;&#1086;&#1087;&#1088;&#1086;&#1073;&#1091;&#1081;&#1090;&#1077; &#1074;
+				&#1090;&#1077;&#1095;&#1077;&#1085;&#1080;&#1080; 30 &#1076;&#1085;&#1077;&#1081;; &#1076;&#1083;&#1103; &#1080;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1085;&#1080;&#1103; &#1074; &#1076;&#1072;&#1083;&#1100;&#1085;&#1077;&#1081;&#1096;&#1077;&#1084;, &#1085;&#1091;&#1078;&#1085;&#1086; &#1082;&#1091;&#1087;&#1080;&#1090;&#1100;
+				[A HREF="sm:show-license"]&#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1102;[/a] &#1085;&#1072; &#1085;&#1077;&#1077; &#1080;&#1083;&#1080; &#1091;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; &#1089; &#1082;&#1086;&#1084;&#1087;&#1100;&#1102;&#1090;&#1077;&#1088;&#1072;.
+				You are welcome to give copies of this software to others, but your
+				license is non-transferable.  This software is provided as-is;
+				there are no warranties of any kind, expressed or implied, on this
+				software.  &#1053;&#1072;&#1078;&#1084;&#1080;&#1090;&#1077; [A HREF="sm:help docs/warranty.html"]&#1079;&#1076;&#1077;&#1089;&#1100;[/A] for legal details.[BR]
+			</string>
+
+			<!-- Text displayed in registered SpaceMonger -->
+			<string name="info-registered">
+				&#1055;&#1088;&#1086;&#1075;&#1088;&#1072;&#1084;&#1084;&#1072; &#1079;&#1072;&#1088;&#1077;&#1075;&#1080;&#1089;&#1090;&#1088;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1072; &#1085;&#1072;
+				[B]$(name)[/B].  &#1057;&#1087;&#1072;&#1089;&#1080;&#1073;&#1086; &#1079;&#1072; &#1088;&#1077;&#1075;&#1080;&#1089;&#1090;&#1088;&#1072;&#1094;&#1080;&#1102;!
+			</string>
+
+			<!-- Version and registration strings -->
+			<string name="Version">&#1042;&#1077;&#1088;&#1089;&#1080;&#1103; $(version)</string>
+			<string name="Registered">&#1047;&#1072;&#1088;&#1077;&#1075;&#1080;&#1089;&#1090;&#1088;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1072;</string>
+			<string name="Unregistered">&#1053;&#1077; &#1079;&#1072;&#1088;&#1077;&#1075;&#1080;&#1089;&#1090;&#1088;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1072;</string>
+			<string name="days">$(x) &#1076;&#1085;&#1077;&#1081;</string>
+			<string name="times">$(x) &#1088;&#1072;&#1079;</string>
+			<string name="of">$(name) of $(org)</string>
+
+			<!-- Title of the "About" dialog box -->
+			<string name="dialog-title">&#1054; SpaceMonger...</string>
+
+		</group>
+
+		<!--*****************************************************************
+		**  Strings in the setup dialog box
+		-->
+
+		<group name="setup">
+
+			<!-- Title of the dialog box itself -->
+			<string name="title">&#1059;&#1089;&#1090;&#1072;&#1085;&#1086;&#1074;&#1082;&#1080; SpaceMonger</string>
+
+			<!-- Tooltip for "Default" button -->
+			<string name="default-tooltip">
+				&#1053;&#1072;&#1078;&#1072;&#1074; "&#1059;&#1084;&#1086;&#1083;&#1095;&#1072;&#1085;&#1080;&#1077;" &#1074;&#1099; &#1074;&#1077;&#1088;&#1085;&#1077;&#1090;&#1077; &#1074;&#1089;&#1077; &#1091;&#1089;&#1090;&#1072;&#1085;&#1086;&#1074;&#1082;&#1080; &#1074;
+				&#1101;&#1090;&#1086;&#1084; &#1086;&#1082;&#1085;&#1077; &#1082; &#1086;&#1088;&#1080;&#1075;&#1080;&#1085;&#1072;&#1083;&#1100;&#1085;&#1099;&#1084; (&#1087;&#1086; &#1091;&#1084;&#1086;&#1083;&#1095;&#1072;&#1085;&#1080;&#1102;) &#1079;&#1085;&#1072;&#1095;&#1077;&#1085;&#1080;&#1103;&#1084;.
+			</string>
+
+			<!-- Tooltip for language button -->
+			<string name="language-tooltip">
+				&#1053;&#1072;&#1078;&#1084;&#1080;&#1090;&#1077;, &#1095;&#1090;&#1086;&#1073;&#1099; &#1074;&#1099;&#1073;&#1088;&#1072;&#1090;&#1100; &#1085;&#1091;&#1078;&#1085;&#1099;&#1081; &#1103;&#1079;&#1099;&#1082;
+			</string>
+
+			<!-- Titles of tabs in the setup dialog box -->
+			<group name="tabs">
+				<string name="Map-Layout">Treemap &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077;</string>
+				<string name="Map-Style">Treemap &#1089;&#1090;&#1080;&#1083;&#1100;</string>
+				<string name="Map-Colors">Treemap &#1094;&#1074;&#1077;&#1090;&#1072;</string>
+				<string name="Special-Colors">&#1057;&#1087;&#1077;&#1094;. &#1094;&#1074;&#1077;&#1090;&#1072;</string>
+				<string name="App-Colors">App Colors</string>
+				<string name="Color-Schemes">&#1062;&#1074;&#1077;&#1090;&#1086;&#1074;&#1099;&#1077; &#1089;&#1093;&#1077;&#1084;&#1099;</string>
+				<string name="Themes">&#1042;&#1080;&#1079;&#1091;&#1072;&#1083;&#1100;&#1085;&#1099;&#1077; &#1058;&#1077;&#1084;&#1099;</string>
+				<string name="Fonts">&#1064;&#1088;&#1080;&#1092;&#1090;&#1099;</string>
+				<string name="Tooltips">&#1055;&#1086;&#1076;&#1089;&#1082;&#1072;&#1079;&#1082;&#1080;</string>
+				<string name="Pie-Chart">Pie Chart (&#1055;&#1080;&#1088;&#1086;&#1075;)</string>
+				<string name="Scanning">&#1057;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077;</string>
+				<string name="Integration">&#1048;&#1085;&#1090;&#1077;&#1075;&#1088;&#1072;&#1094;&#1080;&#1103;</string>
+				<string name="Miscellaneous">&#1056;&#1072;&#1079;&#1085;&#1086;&#1077;</string>
+			</group>
+
+			<!-- Text in the map-layout tab -->
+			<group name="map-layout">
+				<string name="Intro">
+					&#1042;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1091;&#1087;&#1088;&#1072;&#1074;&#1083;&#1103;&#1090;&#1100; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077;&#1084; &#1087;&#1072;&#1087;&#1086;&#1082; &#1080; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074; &#1074; &#1087;&#1086;&#1082;&#1072;&#1079;&#1072;&#1093; &#1082;&#1072;&#1088;&#1090;&#1099;,
+					&#1074;&#1082;&#1083;&#1102;&#1095;&#1072;&#1103; &#1080;&#1093; &#1087;&#1083;&#1086;&#1090;&#1085;&#1086;&#1089;&#1090;&#1100; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1103;, &#1086;&#1088;&#1080;&#1077;&#1085;&#1090;&#1072;&#1094;&#1080;&#1102;, &#1084;&#1080;&#1085;&#1080;&#1084;&#1072;&#1083;&#1100;&#1085;&#1099;&#1081; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088;
+					&#1080; &#1091;&#1074;&#1077;&#1083;&#1080;&#1095;&#1080;&#1074;&#1072;&#1090;&#1100; &#1083;&#1080; &#1080;&#1093; &#1076;&#1083;&#1103; &#1101;&#1092;&#1092;&#1077;&#1082;&#1090;&#1072;.
+				</string>
+				<string name="Density">&#1055;&#1083;&#1086;&#1090;&#1085;&#1086;&#1089;&#1090;&#1100;</string>
+				<group name="density-options">
+					<string name="0">&#1057;&#1086;&#1074;&#1089;&#1077;&#1084; &#1084;&#1072;&#1083;&#1086; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+					<string name="1">&#1054;&#1095;&#1077;&#1085;&#1100; &#1084;&#1072;&#1083;&#1086; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+					<string name="2">&#1053;&#1086;&#1088;&#1084;&#1072;&#1083;&#1100;&#1085;&#1086;</string>
+					<string name="3">&#1059;&#1081;&#1084;&#1072; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+					<string name="4">&#1054;&#1095;&#1077;&#1085;&#1100; &#1084;&#1085;&#1086;&#1075;&#1086; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+					<string name="5">&#1057;&#1083;&#1080;&#1096;&#1082;&#1086;&#1084; &#1084;&#1085;&#1086;&#1075;&#1086; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+				</group>
+				<string name="Bias">&#1044;&#1080;&#1072;&#1075;&#1086;&#1085;&#1072;&#1083;&#1100;</string>
+				<string name="Bias-tooltip">
+					"&#1044;&#1080;&#1072;&#1075;&#1086;&#1085;&#1072;&#1083;&#1100;" makes the shape of the files and folders in a
+					treemap more horizontally- or more vertically-oriented
+					rectangles.  &#1042; &#1086;&#1089;&#1085;&#1086;&#1074;&#1085;&#1086;&#1084; &#1083;&#1102;&#1076;&#1080; &#1087;&#1088;&#1077;&#1076;&#1087;&#1086;&#1095;&#1080;&#1090;&#1072;&#1102;&#1090; &#1091;&#1089;&#1090;&#1072;&#1085;&#1072;&#1074;&#1083;&#1080;&#1074;&#1072;&#1090;&#1100;
+					&#1056;&#1072;&#1074;&#1085;&#1086;, which makes files and folders relatively square.
+				</string>
+				<string name="Horz">&#1043;&#1086;&#1088;&#1080;&#1079;&#1086;&#1085;&#1090;</string>
+				<string name="Equal">&#1056;&#1072;&#1074;&#1085;&#1086;</string>
+				<string name="Vert">&#1042;&#1077;&#1088;&#1090;.</string>
+				<string name="Placement">&#1056;&#1072;&#1079;&#1084;&#1077;&#1097;&#1077;&#1085;&#1080;&#1077;</string>
+				<group name="placement-options">
+					<string name="quilt">&#1050;&#1080;&#1083;&#1090;</string>
+					<string name="squarified">&#1056;&#1072;&#1074;&#1085;&#1086;&#1084;&#1077;&#1088;&#1085;&#1086;</string>
+					<string name="alpha">&#1055;&#1086; &#1072;&#1083;&#1092;&#1072;&#1074;&#1080;&#1090;&#1091;</string>
+				</group>
+				<string name="Placement-tooltip">
+					&#1042;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1074;&#1099;&#1073;&#1088;&#1072;&#1090;&#1100; &#1072;&#1083;&#1075;&#1086;&#1088;&#1080;&#1090;&#1084; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1103; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074; &#1080; &#1087;&#1072;&#1087;&#1086;&#1082; &#1080;&#1079; &#1090;&#1088;&#1077;&#1093;
+					&#1080;&#1084;&#1077;&#1102;&#1097;&#1080;&#1093;&#1089;&#1103;.  &#1050;&#1072;&#1078;&#1076;&#1099;&#1081; &#1072;&#1083;&#1075;&#1086;&#1088;&#1080;&#1090;&#1084; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1075;&#1072;&#1077;&#1090; &#1092;&#1072;&#1081;&#1083;&#1099; &#1087;&#1086; &#1088;&#1072;&#1079;&#1085;&#1086;&#1084;&#1091;.
+					&#1053;&#1077;&#1082;&#1086;&#1090;&#1086;&#1088;&#1099;&#1077; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1103; &#1074;&#1099;&#1075;&#1083;&#1103;&#1076;&#1103;&#1090; &#1083;&#1091;&#1095;&#1096;&#1077; &#1095;&#1077;&#1084; &#1076;&#1088;&#1091;&#1075;&#1080;&#1077; &#1076;&#1083;&#1103; &#1088;&#1072;&#1079;&#1085;&#1099;&#1093; &#1074;&#1080;&#1076;&#1086;&#1074; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;.  &#1045;&#1089;&#1083;&#1080;
+					&#1074;&#1099; &#1085;&#1077; &#1091;&#1074;&#1077;&#1088;&#1077;&#1085;&#1099; &#1074; &#1089;&#1074;&#1086;&#1077;&#1084; &#1074;&#1099;&#1073;&#1086;&#1088;&#1077;, &#1084;&#1099; &#1088;&#1077;&#1082;&#1086;&#1084;&#1077;&#1085;&#1076;&#1091;&#1077;&#1084; "&#1056;&#1072;&#1074;&#1085;&#1086;&#1084;&#1077;&#1088;&#1085;&#1086;".
+				</string>
+				<string name="Exaggerate">&#1059;&#1074;&#1077;&#1083;&#1080;&#1095;&#1080;&#1090;&#1100; &#1073;&#1086;&#1083;&#1100;&#1096;&#1080;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099; &#1080; &#1087;&#1072;&#1087;&#1082;&#1080;</string>
+				<string name="ExagAmount">&#1054;&#1073;&#1098;&#1077;&#1084;</string>
+				<string name="None">&#1053;&#1077;&#1090;</string>
+				<string name="Little">&#1052;&#1072;&#1083;&#1086;</string>
+				<string name="Lot">&#1042;&#1077;&#1089;&#1100;</string>
+				<group name="offscreen-drawing">
+					<string name="title">Off-screen drawing</string>
+					<string name="tooltip">
+						&#1042;&#1082;&#1083;&#1102;&#1095;&#1077;&#1085;&#1080;&#1077; off-screen drawing &#1087;&#1086;&#1084;&#1086;&#1078;&#1077;&#1090; &#1087;&#1088;&#1086;&#1075;&#1088;&#1072;&#1084;&#1084;&#1077;
+						&#1086;&#1090;&#1088;&#1080;&#1089;&#1086;&#1074;&#1072;&#1090;&#1100; &#1089;&#1086;&#1076;&#1077;&#1088;&#1078;&#1080;&#1084;&#1086;&#1077; &#1076;&#1080;&#1089;&#1082;&#1072; &#1073;&#1086;&#1083;&#1077;&#1077; &#1075;&#1083;&#1072;&#1076;&#1082;&#1086;, &#1085;&#1086; &#1073;&#1086;&#1083;&#1077;&#1077;
+						&#1084;&#1077;&#1076;&#1083;&#1077;&#1085;&#1086;; &#1086;&#1090;&#1082;&#1083;&#1102;&#1095;&#1077;&#1085;&#1080;&#1077; off-screen drawing &#1076;&#1086;&#1083;&#1078;&#1085;&#1086; &#1089;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100;
+						&#1086;&#1090;&#1088;&#1080;&#1089;&#1086;&#1074;&#1082;&#1091; &#1085;&#1077;&#1088;&#1086;&#1074;&#1085;&#1077;&#1081;, &#1085;&#1086; &#1073;&#1099;&#1089;&#1090;&#1088;&#1077;&#1077;.
+					</string>
+					<string name="none">&#1053;&#1077;&#1090;: &#1041;&#1099;&#1089;&#1090;&#1088;&#1077;&#1077;</string>
+					<string name="prevent-flicker">&#1053;&#1077;&#1082;&#1086;&#1090;&#1086;&#1088;&#1099;&#1077;: &#1055;&#1088;&#1077;&#1076;&#1086;&#1090;&#1074;&#1088;&#1072;&#1090;&#1080;&#1090; &#1084;&#1077;&#1088;&#1094;&#1072;&#1085;&#1080;&#1077;</string>
+					<string name="full">&#1042;&#1089;&#1077;: &#1043;&#1083;&#1072;&#1076;&#1082;&#1086;</string>
+				</group>
+			</group>
+
+			<!-- Text in the map-style tab -->
+			<group name="map-style">
+				<string name="Intro">
+					Treemap &#1089;&#1090;&#1080;&#1083;&#1080;.  &#1053;&#1080; &#1086;&#1076;&#1085;&#1072; &#1080;&#1079; &#1101;&#1090;&#1080;&#1093; &#1086;&#1087;&#1094;&#1080;&#1081; &#1085;&#1077; &#1089;&#1091;&#1097;&#1077;&#1089;&#1090;&#1074;&#1077;&#1085;&#1085;&#1072;, &#1085;&#1086; &#1086;&#1085;&#1080;
+					&#1084;&#1086;&#1075;&#1091;&#1090; &#1073;&#1099;&#1090;&#1100; &#1082;&#1086;&#1084;&#1091;-&#1090;&#1086; &#1087;&#1086;&#1083;&#1077;&#1079;&#1085;&#1099;.
+				</string>
+				<string name="Edges">&#1050;&#1088;&#1072;&#1103;</string>
+				<group name="edge-options">
+					<string name="Raised">&#1055;&#1086;&#1076;&#1085;&#1103;&#1090;&#1086;</string>
+					<string name="Lowered">&#1059;&#1075;&#1083;&#1091;&#1073;&#1083;&#1077;&#1085;&#1086;</string>
+					<string name="Bright">&#1071;&#1088;&#1082;&#1086;</string>
+					<string name="Dark">&#1058;&#1077;&#1084;&#1085;&#1086;</string>
+					<string name="Flat">&#1055;&#1083;&#1086;&#1089;&#1082;&#1086;</string>
+				</group>
+				<string name="Edge-thickness">&#1058;&#1086;&#1083;&#1097;&#1080;&#1085;&#1072;</string>
+				<string name="Edge-thickness-tooltip">
+					&#1050;&#1072;&#1082; &#1090;&#1086;&#1083;&#1089;&#1090;&#1086; &#1087;&#1088;&#1086;&#1088;&#1080;&#1089;&#1086;&#1074;&#1072;&#1090;&#1100; &#1074;&#1099;&#1087;&#1091;&#1082;&#1083;&#1099;&#1077;/&#1091;&#1075;&#1083;&#1091;&#1073;&#1083;&#1077;&#1085;&#1085;&#1099;&#1077; &#1082;&#1088;&#1072;&#1103; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074; &#1080;
+					&#1087;&#1072;&#1087;&#1086;&#1082;.  &#1042; &#1087;&#1080;&#1082;&#1089;&#1077;&#1083;&#1103;&#1093;, &#1086;&#1090; 0 &#1076;&#1086; 10.
+				</string>
+				<string name="Edge-padding">&#1044;&#1086;&#1087;&#1086;&#1083;&#1085;&#1077;&#1085;&#1080;&#1077;</string>
+				<string name="Edge-padding-tooltip">
+					How much extra space to leave around the edges of files
+					and folders.  &#1042; &#1087;&#1080;&#1082;&#1089;&#1077;&#1083;&#1103;&#1093;, &#1086;&#1090; 0 &#1076;&#1086; 10.
+				</string>
+				<string name="pixels">&#1087;&#1080;&#1082;&#1089;&#1077;&#1083;&#1103;</string>
+				<string name="Rollover-style">Rollovers</string>
+				<group name="rollover-options">
+					<string name="Normal">&#1053;&#1086;&#1088;&#1084;&#1072;&#1083;&#1100;&#1085;&#1086;</string>
+					<string name="Neon">&#1053;&#1077;&#1086;&#1085;&#1086;&#1074;&#1099;&#1081; &#1089;&#1074;&#1077;&#1090;</string>
+					<string name="Glowing">Glowing Map</string>
+					<string name="White">White Light</string>
+					<string name="Black">Black Light</string>
+					<string name="Color">Color Light</string>
+					<string name="Tint">&#1051;&#1077;&#1075;&#1082;&#1086; &#1086;&#1082;&#1088;&#1072;&#1096;&#1077;&#1085;&#1099;&#1081;</string>
+				</group>
+				<string name="Rollover-tooltip">
+					Rollovers &#1074;&#1099;&#1076;&#1077;&#1083;&#1103;&#1077;&#1090; &#1092;&#1072;&#1081;&#1083; &#1080;&#1083;&#1080; &#1087;&#1072;&#1087;&#1082;&#1091; &#1082;&#1086;&#1075;&#1076;&#1072; &#1091;&#1082;&#1072;&#1079;&#1072;&#1090;&#1077;&#1083;&#1100; &#1084;&#1099;&#1096;&#1080;
+					"&#1087;&#1088;&#1086;&#1093;&#1086;&#1076;&#1080;&#1090;" &#1087;&#1086; &#1085;&#1080;&#1084;, &#1101;&#1090;&#1086; &#1084;&#1086;&#1078;&#1077;&#1090; &#1089;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100; &#1073;&#1086;&#1083;&#1077;&#1077; &#1086;&#1095;&#1077;&#1074;&#1080;&#1076;&#1085;&#1099;&#1084;
+					&#1085;&#1072; &#1082;&#1072;&#1082;&#1086;&#1081; &#1092;&#1072;&#1081;&#1083; &#1086;&#1085; &#1091;&#1082;&#1072;&#1079;&#1099;&#1074;&#1072;&#1077;&#1090;. &#1053;&#1077;&#1082;&#1086;&#1090;&#1086;&#1088;&#1099;&#1077; &#1083;&#1102;&#1073;&#1103;&#1090; &#1101;&#1090;&#1086;,
+					&#1072; &#1085;&#1077;&#1082;&#1086;&#1090;&#1086;&#1088;&#1099;&#1077; &#1085;&#1077;&#1085;&#1072;&#1074;&#1080;&#1076;&#1103;&#1090;. &#1042; &#1083;&#1102;&#1073;&#1086;&#1084; &#1089;&#1083;&#1091;&#1095;&#1072;&#1077;, &#1074;&#1099;&#1073;&#1086;&#1088; &#1079;&#1072; &#1074;&#1072;&#1084;&#1080;.
+				</string>
+				<string name="Folders">&#1055;&#1072;&#1087;&#1082;&#1080;</string>
+				<string name="Files">&#1060;&#1072;&#1081;&#1083;&#1099;</string>
+				<string name="center">&#1048;&#1084;&#1103; &#1087;&#1086; &#1094;&#1077;&#1085;&#1090;&#1088;&#1091;</string>
+				<string name="show-icons">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1080;&#1082;&#1086;&#1085;&#1082;&#1080;</string>
+				<string name="show-sizes">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088;&#1099;</string>
+				<string name="show-counts">&#1050;&#1086;&#1083;&#1080;&#1095;&#1077;&#1089;&#1090;&#1074;&#1086; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+				<string name="show-details">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1076;&#1077;&#1090;&#1072;&#1083;&#1080;</string>
+				<string name="smart-scroll">Smart filename scrolling</string>
+				<string name="smart-scroll-tooltip">
+					If enabled, file and folder names will be moved around when
+					you scroll the display to ensure that they are visible even
+					when most of the file or folder is not.  This can make it
+					easier to find files, but it can be a little disconcerting if
+					you're not used to it.
+				</string>
+				<string name="center-zoom">Use centering mouse-wheel zooming</string>
+				<string name="center-zoom-tooltip">
+					When you zoom in with the mouse wheel, SpaceMonger can
+					move the zoom target toward the center of the screen as you
+					zoom in on it.  Some people find this movement very helpful,
+					and others find it very disconcerting.
+				</string>
+			</group>
+
+			<!-- Text in the map-colors tab -->
+			<group name="map-colors">
+				<string name="Intro">
+					&#1042;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1074;&#1099;&#1073;&#1080;&#1088;&#1072;&#1090;&#1100; &#1094;&#1074;&#1077;&#1090;&#1072; &#1080;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1091;&#1077;&#1084;&#1099;&#1077; &#1076;&#1083;&#1103; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074; &#1080; &#1087;&#1072;&#1087;&#1086;&#1082;.  &#1050;&#1072;&#1078;&#1076;&#1086;&#1077;
+					&#1094;&#1074;&#1077;&#1090;&#1085;&#1086;&#1077; &#1086;&#1082;&#1086;&#1096;&#1082;&#1086; &#1085;&#1080;&#1078;&#1077; &#1087;&#1088;&#1077;&#1076;&#1089;&#1090;&#1072;&#1074;&#1083;&#1103;&#1077;&#1090; &#1094;&#1074;&#1077;&#1090; &#1074; &#1088;&#1072;&#1079;&#1083;&#1080;&#1095;&#1085;&#1086;&#1081; &#1075;&#1083;&#1091;&#1073;&#1080;&#1085;&#1077;
+					&#1074; &#1080;&#1077;&#1088;&#1072;&#1088;&#1093;&#1080;&#1080; &#1076;&#1080;&#1089;&#1082;&#1072;.
+				</string>
+				<string name="folders">&#1062;&#1074;&#1077;&#1090;&#1072; &#1087;&#1072;&#1087;&#1082;&#1080;</string>
+				<string name="files">&#1062;&#1074;&#1077;&#1090;&#1072; &#1092;&#1072;&#1081;&#1083;&#1072;</string>
+				<string name="Copy-files">&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1094;&#1074;&#1077;&#1090;&#1072; &#1092;&#1072;&#1081;&#1083;&#1072;</string>
+				<string name="Copy-folders">&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1094;&#1074;&#1077;&#1090;&#1072; &#1087;&#1072;&#1087;&#1082;&#1080;</string>
+				<string name="Default">&#1059;&#1084;&#1086;&#1083;&#1095;&#1072;&#1085;&#1080;&#1077;</string>
+				<string name="Blend">&#1057;&#1084;&#1077;&#1089;&#1100;</string>
+				<string name="Free-space">&#1057;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;</string>
+				<string name="System-space">&#1053;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;./&#1057;&#1082;&#1088;&#1099;&#1090;&#1086;</string>
+				<string name="Selected-color">&#1042;&#1099;&#1073;&#1088;&#1072;&#1085;&#1085;&#1099;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099;</string>
+				<string name="Copy-files-tooltip">&#1048;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1100; &#1090;&#1077;&#1082;&#1091;&#1096;&#1080;&#1077; &#1094;&#1074;&#1077;&#1090;&#1072; &#1092;&#1072;&#1081;&#1083;&#1072; &#1074; &#1094;&#1074;&#1077;&#1090;&#1072;&#1093; &#1087;&#1072;&#1087;&#1082;&#1080;</string>
+				<string name="Copy-folders-tooltip">&#1048;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1100; &#1090;&#1077;&#1082;&#1091;&#1096;&#1080;&#1077; &#1094;&#1074;&#1077;&#1090;&#1072; &#1087;&#1072;&#1087;&#1082;&#1080; &#1074; &#1094;&#1074;&#1077;&#1090;&#1072;&#1093; &#1092;&#1072;&#1081;&#1083;&#1072;</string>
+				<string name="Blend-tooltip">&#1055;&#1083;&#1072;&#1074;&#1085;&#1086; &#1087;&#1077;&#1088;&#1077;&#1084;&#1077;&#1096;&#1072;&#1090;&#1100; &#1094;&#1074;&#1077;&#1090;&#1072; &#1086;&#1090; 1 &#1076;&#1086; 8</string>
+				<string name="Selected-opacity">&#1053;&#1077;&#1087;&#1088;&#1086;&#1079;&#1088;&#1072;&#1095;&#1085;&#1086;&#1089;&#1090;&#1100;</string>
+				<string name="Default-tooltip">&#1042;&#1086;&#1079;&#1074;&#1088;&#1072;&#1090; &#1074;&#1099;&#1096;&#1077; &#1091;&#1082;&#1072;&#1079;&#1072;&#1085;&#1085;&#1099;&#1093; &#1094;&#1074;&#1077;&#1090;&#1086;&#1074; &#1082; &#1087;&#1077;&#1088;&#1074;&#1086;&#1085;&#1072;&#1095;&#1072;&#1083;&#1100;&#1085;&#1099;&#1084;</string>
+				<string name="Default-other-tooltip">
+					&#1042;&#1086;&#1079;&#1074;&#1088;&#1072;&#1090; &#1088;&#1072;&#1089;&#1082;&#1088;&#1072;&#1089;&#1082;&#1080; &#1057;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086; &#1080; &#1090;.&#1076;.
+					&#1082; &#1087;&#1077;&#1088;&#1074;&#1086;&#1085;&#1072;&#1095;&#1072;&#1083;&#1100;&#1085;&#1099;&#1084; &#1079;&#1085;&#1072;&#1095;&#1077;&#1085;&#1080;&#1103;&#1084;.
+				</string>
+			</group>
+
+			<!-- Text in the special-colors tab -->
+			<group name="special-colors">
+				<string name="Intro">
+					&#1042;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1091;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100;, &#1095;&#1090;&#1086; &#1086;&#1087;&#1088;&#1077;&#1076;&#1077;&#1083;&#1077;&#1085;&#1085;&#1099;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099; &#1080;&#1083;&#1080; &#1090;&#1080;&#1087;&#1099; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074; &#1074;&#1089;&#1077;&#1075;&#1076;&#1072; &#1086;&#1082;&#1088;&#1072;&#1096;&#1077;&#1085;&#1099;
+					&#1082;&#1072;&#1082;&#1080;&#1084;-&#1090;&#1086; &#1094;&#1074;&#1077;&#1090;&#1086;&#1084; &#1085;&#1072; &#1082;&#1072;&#1088;&#1090;&#1072;&#1093;.  &#1042; &#1086;&#1082;&#1086;&#1096;&#1082;&#1072;&#1093; &#1085;&#1080;&#1078;&#1077;, &#1084;&#1086;&#1078;&#1085;&#1086; &#1087;&#1088;&#1086;&#1087;&#1080;&#1089;&#1072;&#1090;&#1100; &#1076;&#1086; &#1096;&#1077;&#1089;&#1090;&#1085;&#1072;&#1076;&#1094;&#1072;&#1090;&#1080;
+					&#1090;&#1080;&#1087;&#1086;&#1074; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074; &#1080; &#1074;&#1099;&#1073;&#1088;&#1072;&#1090;&#1100; &#1094;&#1074;&#1077;&#1090; &#1076;&#1083;&#1103; &#1082;&#1072;&#1078;&#1076;&#1086;&#1075;&#1086;.
+				</string>
+				<string name="pattern-tooltip">
+					A filename pattern for the associated color, such as
+					"*.jpg;*.jpeg;*.jpe;*.gif" for web images, or "*.doc" for
+					Word documents.  * and ? may be used as wildcards.
+				</string>
+			</group>
+
+			<!-- Text in the fonts tab -->
+			<group name="fonts">
+				<string name="Intro">
+					&#1042;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1080;&#1079;&#1084;&#1077;&#1085;&#1080;&#1090;&#1100; &#1074;&#1089;&#1077; &#1096;&#1088;&#1080;&#1092;&#1090;&#1099; &#1086;&#1090;&#1086;&#1073;&#1088;&#1072;&#1078;&#1072;&#1077;&#1084;&#1099;&#1077; SpaceMonger.  &#1055;&#1086;&#1084;&#1085;&#1080;&#1090;&#1077; &#1095;&#1090;&#1086; 
+					&#1085;&#1077;&#1082;&#1086;&#1090;&#1086;&#1088;&#1099;&#1077; &#1096;&#1088;&#1080;&#1092;&#1090;&#1099; &#1085;&#1077; &#1076;&#1086;&#1089;&#1090;&#1091;&#1087;&#1085;&#1099; &#1087;&#1088;&#1080; &#1084;&#1072;&#1083;&#1099;&#1093; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088;&#1072;&#1093;, &#1090;&#1072;&#1082; &#1095;&#1090;&#1086; &#1073;&#1091;&#1076;&#1100;&#1090;&#1077; 
+					&#1072;&#1082;&#1082;&#1091;&#1088;&#1072;&#1090;&#1085;&#1099; &#1087;&#1088;&#1080; &#1074;&#1099;&#1073;&#1086;&#1088;&#1077; &#1096;&#1088;&#1080;&#1092;&#1090;&#1086;&#1074;.
+				</string>
+				<string name="default">&#1055;&#1086; &#1091;&#1084;&#1086;&#1083;&#1095;&#1072;&#1085;&#1080;&#1102;</string>
+				<string name="titlebar">&#1058;&#1080;&#1090;&#1091;&#1083;&#1100;&#1085;&#1099;&#1081; &#1096;&#1088;&#1080;&#1092;&#1090;</string>
+				<string name="treemap">Treemap &#1096;&#1088;&#1080;&#1092;&#1090;</string>
+				<string name="edit">&#1056;&#1077;&#1076;&#1072;&#1082;&#1090;. &#1087;&#1086;&#1083;&#1103;</string>
+				<string name="buttons">&#1050;&#1085;&#1086;&#1087;&#1082;&#1080;</string>
+				<string name="menus">&#1052;&#1077;&#1085;&#1102;</string>
+				<string name="lists">&#1057;&#1087;&#1080;&#1089;&#1082;&#1080;</string>
+				<string name="icons">&#1048;&#1082;&#1086;&#1085;&#1082;&#1080;</string>
+				<string name="primary-size">&#1055;&#1077;&#1088;&#1074;&#1086;&#1085;&#1072;&#1095;&#1072;&#1083;&#1100;&#1085;&#1099;&#1081; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088; &#1096;&#1088;&#1080;&#1092;&#1090;&#1072;</string>
+				<string name="treemap-size">Treemap &#1088;&#1072;&#1079;&#1084;&#1077;&#1088; &#1096;&#1088;&#1080;&#1092;&#1090;&#1072;</string>
+				<string name="pts">pt.</string>
+				<group name="font-size">
+					<string name="tiny">&#1052;&#1077;&#1083;&#1082;&#1080;&#1081;</string>
+					<string name="small">&#1052;&#1072;&#1083;&#1099;&#1081;</string>
+					<string name="medium">&#1057;&#1088;&#1077;&#1076;&#1085;&#1080;&#1081;</string>
+					<string name="large">&#1041;&#1086;&#1083;&#1100;&#1096;&#1086;&#1081;</string>
+					<string name="huge">&#1043;&#1088;&#1086;&#1084;&#1072;&#1076;&#1085;&#1099;&#1081;</string>
+				</group>
+			</group>
+
+			<!-- Text in the tooltips tab -->
+			<group name="tooltips">
+				<string name="Intro">
+					SpaceMonger &#1084;&#1086;&#1078;&#1077;&#1090; &#1087;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1085;&#1077;&#1073;&#1086;&#1083;&#1100;&#1096;&#1080;&#1077; &#1074;&#1089;&#1087;&#1083;&#1099;&#1074;&#1072;&#1102;&#1097;&#1080;&#1077;
+					&#1087;&#1086;&#1076;&#1089;&#1082;&#1072;&#1079;&#1082;&#1080; &#1095;&#1090;&#1086;&#1073;&#1099; &#1087;&#1086;&#1084;&#1086;&#1095;&#1100; &#1074;&#1072;&#1084; &#1087;&#1088;&#1080; &#1087;&#1088;&#1086;&#1089;&#1084;&#1086;&#1090;&#1088;&#1077; &#1076;&#1080;&#1089;&#1082;&#1072;.
+				</string>
+
+				<string name="delay">&#1047;&#1072;&#1076;&#1077;&#1088;&#1078;&#1082;&#1072;</string>
+				<string name="msec">&#1084;&#1089;&#1077;&#1082;</string>
+
+				<string name="show-infotips">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1087;&#1086;&#1076;&#1089;&#1082;&#1072;&#1079;&#1082;&#1080;</string>
+				<string name="show-infotips-tooltip">
+					"&#1055;&#1086;&#1076;&#1089;&#1082;&#1072;&#1079;&#1082;&#1080;" &#1074;&#1089;&#1087;&#1083;&#1099;&#1074;&#1072;&#1102;&#1097;&#1072;&#1103; &#1087;&#1086;&#1083;&#1077;&#1079;&#1085;&#1072;&#1103; &#1080;&#1085;&#1092;&#1086;&#1088;&#1084;&#1072;&#1094;&#1080;&#1103; &#1086; &#1092;&#1072;&#1081;&#1083;&#1077; &#1080;&#1083;&#1080;
+					&#1087;&#1072;&#1087;&#1082;&#1077; &#1087;&#1086;&#1103;&#1074;&#1083;&#1103;&#1102;&#1097;&#1072;&#1103;&#1089;&#1103; &#1087;&#1088;&#1080; &#1076;&#1074;&#1080;&#1078;&#1077;&#1085;&#1080;&#1080; &#1082;&#1091;&#1088;&#1089;&#1086;&#1088;&#1072; &#1087;&#1086; &#1085;&#1080;&#1084;, &#1082;&#1072;&#1082; &#1087;&#1086;&#1082;&#1072;&#1079;&#1072;&#1085;&#1086;
+					&#1074; &#1087;&#1088;&#1080;&#1084;&#1077;&#1088;&#1077; &#1074;&#1085;&#1080;&#1079;&#1091;.
+				</string>
+				<string name="root">&#1056;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077;</string>
+				<string name="path">&#1054;&#1090;&#1085;&#1086;&#1089;&#1080;&#1090;&#1077;&#1083;&#1100;&#1085;&#1099;&#1081; &#1087;&#1091;&#1090;&#1100;</string>
+				<string name="name">&#1048;&#1084;&#1103; &#1092;&#1072;&#1081;&#1083;&#1072;</string>
+				<string name="icon">&#1048;&#1082;&#1086;&#1085;&#1082;&#1072;</string>
+				<string name="date">&#1044;&#1072;&#1090;&#1072; / &#1042;&#1088;&#1077;&#1084;&#1103;</string>
+				<string name="size">&#1056;&#1072;&#1079;&#1084;&#1077;&#1088;</string>
+				<string name="attr">&#1040;&#1090;&#1088;&#1080;&#1073;&#1091;&#1090;&#1099;</string>
+
+				<string name="show-nametips">Show name tips</string>
+				<string name="show-nametips-tooltip">
+					If a file's rectangle is too small to display the
+					entire file's name, "name tips" can pop up the full
+					name of the file when the mouse moves over it,
+					as depicted in the example below.
+				</string>
+
+				<string name="tooltips">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1087;&#1086;&#1076;&#1089;&#1082;&#1072;&#1079;&#1082;&#1080; &#1076;&#1083;&#1103;:</string>
+				<string name="menu-tooltips">&#1052;&#1077;&#1085;&#1102;</string>
+				<string name="menu-tooltips-tooltip">Display tooltips when the mouse
+					moves over menu items</string>
+				<string name="toolbar-tooltips">&#1050;&#1085;&#1086;&#1087;&#1086;&#1082; &#1048;&#1085;&#1089;&#1090;&#1088;&#1091;&#1084;&#1077;&#1085;&#1090;&#1099;</string>
+				<string name="toolbar-tooltips-tooltip">Display tooltips when the mouse
+					moves over toolbar buttons</string>
+				<string name="pie-chart-tooltips">&#1057;&#1077;&#1082;&#1090;&#1086;&#1088;&#1086;&#1074;</string>
+				<string name="pie-chart-tooltips-tooltip">Display info-tips when the mouse
+					moves over pie-chart slices</string>
+				<string name="other-tooltips">&#1044;&#1088;&#1091;&#1075;&#1086;&#1077;</string>
+				<string name="other-tooltips-tooltip">Display tips when the mouse moves
+					over other things, like buttons and edit
+					fields and these checkboxes</string>
+			</group>
+
+			<!-- Text in the pie-chart tab -->
+			<group name="pie-chart">
+				<string name="Intro">
+					&#1042;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1082;&#1086;&#1085;&#1090;&#1088;&#1086;&#1083;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1082;&#1072;&#1082; pie chart (&#1074; &#1057;&#1090;&#1072;&#1090;&#1080;&#1089;&#1090;&#1080;&#1082;&#1077;) &#1073;&#1091;&#1076;&#1077;&#1090; &#1086;&#1090;&#1086;&#1073;&#1088;&#1072;&#1078;&#1072;&#1090;&#1100;&#1089;&#1103;,
+					&#1074;&#1082;&#1083;&#1102;&#1095;&#1072;&#1103; &#1089;&#1086;&#1076;&#1077;&#1088;&#1078;&#1072;&#1085;&#1080;&#1077;, &#1094;&#1074;&#1077;&#1090;&#1072;, &#1080; &#1085;&#1072;&#1079;&#1074;&#1072;&#1085;&#1080;&#1103;.
+				</string>
+				<string name="pattern">&#1054;&#1073;&#1088;&#1072;&#1079;&#1094;&#1099; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+				<string name="title">&#1053;&#1072;&#1079;&#1074;&#1072;&#1085;&#1080;&#1077; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088;&#1072;</string>
+				<string name="color">&#1062;&#1074;&#1077;&#1090;</string>
+				<string name="border">&#1062;&#1074;&#1077;&#1090; &#1086;&#1073;&#1088;&#1072;&#1084;&#1083;&#1077;&#1085;&#1080;&#1103; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088;&#1072;</string>
+				<string name="text">&#1062;&#1074;&#1077;&#1090; &#1053;&#1072;&#1079;&#1074;&#1072;&#1085;&#1080;&#1081;</string>
+				<string name="line">&#1062;&#1074;&#1077;&#1090; &#1091;&#1082;&#1072;&#1079;&#1091;&#1102;&#1097;&#1077;&#1081; &#1083;&#1080;&#1085;&#1080;&#1080;</string>
+				<string name="used">&#1057;&#1077;&#1082;&#1090;&#1086;&#1088; &#1076;&#1088;&#1091;&#1075;&#1086;&#1077;</string>
+				<string name="free">&#1057;&#1077;&#1082;&#1090;&#1086;&#1088; &#1089;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;</string>
+				<string name="system">&#1057;&#1077;&#1082;&#1090;&#1086;&#1088; &#1085;&#1077;&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1090;&#1089;&#1103;/&#1089;&#1082;&#1088;&#1099;&#1090;&#1086;</string>
+				<string name="Common-Settings">&#1054;&#1073;&#1097;&#1080;&#1077; &#1085;&#1072;&#1089;&#1090;&#1088;&#1086;&#1081;&#1082;&#1080;</string>
+				<string name="User-Slices">&#1055;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1077;&#1083;&#1100;&#1089;&#1082;&#1080;&#1077; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088;&#1072;</string>
+				<string name="More-Slices">&#1045;&#1097;&#1077; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088;&#1072;</string>
+				<string name="pattern-tooltip">
+					A filename pattern for the pie slice.  * and ? may be used as
+					wildcards.  If the pattern includes / or \ it will be matched
+					against folder pathnames instead of filenames.
+				</string>
+				<string name="title-tooltip">
+					A title to display beside this pie slice.
+				</string>
+			</group>
+
+			<!-- Text in the disk-scanning tab -->
+			<group name="scanning">
+				<string name="Intro">
+					&#1042;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1091;&#1087;&#1088;&#1072;&#1074;&#1083;&#1103;&#1090;&#1100; &#1087;&#1088;&#1086;&#1094;&#1077;&#1089;&#1089;&#1086;&#1084; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1103; SpaceMonger &#1076;&#1080;&#1089;&#1082;&#1086;&#1074;, 
+					&#1074; &#1090;&#1086;&#1084; &#1095;&#1080;&#1089;&#1083;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1083;&#1080; &#1072;&#1074;&#1090;&#1086;&#1084;&#1072;&#1090;&#1080;&#1095;&#1077;&#1089;&#1082;&#1080; &#1080; &#1082;&#1072;&#1082; &#1101;&#1092;&#1092;&#1077;&#1082;&#1090;&#1080;&#1074;&#1085;&#1086; &#1101;&#1090;&#1086;
+					&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077; &#1076;&#1086;&#1083;&#1078;&#1085;&#1086; &#1087;&#1088;&#1086;&#1080;&#1089;&#1093;&#1086;&#1076;&#1080;&#1090;&#1100;.
+				</string>
+				<string name="watch-changes">&#1053;&#1072;&#1073;&#1083;&#1102;&#1076;&#1072;&#1090;&#1100; &#1079;&#1072; &#1080;&#1079;&#1084;&#1077;&#1085;&#1077;&#1085;&#1080;&#1103;&#1084;&#1080; &#1085;&#1072; &#1076;&#1080;&#1089;&#1082;&#1077;</string>
+				<string name="watch-changes-tooltip">
+					When files on the selected disk change, SpaceMonger can
+					automatically recognize the changes and update its display
+					so that you don't need to press "&#1054;&#1073;&#1085;&#1086;&#1074;&#1080;&#1090;&#1100;".
+					(&#1069;&#1090;&#1072; &#1092;&#1091;&#1085;&#1082;&#1094;&#1080;&#1103; &#1053;&#1045; &#1076;&#1086;&#1089;&#1090;&#1091;&#1087;&#1085;&#1072; &#1074; Windows 95, 98, &#1080;&#1083;&#1080; ME.)
+				</string>
+				<string name="auto-rescan">&#1040;&#1074;&#1090;&#1086;&#1086;&#1073;&#1085;&#1086;&#1074;&#1083;&#1077;&#1085;&#1080;&#1077; &#1082;&#1072;&#1078;&#1076;&#1099;&#1077;</string>
+				<string name="update-display">&#1057;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1103;, &#1086;&#1073;&#1085;&#1086;&#1074;&#1083;&#1103;&#1090;&#1100; &#1086;&#1090;&#1086;&#1073;&#1088;&#1072;&#1078;&#1077;&#1085;&#1080;&#1077; &#1082;&#1072;&#1078;&#1076;&#1099;&#1077;</string>
+				<string name="poll-disks">&#1057;&#1087;&#1080;&#1089;&#1086;&#1082; &#1085;&#1086;&#1074;&#1099;&#1093; &#1076;&#1080;&#1089;&#1082;&#1086;&#1074; &#1082;&#1072;&#1078;&#1076;&#1099;&#1077;</string>
+				<string name="clean-names">&#1059;&#1073;&#1080;&#1088;&#1072;&#1090;&#1100; &#1085;&#1072;&#1079;&#1074;&#1072;&#1085;&#1080;&#1103; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074; &#1076;&#1083;&#1103; &#1095;&#1080;&#1090;&#1072;&#1073;&#1077;&#1083;&#1100;&#1085;&#1086;&#1089;&#1090;&#1080;</string>
+				<string name="critical-mass">&#1044;&#1080;&#1089;&#1082; &#1082;&#1088;&#1080;&#1090;&#1080;&#1095;&#1077;&#1089;&#1082;&#1080; &#1079;&#1072;&#1087;&#1086;&#1083;&#1085;&#1077;&#1085; &#1087;&#1088;&#1080;</string>
+				<string name="critical-mass-2">&#1080;&#1083;&#1080; &#1084;&#1077;&#1085;&#1077;&#1077; &#1089;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;</string>
+				<string name="critical-mass-tooltip">
+					&#1055;&#1088;&#1080; &#1101;&#1090;&#1086;&#1084; &#1087;&#1088;&#1086;&#1094;&#1077;&#1085;&#1090;&#1077; &#1080; &#1084;&#1077;&#1085;&#1077;&#1077; &#1089;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;&#1075;&#1086; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1072;, 
+					&#1085;&#1072;&#1079;&#1074;&#1072;&#1085;&#1080;&#1077; &#1076;&#1080;&#1089;&#1082;&#1072; &#1073;&#1091;&#1076;&#1077;&#1090; &#1082;&#1088;&#1072;&#1089;&#1085;&#1099;&#1084; &#1074;&#1084;&#1077;&#1089;&#1090;&#1086; &#1095;&#1077;&#1088;&#1085;&#1086;&#1075;&#1086;.
+				</string>
+				<string name="sec">&#1089;&#1077;&#1082;&#1091;&#1085;&#1076;</string>
+				<string name="min">&#1084;&#1080;&#1085;&#1091;&#1090;</string>
+				<string name="hours">&#1095;&#1072;&#1089;&#1086;&#1074;</string>
+				<string name="update-layout">&#1054;&#1073;&#1085;&#1086;&#1074;&#1083;&#1103;&#1090;&#1100; treemap &#1080; &#1089;&#1090;&#1072;&#1090;&#1080;&#1089;&#1090;&#1080;&#1082;&#1091; &#1087;&#1088;&#1080;</string>
+				<string name="update-layout-2">&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1080; &#1082;&#1072;&#1078;&#1076;&#1099;&#1077; </string>
+				<string name="update-layout-3">&#1084;&#1089;&#1077;&#1082;.</string>
+				<string name="update-layout-tooltip">
+					&#1042;&#1086; &#1074;&#1088;&#1077;&#1084;&#1103; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1103; &#1076;&#1080;&#1089;&#1082;&#1072;, SpaceMonger &#1076;&#1086;&#1083;&#1078;&#1077;&#1085; &#1086;&#1073;&#1085;&#1086;&#1074;&#1083;&#1103;&#1090;&#1100; treemap
+					&#1080; &#1089;&#1090;&#1072;&#1090;&#1080;&#1089;&#1090;&#1080;&#1082;&#1091; &#1089; &#1088;&#1077;&#1075;&#1091;&#1083;&#1103;&#1088;&#1085;&#1099;&#1084;&#1080; &#1080;&#1085;&#1090;&#1077;&#1088;&#1074;&#1072;&#1083;&#1072;&#1084;&#1080;.  &#1063;&#1077;&#1084; &#1095;&#1072;&#1097;&#1077; &#1086;&#1085;&#1080; &#1073;&#1091;&#1076;&#1091;&#1090; 
+					&#1086;&#1073;&#1085;&#1086;&#1074;&#1083;&#1103;&#1090;&#1100;&#1089;&#1103;, &#1090;&#1077;&#1084; &#1089;&#1082;&#1086;&#1088;&#1077;&#1077; &#1074;&#1099; &#1073;&#1091;&#1076;&#1077;&#1090;&#1077; &#1074;&#1080;&#1076;&#1077;&#1090;&#1100; &#1088;&#1077;&#1079;&#1091;&#1083;&#1100;&#1090;&#1072;&#1090;&#1099; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1103;, &#1085;&#1086;
+					&#1090;&#1077;&#1084; &#1084;&#1077;&#1076;&#1083;&#1077;&#1085;&#1085;&#1077;&#1077; &#1073;&#1091;&#1076;&#1077;&#1090; &#1080;&#1076;&#1090;&#1080; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077;.  &#1045;&#1089;&#1083;&#1080; &#1074;&#1099; &#1087;&#1088;&#1086;&#1089;&#1090;&#1086; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1087;&#1086;&#1076;&#1086;&#1078;&#1076;&#1072;&#1090;&#1100; &#1087;&#1086;&#1082;&#1072;
+					&#1087;&#1088;&#1086;&#1080;&#1079;&#1086;&#1081;&#1076;&#1077;&#1090; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077; &#1095;&#1090;&#1086;&#1073;&#1099; &#1091;&#1074;&#1080;&#1076;&#1077;&#1090;&#1100; &#1077;&#1075;&#1086; &#1088;&#1077;&#1079;&#1091;&#1083;&#1100;&#1090;&#1072;&#1090;&#1099;, &#1086;&#1090;&#1082;&#1083;&#1102;&#1095;&#1080;&#1090;&#1077; &#1101;&#1090;&#1091;
+					&#1092;&#1091;&#1085;&#1082;&#1094;&#1080;&#1102; (&#1087;&#1088;&#1080; &#1101;&#1090;&#1086;&#1084; &#1073;&#1091;&#1076;&#1077;&#1090; &#1087;&#1088;&#1086;&#1080;&#1089;&#1093;&#1086;&#1076;&#1080;&#1090;&#1100; &#1084;&#1072;&#1082;&#1089;&#1080;&#1084;&#1072;&#1083;&#1100;&#1085;&#1086; &#1073;&#1099;&#1089;&#1090;&#1088;&#1086;&#1077; &#1089;&#1082;&#1072;&#1085;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077;).
+				</string>
+				<string name="highlight-changes">&#1042;&#1099;&#1076;&#1077;&#1083;&#1080;&#1090;&#1100; &#1085;&#1077;&#1076;&#1072;&#1074;&#1085;&#1086; &#1087;&#1088;&#1086;&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1099;&#1077; &#1087;&#1072;&#1087;&#1082;&#1080;</string>
+				<string name="assume-network-clusters">&#1048;&#1075;&#1085;&#1086;&#1088;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088; &#1089;&#1077;&#1090;&#1077;&#1074;&#1086;&#1075;&#1086; &#1082;&#1083;&#1072;&#1089;&#1090;&#1077;&#1088;&#1072; &#1074;&#1099;&#1076;&#1072;&#1085;&#1085;&#1086;&#1075;&#1086;</string>
+				<string name="assume-network-clusters-2">&#1057;&#1080;&#1089;&#1090;&#1077;&#1084;&#1086;&#1081; &#1080; &#1087;&#1088;&#1080;&#1084;&#1077;&#1085;&#1080;&#1090;&#1100; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088;</string>
+				<string name="assume-network-clusters-3">&#1073;&#1072;&#1081;&#1090;.</string>
+				<string name="assume-ntfs-clusters">&#1048;&#1075;&#1085;&#1086;&#1088;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088; NTFS &#1082;&#1083;&#1072;&#1089;&#1090;&#1077;&#1088;&#1072; &#1074;&#1099;&#1076;&#1072;&#1085;&#1085;&#1086;&#1075;&#1086;</string>
+				<string name="assume-ntfs-clusters-2">&#1057;&#1080;&#1089;&#1090;&#1077;&#1084;&#1086;&#1081; &#1080; &#1087;&#1088;&#1080;&#1084;&#1077;&#1085;&#1080;&#1090;&#1100; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088;</string>
+				<string name="assume-ntfs-clusters-3">&#1073;&#1072;&#1081;&#1090;.</string>
+				<string name="assume-tooltip">
+					Windows &#1080;&#1085;&#1086;&#1075;&#1076;&#1072; &#1089;&#1086;&#1086;&#1073;&#1097;&#1072;&#1077;&#1090; &#1085;&#1077;&#1090;&#1086;&#1095;&#1085;&#1099;&#1077; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088;&#1099; &#1082;&#1083;&#1072;&#1089;&#1090;&#1077;&#1088;&#1086;&#1074; &#1076;&#1072;&#1085;&#1085;&#1099;&#1093;,
+					&#1086;&#1089;&#1086;&#1073;&#1077;&#1085;&#1085;&#1086; &#1076;&#1083;&#1103; NTFS &#1080; &#1089;&#1077;&#1090;&#1077;&#1074;&#1099;&#1093; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;&#1099;&#1093; &#1089;&#1080;&#1089;&#1090;&#1077;&#1084;.  &#1057; &#1101;&#1090;&#1086;&#1081; 
+					&#1086;&#1087;&#1094;&#1080;&#1077;&#1081;, &#1074;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1082;&#1086;&#1085;&#1090;&#1088;&#1086;&#1083;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088; &#1082;&#1086;&#1090;&#1086;&#1088;&#1099;&#1081; SpaceMonger &#1073;&#1091;&#1076;&#1077;&#1090;
+					&#1086;&#1087;&#1088;&#1077;&#1076;&#1077;&#1083;&#1103;&#1090;&#1100; &#1092;&#1072;&#1082;&#1090;&#1080;&#1095;&#1077;&#1089;&#1082;&#1080; &#1076;&#1083;&#1103; &#1076;&#1072;&#1085;&#1085;&#1099;&#1093; &#1089;&#1080;&#1089;&#1090;&#1077;&#1084;.
+				</string>
+				<string name="auto-show-free">&#1040;&#1074;&#1090;&#1086;&#1084;&#1072;&#1090;&#1080;&#1095;&#1077;&#1089;&#1082;&#1080; &#1087;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100;/&#1089;&#1082;&#1088;&#1099;&#1090;&#1100; &#1089;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086;</string>
+				<string name="auto-show-free-tooltip">
+					&#1054;&#1090;&#1084;&#1077;&#1090;&#1100;&#1090;&#1077; &#1095;&#1090;&#1086;&#1073;&#1099; SpaceMonger &#1072;&#1074;&#1090;&#1086;&#1084;&#1072;&#1090;&#1080;&#1095;&#1077;&#1089;&#1082;&#1080; &#1087;&#1086;&#1082;&#1072;&#1079;&#1099;&#1074;&#1072;&#1083; &#1080;&#1083;&#1080; &#1089;&#1082;&#1088;&#1099;&#1074;&#1072;&#1083;
+					&#1089;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086; &#1080; &#1085;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1084;&#1086;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086; &#1076;&#1083;&#1103; &#1076;&#1072;&#1085;&#1085;&#1086;&#1075;&#1086; 
+					&#1082;&#1086;&#1088;&#1085;&#1077;&#1074;&#1086;&#1075;&#1086; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1103;, &#1082;&#1086;&#1075;&#1076;&#1072; SpaceMonger &#1085;&#1072;&#1095;&#1085;&#1077;&#1090; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1077;&#1075;&#1086;.
+				</string>
+			</group>
+
+			<!-- Text in the Windows-integration tab -->
+			<group name="integration">
+				<string name="Intro">
+					SpaceMonger &#1084;&#1086;&#1078;&#1077;&#1090; &#1074;&#1079;&#1072;&#1080;&#1084;&#1086;&#1076;&#1077;&#1081;&#1089;&#1090;&#1074;&#1086;&#1074;&#1072;&#1090;&#1100; &#1089; Windows Explorer --- &#1080;&#1083;&#1080; &#1085;&#1077;&#1090;. &#1042;&#1099;
+					&#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1082;&#1086;&#1085;&#1090;&#1088;&#1086;&#1083;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1080;&#1093; &#1080;&#1085;&#1090;&#1077;&#1075;&#1088;&#1072;&#1094;&#1080;&#1102; &#1085;&#1072;&#1089;&#1090;&#1088;&#1086;&#1081;&#1082;&#1072;&#1084;&#1080; &#1085;&#1072; &#1101;&#1090;&#1086;&#1081; &#1089;&#1090;&#1088;&#1072;&#1085;&#1080;&#1094;&#1077;.
+				</string>
+				<string name="right-click-folder">&#1044;&#1086;&#1073;&#1072;&#1074;&#1080;&#1090;&#1100; "&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; &#1074; SpaceMonger" &#1074; &#1084;&#1077;&#1085;&#1102; &#1087;&#1072;&#1087;&#1086;&#1082; &#1087;&#1086; &#1087;&#1088;&#1072;&#1074;&#1086;&#1081; &#1082;&#1085;&#1086;&#1087;&#1082;&#1077; &#1084;&#1099;&#1096;&#1080;.</string>
+				<string name="right-click-disk">&#1044;&#1086;&#1073;&#1072;&#1074;&#1080;&#1090;&#1100; "&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; &#1074; SpaceMonger" &#1074; &#1084;&#1077;&#1085;&#1102; &#1076;&#1080;&#1089;&#1082;&#1086;&#1074; &#1087;&#1086; &#1087;&#1088;&#1072;&#1074;&#1086;&#1081; &#1082;&#1085;&#1086;&#1087;&#1082;&#1077; &#1084;&#1099;&#1096;&#1080;.</string>
+
+				<!-- This is the text that will be displayed in the right-click
+					menus for disks/folders in Windows itself. -->
+				<string name="context-menu-entry">&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; &#1074; SpaceMon&amp;ger</string>
+			</group>
+
+			<!-- Text in the visual themes tab -->
+			<group name="themes">
+				<string name="Intro">
+					&#1055;&#1086;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1091; SpaceMonger &#1089;&#1072;&#1084; &#1087;&#1088;&#1086;&#1088;&#1080;&#1089;&#1086;&#1074;&#1099;&#1074;&#1072;&#1077;&#1090; &#1089;&#1074;&#1086;&#1080; &#1074;&#1080;&#1076;&#1078;&#1077;&#1090;&#1099; (&#1082;&#1085;&#1086;&#1087;&#1082;&#1080;, &#1084;&#1077;&#1085;&#1102;, &#1087;&#1086;&#1083;&#1086;&#1089;&#1099; &#1087;&#1088;&#1086;&#1082;&#1088;&#1091;&#1090;&#1082;&#1080;, &#1080; &#1090;.&#1087;.),
+					&#1074;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1074;&#1099;&#1073;&#1088;&#1072;&#1090;&#1100; &#1082;&#1072;&#1082; &#1073;&#1099; &#1074;&#1099; &#1093;&#1086;&#1090;&#1077;&#1083;&#1080; &#1095;&#1090;&#1086;&#1073;&#1099; &#1086;&#1085;&#1080; &#1074;&#1099;&#1075;&#1083;&#1103;&#1076;&#1077;&#1083;&#1080;.  &#1053;&#1077; &#1074;&#1089;&#1077; &#1074;&#1080;&#1076;&#1078;&#1077;&#1090;&#1099; SpaceMonger 
+					&#1087;&#1086;&#1076;&#1076;&#1077;&#1088;&#1078;&#1080;&#1074;&#1072;&#1102;&#1090; &#1090;&#1077;&#1084;&#1099;.  (&#1042;&#1072;&#1078;&#1085;&#1086;:  &#1042;&#1072;&#1084; &#1085;&#1091;&#1078;&#1085;&#1086; &#1087;&#1077;&#1088;&#1077;&#1079;&#1072;&#1087;&#1091;&#1089;&#1090;&#1080;&#1090;&#1100; SpaceMonger &#1095;&#1090;&#1086;&#1073;&#1099; &#1080;&#1079;&#1084;&#1077;&#1085;&#1077;&#1085;&#1080;&#1103; 
+					&#1074;&#1089;&#1090;&#1091;&#1087;&#1080;&#1083;&#1080; &#1074; &#1089;&#1080;&#1083;&#1091;.)
+				</string>
+				<string name="xp">&#1048;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1100; XP-&#1074;&#1099;&#1075;&#1083;&#1103;&#1076;&#1103;&#1097;&#1091;&#1102; &#1074;&#1080;&#1079;&#1091;&#1072;&#1083;&#1100;&#1085;&#1091;&#1102; &#1090;&#1077;&#1084;&#1091;.</string>
+				<string name="xp-note">&#1069;&#1090;&#1072; &#1090;&#1077;&#1084;&#1072; &#1074;&#1099;&#1075;&#1083;&#1103;&#1076;&#1080;&#1090; &#1073;&#1086;&#1083;&#1077;&#1077; &#1084;&#1086;&#1076;&#1077;&#1088;&#1085;&#1086;&#1074;&#1086; &#1095;&#1077;&#1084; &#1086;&#1089;&#1085;&#1086;&#1074;&#1085;&#1072;&#1103; &#1090;&#1077;&#1084;&#1072;,</string>
+				<string name="xp-note2">&#1085;&#1086; &#1088;&#1072;&#1073;&#1086;&#1090;&#1072;&#1077;&#1090; &#1093;&#1086;&#1088;&#1086;&#1096;&#1086; &#1090;&#1086;&#1083;&#1100;&#1082;&#1086; &#1085;&#1072; &#1085;&#1086;&#1074;&#1099;&#1093;/&#1073;&#1099;&#1089;&#1090;&#1088;&#1099;&#1093; &#1082;&#1086;&#1084;&#1087;&#1100;&#1102;&#1090;&#1077;&#1088;&#1072;&#1093;.</string>
+				<string name="generic">&#1048;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1100; &#1086;&#1089;&#1085;&#1086;&#1074;&#1085;&#1086;&#1081; &#1089;&#1077;&#1088;&#1099;&#1081; &#1074;&#1080;&#1079;&#1091;&#1072;&#1083;&#1100;&#1085;&#1099;&#1081; &#1089;&#1090;&#1080;&#1083;&#1100;.</string>
+				<string name="generic-note">&#1069;&#1090;&#1072; &#1090;&#1077;&#1084;&#1072; &#1085;&#1077;&#1084;&#1085;&#1086;&#1075;&#1086; &#1090;&#1091;&#1087;&#1072;, &#1085;&#1086; &#1086;&#1095;&#1077;&#1085;&#1100; &#1087;&#1088;&#1077;&#1076;&#1089;&#1082;&#1072;&#1079;&#1091;&#1077;&#1084;&#1072;.</string>
+			</group>
+
+			<!-- Miscellaneous program options tab -->
+			<group name="misc">
+				<string name="Intro">
+					&#1056;&#1072;&#1079;&#1085;&#1099;&#1077; &#1091;&#1089;&#1090;&#1072;&#1085;&#1086;&#1074;&#1082;&#1080;.
+				</string>
+
+				<string name="animate">&#1044;&#1077;&#1081;&#1089;&#1090;&#1074;&#1080;&#1103;</string>
+				<string name="animate-zoom">Zooming in / zooming out</string>
+				<string name="animate-menus">&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1080;&#1077; &#1084;&#1077;&#1085;&#1102;</string>
+					<string name="msec">&#1084;&#1089;&#1077;&#1082;</string>
+				<string name="animate-logo">&#1051;&#1086;&#1075;&#1086; &#1087;&#1088;&#1080; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1080;</string>
+
+				<string name="startup">&#1047;&#1072;&#1087;&#1091;&#1089;&#1082;</string>
+				<string name="remember-pos">&#1047;&#1072;&#1087;&#1086;&#1084;&#1085;&#1080;&#1090;&#1100; &#1087;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1102;&#1102; &#1087;&#1086;&#1079;&#1080;&#1094;&#1080;&#1102; &#1086;&#1082;&#1085;&#1072;</string>
+				<string name="remember-mode">&#1047;&#1072;&#1087;&#1086;&#1084;&#1085;&#1080;&#1090;&#1100; &#1087;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1102;&#1102; &#1074;&#1082;&#1083;&#1072;&#1076;&#1082;&#1091;, &#1084;&#1077;&#1090;&#1086;&#1076; &#1080; &#1090;.&#1087;.</string>
+				<string name="clear-favorites">&#1054;&#1095;&#1080;&#1089;&#1090;&#1080;&#1090;&#1100; &#1048;&#1079;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077;</string>
+				<string name="clear-history">&#1054;&#1095;&#1080;&#1089;&#1090;&#1080;&#1090;&#1100; &#1055;&#1088;&#1077;&#1076;&#1099;&#1076;&#1091;&#1097;&#1080;&#1081;</string>
+				<string name="clear-find">&#1054;&#1095;&#1080;&#1089;&#1090;&#1080;&#1090;&#1100; &#1089;&#1086;&#1076;&#1077;&#1088;&#1078;&#1080;&#1084;&#1086;&#1077; "&#1053;&#1072;&#1081;&#1090;&#1080;"</string>
+
+				<string name="safety">&#1041;&#1077;&#1079;&#1086;&#1087;&#1072;&#1089;&#1085;&#1086;&#1089;&#1090;&#1100;</string>
+				<string name="disable-delete">&#1041;&#1083;&#1086;&#1082;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1082;&#1085;&#1086;&#1087;&#1082;&#1091; &quot;&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100;&quot;</string>
+				<string name="hard-delete">&#1059;&#1076;&#1072;&#1083;&#1077;&#1085;&#1080;&#1077;: &#1084;&#1080;&#1085;&#1091;&#1103; &#1050;&#1086;&#1088;&#1079;&#1080;&#1085;&#1091;</string>
+				<string name="ask-delete">&#1059;&#1076;&#1072;&#1083;&#1077;&#1085;&#1080;&#1077;: &#1089;&#1087;&#1088;&#1072;&#1096;&#1080;&#1074;&#1072;&#1090;&#1100; &quot;&#1042;&#1099; &#1091;&#1074;&#1077;&#1088;&#1077;&#1085;&#1085;&#1099;?&quot;</string>
+				<string name="ask-any">&#1042;&#1089;&#1077; &#1080;&#1079;&#1084;&#1077;&#1085;&#1077;&#1085;&#1080;&#1103;: &#1089;&#1087;&#1088;&#1072;&#1096;&#1080;&#1074;&#1072;&#1090;&#1100; &quot;&#1042;&#1099; &#1091;&#1074;&#1077;&#1088;&#1077;&#1085;&#1085;&#1099;?&quot;</string>
+				<string name="read-only">&#1058;&#1086;&#1083;&#1100;&#1082;&#1086; &#1095;&#1090;&#1077;&#1085;&#1080;&#1077;:  &#1041;&#1083;&#1086;&#1082;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1074;&#1089;&#1077; &#1080;&#1079;&#1084;&#1077;&#1085;&#1077;&#1085;&#1080;&#1103;</string>
+
+				<string name="local-time">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1074;&#1088;&#1077;&#1084;&#1103; &#1080;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1091;&#1103; &#1084;&#1077;&#1089;&#1090;&#1085;&#1086;&#1077;</string>
+				<string name="local-time-tooltip">
+					If you check this, all times and dates will be displayed
+					relative to your local time zone.  If you uncheck it, all
+					times and dates will be displayed in UTC (GMT).
+				</string>
+			</group>
+		</group>
+
+		<!--*****************************************************************
+		**  Strings in various other dialog boxes
+		-->
+
+		<!-- The License/Registration dialog box -->
+		<group name="register-dialog">
+			<string name="title">&#1047;&#1072;&#1088;&#1077;&#1075;&#1080;&#1089;&#1090;&#1088;&#1080;&#1088;&#1091;&#1081;&#1090;&#1077; SpaceMonger!</string>
+			<string name="intro">
+				[H3]&#1042;&#1089;&#1077;&#1075;&#1086; &#1083;&#1080;&#1096;&#1100; &#1076;&#1088;&#1091;&#1078;&#1077;&#1089;&#1082;&#1086;&#1077; &#1085;&#1072;&#1087;&#1086;&#1084;&#1080;&#1085;&#1072;&#1085;&#1080;&#1077;...[/H3]
+				[P]We're glad you've decided to try SpaceMonger version 2.1.  We
+				believe in the right to try products before you buy them.  You may
+				try SpaceMonger freely for up to 30 days; but after that, you must
+				either buy a license or uninstall it.[/P]
+				[P]&#1042;&#1099; &#1084;&#1086;&#1078;&#1077;&#1090;&#1077; &#1082;&#1091;&#1087;&#1080;&#1090;&#1100; &#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1102; &#1073;&#1099;&#1089;&#1090;&#1088;&#1086; &#1080; &#1087;&#1088;&#1086;&#1089;&#1090;&#1086; &#1085;&#1072;
+				&#1085;&#1072;&#1096;&#1077;&#1084; [A HREF="http://www.sixty-five.cc/sm/redir/buy-license.php"]&#1089;&#1072;&#1081;&#1090;&#1077;[/A].  &#1042;&#1089;&#1077; &#1095;&#1090;&#1086;
+				&#1074;&#1072;&#1084; &#1085;&#1091;&#1078;&#1085;&#1086; - &#1085;&#1077;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1084;&#1080;&#1085;&#1091;&#1090; &#1080; &#1082;&#1088;&#1077;&#1076;&#1080;&#1090;&#1085;&#1072;&#1103; &#1082;&#1072;&#1088;&#1090;&#1072;.[/P]
+			</string>
+			<string name="nag-intro">
+				[H3]The trial period has expired![/H3]
+				[P]Okay, we know you like SpaceMonger.  You've used it several
+				times, and beyond the 30-day trial period.  While we're flattered that
+				you like it, we'd prefer that you pay for it; any use of
+				this program without a license after 30 days is illegal.  [B]You
+				really should buy a license, which you can easily do at our
+				[A HREF="http://www.sixty-five.cc/sm/redir/buy-license.php"]web site[/A].[/B]
+				Please try to support products you like; your purchase will pay for new
+				features and bug fixes in this program.  SpaceMonger will now close.[/P]
+			</string>
+			<string name="num-days">&#1050;&#1072;&#1082; &#1076;&#1072;&#1074;&#1085;&#1086; SpaceMonger &#1073;&#1099;&#1083; &#1080;&#1085;&#1089;&#1090;&#1072;&#1083;&#1083;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;</string>
+			<string name="num-times">&#1050;&#1086;&#1083;&#1080;&#1095;&#1077;&#1089;&#1090;&#1074;&#1086; &#1079;&#1072;&#1087;&#1091;&#1089;&#1082;&#1086;&#1074; SpaceMonger</string>
+			<string name="buy">&#1050;&#1091;&#1087;&#1080;&#1090;&#1100; &#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1102;&#10;&#1089;&#1077;&#1081;&#1095;&#1072;&#1089;</string>
+			<string name="licensed">&#1059; &#1084;&#1077;&#1085;&#1103; &#1077;&#1089;&#1090;&#1100; &#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1103;!</string>
+			<string name="continue">&#1055;&#1088;&#1086;&#1076;&#1086;&#1083;&#1078;&#1080;&#1090;&#1100; &#1073;&#1077;&#1079;&#10;&#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1080;</string>
+			<string name="close">&#1047;&#1072;&#1082;&#1088;&#1099;&#1090;&#1100;</string>
+		</group>
+
+		<!-- The Input-Your-License-Number dialog box -->
+		<group name="license-dialog">
+			<string name="title">License Box</string>
+			<string name="intro">
+				If you have a license code, please provide it, your user name, and
+				your organization's name in the boxes below.  Your user name and
+				organization's name will only be used to verify that the license
+				code belongs to you; neither SpaceMonger nor Sixty-Five will use
+				them for any other purpose.
+			</string>
+			<string name="licensed-intro">
+				This copy of SpaceMonger is licensed to the user and organization
+				identified in the boxes below.  The user's name and organization's
+				name are only used to verify that the license code is valid; neither
+				SpaceMonger nor Sixty-Five use this information for any other purpose.
+			</string>
+			<string name="user">&#1048;&#1084;&#1103;</string>
+			<string name="organization">&#1054;&#1088;&#1075;&#1072;&#1085;&#1080;&#1079;&#1072;&#1094;&#1080;&#1103;</string>
+			<string name="license">&#1050;&#1086;&#1076; &#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1080;</string>
+			<string name="date-of-purchase">&#1044;&#1072;&#1090;&#1072; &#1087;&#1086;&#1082;&#1091;&#1087;&#1082;&#1080; &#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1080;</string>
+			<string name="upgrade">Time remaining for free upgrades</string>
+			<string name="num-days">&#1050;&#1072;&#1082; &#1076;&#1072;&#1074;&#1085;&#1086; SpaceMonger &#1073;&#1099;&#1083; &#1080;&#1085;&#1089;&#1090;&#1072;&#1083;&#1083;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;</string>
+			<string name="num-times">&#1050;&#1086;&#1083;&#1080;&#1095;&#1077;&#1089;&#1090;&#1074;&#1086; &#1079;&#1072;&#1087;&#1091;&#1089;&#1082;&#1086;&#1074; SpaceMonger</string>
+			<string name="max-installs">&#1052;&#1072;&#1082;&#1089;&#1080;&#1084;&#1072;&#1083;&#1100;&#1085;&#1086;&#1077; &#1082;&#1086;&#1083;&#1080;&#1095;&#1077;&#1089;&#1090;&#1074;&#1086; &#1080;&#1085;&#1089;&#1090;&#1072;&#1083;&#1083;&#1103;&#1094;&#1080;&#1081;</string>
+			<string name="bad-license">&#1053;&#1077;&#1087;&#1088;&#1072;&#1074;&#1080;&#1083;&#1100;&#1085;&#1099;&#1081; &#1082;&#1086;&#1076; &#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1080;</string>
+			<string name="bad-crc">&#1055;&#1088;&#1072;&#1074;&#1080;&#1083;&#1100;&#1085;&#1099;&#1081; &#1082;&#1086;&#1076;; &#1085;&#1077;&#1087;&#1088;&#1072;&#1074;&#1080;&#1083;&#1100;&#1085;&#1086; &#1080;&#1084;&#1103;/&#1086;&#1088;&#1075;-&#1103;</string>
+			<string name="bad-date">Expired license code</string>
+			<string name="good-license">&#1061;&#1086;&#1088;&#1086;&#1096;&#1080;&#1081; &#1082;&#1086;&#1076; &#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1080;!</string>
+		</group>
+
+		<!-- Text to display if somebody tries to run SpaceMonger in a debugger -->
+		<string name="no-debug-title">&#1055;&#1086;&#1078;&#1072;&#1083;&#1091;&#1081;&#1089;&#1090;&#1072; &#1086;&#1090;&#1082;&#1083;&#1102;&#1095;&#1080;&#1090;&#1077; &#1074;&#1072;&#1096; &#1076;&#1077;&#1073;&#1072;&#1075;&#1075;&#1077;&#1088;.</string>
+		<string name="no-debug">
+			[P]SpaceMonger cannot be safely run while a debugger is active
+			(this includes kernel-level debuggers such as SoftICE and TRW).[/P]
+			[P]If you are having problems getting SpaceMonger to run correctly (for
+			example, if it hangs or crashes), please visit our web site's
+			customer-support section at
+			[A HREF="http://www.sixty-five.cc/support.php"]www.sixty-five.cc[/A]
+			and we'll be happy to try to help you fix your problems.[/P]
+			[P]SpaceMonger will now close.[/P]
+		</string>
+
+		<!-- Text displayed in the dialog box for command-line help -->
+		<string name="CommandLineHelp">
+			[P][NOBR][B]Usage:  [TT]spacemonger.exe &lbr;[I]options[/I]&rbr; [I]root-path[/I] | &lbr;commands&rbr;[/TT][/B][/NOBR][/P]
+			[HR]
+			[UL]
+			[LI][B]Options:[/B][BR]
+				[NOBR][TT]-q[/TT] &nbsp; Quiet: perform commands, but don't display anything[/NOBR][BR]
+				[NOBR][TT]-wm[/TT] &nbsp; Minimize: start with minimized window[/NOBR][BR]
+				[NOBR][TT]-wp[/TT] or [TT]-wr[/TT] &nbsp; Pluralize: start with pluralized (restored) window[/NOBR][BR]
+				[NOBR][TT]-wx[/TT] &nbsp; Maximize: start with maximized window[/NOBR][BR]
+				[NOBR][TT]-R[/TT] &nbsp; Reset all configuration settings to defaults[/NOBR][BR]
+				[NOBR][TT]-h[/TT] or [TT]--help[/TT] or [TT]-?[/TT] &nbsp; Display this help information[/NOBR][BR]
+				[P]
+			[LI]If a [B]root path[/B] is specified, it [I]must[/I] contain a slash (/) or
+				backslash (\) to be recognized as a root path and not as a command.
+				This root-path notation is included [I]only[/I] for convenience when
+				typing at a command-prompt; internally, SpaceMonger inserts a "set-root"
+				command before the given root path.  If you wish to use a current-directory-relative
+				path, start it with [TT]./[/T] so that it includes a slash.[/LI]
+				[P]
+			[LI][B]Commands[/B] may be any sequence of commands that SpaceMonger understands.
+				For a complete list and syntax, see the [I]SpaceMonger User's Manual[/I], in the
+				part on [I]Languages and Customization[/I], section 6, [I]Commands[/I].[/LI]
+			[/UL]
+		</string>
+
+		<!-- Text displayed on the file-progress dialogs (copy/move/delete) -->
+		<group name="file-progress">
+			<string name="From">From</string>
+			<string name="To">&#1074;</string>
+			<string name="Files">Files</string>
+			<string name="File">&#1060;&#1072;&#1081;&#1083;</string>
+			<string name="Bytes">&#1041;&#1072;&#1081;&#1090;</string>
+			<string name="This">&#1069;&#1090;&#1086;&#1090;</string>
+			<string name="Total">&#1042;&#1089;&#1077;&#1075;&#1086;</string>
+			<string name="Left">Left</string>
+			<string name="Undo">Undo</string>
+			<string name="Stop">&#1057;&#1090;&#1086;&#1087;</string>
+			<string name="Copying">&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;...</string>
+			<string name="Moving">&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1097;&#1077;&#1085;&#1080;&#1077; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;...</string>
+			<string name="Deleting">&#1059;&#1076;&#1072;&#1083;&#1077;&#1085;&#1080;&#1077; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;...</string>
+			<string name="Recycling">&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1097;&#1077;&#1085;&#1080;&#1077; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074; &#1050;&#1086;&#1088;&#1079;&#1080;&#1085;&#1091;...</string>
+		</group>
+
+		<!-- Text displayed on the "select destination" dialog box -->
+		<group name="select-destination">
+			<string name="CopyButton">^&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;</string>
+			<string name="MoveButton">^&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1089;&#1090;&#1080;&#1090;&#1100;</string>
+			<string name="title">&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;/&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1089;&#1090;&#1080;&#1090;&#1100; &#1092;&#1072;&#1081;&#1083;&#1099;...</string>
+			<string name="intro">&#1042;&#1099;&#1073;&#1077;&#1088;&#1080;&#1090;&#1077; &#1085;&#1091;&#1078;&#1085;&#1091;&#1102; &#1087;&#1072;&#1087;&#1082;&#1091; &#1076;&#1083;&#1103; &#1074;&#1099;&#1073;&#1088;&#1072;&#1085;&#1085;&#1099;&#1093; $(files) &#1080; &#1079;&#1072;&#1090;&#1077;&#1084; &#1085;&#1072;&#1078;&#1084;&#1080;&#1090;&#1077; "Copy" &#1080;&#1083;&#1080; "&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1089;&#1090;&#1080;&#1090;&#1100;".</string>
+		</group>
+
+		<!-- Text displayed on "are-you-sure"-style dialog boxes for copy/move/delete. -->
+		<group name="ask-sure">
+			<string name="title-copy">&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; $(files)</string>
+			<string name="title-move">&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1089;&#1090;&#1080;&#1090;&#1100; $(files)</string>
+			<string name="title-delete">&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; $(files)</string>
+			<string name="title-recycle">Recycle $(files)</string>
+			<string name="message">&#1061;&#1086;&#1090;&#1080;&#1090;&#1077; $(action)?</string>
+			<string name="action-copy">[b]&#1082;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;[/b] $(files) &#1074; &#1076;&#1088;&#1091;&#1075;&#1091;&#1102; &#1087;&#1072;&#1087;&#1082;&#1091;</string>
+			<string name="action-move">[b]move[/b] $(files) to another folder</string>
+			<string name="action-delete">[b]permanently delete[/b] $(files)</string>
+			<string name="action-recycle">&#1091;&#1073;&#1088;&#1072;&#1090;&#1100; $(files) &#1074; [b]&#1050;&#1086;&#1088;&#1079;&#1080;&#1085;&#1091;[/b]</string>
+			<string name="more">(these and $(files) more...)</string>
+		</group>
+
+		<!-- Text displayed on the "chkdsk" dialog box -->
+		<group name="chkdsk-dialog">
+			<string name="title">Run Chkdsk...</string>
+			<string name="intro">"Chkdsk" is a built-in Windows tool that can examine your disks to
+				ensure that there are no "invisible" filesystem errors on them.  Please select a disk
+				for "chkdsk" to examine (and repair, if necessary) and then click "OK".</string>
+			<string name="no-fix">^Check the disk for errors, but don't repair them</string>
+			<string name="fix">Check the disk and ^repair all errors found (chkdsk /f)</string>
+		</group>
+
+		<!-- Compiling regular expressions is slow, especially regexes that
+			have multiple possible accept values like ours do.  So if we're
+			compiling a regex that has more than a basic pattern in it, we
+			display a dialog box to show our progress. -->
+		<group name="regex-compile">
+			<string name="title">&#1052;&#1080;&#1085;&#1091;&#1090;&#1086;&#1095;&#1082;&#1091;, &#1087;&#1086;&#1078;&#1072;&#1083;&#1091;&#1081;&#1089;&#1090;&#1072;...</string>
+			<string name="file-types">Please wait while SpaceMonger recompiles the regular expressions
+				for the file types.  &#1057;&#1087;&#1072;&#1089;&#1080;&#1073;&#1086; &#1079;&#1072; &#1074;&#1072;&#1096;&#1077; &#1090;&#1077;&#1088;&#1087;&#1077;&#1085;&#1080;&#1077;.</string>
+			<string name="pie-chart-file">Please wait while SpaceMonger recompiles the regular expressions
+				for the files in the pie chart.  &#1057;&#1087;&#1072;&#1089;&#1080;&#1073;&#1086; &#1079;&#1072; &#1074;&#1072;&#1096;&#1077; &#1090;&#1077;&#1088;&#1087;&#1077;&#1085;&#1080;&#1077;.</string>
+			<string name="pie-chart-folder">Please wait while SpaceMonger recompiles the regular expressions
+				for the folders in the pie chart.  &#1057;&#1087;&#1072;&#1089;&#1080;&#1073;&#1086; &#1079;&#1072; &#1074;&#1072;&#1096;&#1077; &#1090;&#1077;&#1088;&#1087;&#1077;&#1085;&#1080;&#1077;.</string>
+			<string name="special-color">Please wait while SpaceMonger recompiles the regular expressions
+				for the special colors.  &#1057;&#1087;&#1072;&#1089;&#1080;&#1073;&#1086; &#1079;&#1072; &#1074;&#1072;&#1096;&#1077; &#1090;&#1077;&#1088;&#1087;&#1077;&#1085;&#1080;&#1077;.</string>
+		</group>
+
+		<!-- The "found a bad path" dialog box -->
+		<group name="bad-paths">
+			<string name="title">&#1057;&#1087;&#1080;&#1089;&#1086;&#1082; &#1085;&#1077;&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1084;&#1099;&#1093; &#1087;&#1072;&#1087;&#1086;&#1082;</string>
+			<string name="intro">
+				[P]SpaceMonger may at times discover that some folders cannot be
+				scanned.  A list of these folders is shown below.  Only minimal
+				information is available as to [i]why[/i] they cannot be scanned,
+				since SpaceMonger only lists a folder here if it cannot discover
+				more about it than its existence.  If there are folders listed here,
+				you should probably investigate further why they are inaccessible.[/P]
+			</string>
+			<string name="note">
+				[P][B]Note:[/B]  It is normal to sometimes see a folder here named
+				"[tt]System Volume Information[/tt]."  Windows creates this folder
+				automatically and protects it from analysis.  If you want to scan
+				the contents of this special folder, see the SpaceMonger help (FAQ
+				section) for instructions on how to un-protect it.[/P]
+			</string>
+			<string name="Path">&#1055;&#1091;&#1090;&#1100;</string>
+			<string name="Reason">&#1042;&#1086;&#1079;&#1084;&#1086;&#1078;&#1085;&#1072;&#1103; &#1087;&#1088;&#1080;&#1095;&#1080;&#1085;&#1072;</string>
+			<string name="reason-file">&#1069;&#1090;&#1086; &#1092;&#1072;&#1081;&#1083;</string>
+			<string name="reason-disk">&#1044;&#1080;&#1089;&#1082; &#1087;&#1086;&#1074;&#1088;&#1077;&#1078;&#1076;&#1077;&#1085;</string>
+			<string name="reason-denied">&#1047;&#1072;&#1097;&#1080;&#1090;&#1072; &#1089;&#1080;&#1089;&#1090;&#1077;&#1084;&#1099;</string>
+			<string name="reason-internal">&#1054;&#1096;&#1080;&#1073;&#1082;&#1072; SpaceMonger</string>
+			<string name="reason-unknown">&#1053;&#1077;&#1080;&#1079;&#1074;&#1077;&#1089;&#1090;&#1085;&#1086;</string>
+		</group>
+
+		<!--*****************************************************************
+		**  Miscellaneous strings
+		-->
+
+		<!-- Buttons on the help window -->
+		<group name="help-buttons">
+			<string name="Back">&#1053;&#1072;&#1079;&#1072;&#1076;</string>
+			<string name="Forward">&#1042;&#1087;&#1077;&#1088;&#1077;&#1076;</string>
+			<string name="Next">&#1057;&#1083;&#1077;&#1076;.</string>
+			<string name="Prev">&#1055;&#1088;&#1077;&#1076;&#1099;&#1076;.</string>
+			<string name="Up">&#1042;&#1074;&#1077;&#1088;&#1093;</string>
+		</group>
+
+		<!-- Available tabs on the left-side bar -->
+		<group name="tree-tabs">
+			<string name="Drives">&#1053;&#1086;&#1089;&#1080;&#1090;&#1077;&#1083;&#1080;</string>
+			<string name="Tree">&#1044;&#1088;&#1077;&#1074;&#1086; &#1087;&#1072;&#1087;&#1086;&#1082;</string>
+			<string name="Favorites">&#1048;&#1079;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077;</string>
+			<string name="Recent">&#1055;&#1088;&#1077;&#1076;&#1099;&#1076;&#1091;&#1097;&#1080;&#1081;</string>
+		</group>
+
+		<!-- Titles of the top row of map tabs -->
+		<group name="map-tabs">
+			<string name="Treemap">Treemap</string>
+			<string name="Stats">&#1057;&#1090;&#1072;&#1090;&#1080;&#1089;&#1090;&#1080;&#1082;&#1072;</string>
+			<string name="Dup">&#1044;&#1091;&#1073;&#1083;&#1080;&#1082;&#1072;&#1090;&#1099;</string>
+		</group>
+
+		<!-- Text in the "Find" bar -->
+		<group name="find-bar">
+			<string name="title">&#1053;&#1072;&#1081;&#1090;&#1080; &#1092;&#1072;&#1081;&#1083;&#1099;</string>
+			<string name="name">&#1048;&#1084;&#1103;</string>
+			<string name="go">Go</string>
+			<string name="date">&#1044;&#1072;&#1090;&#1072;</string>
+			<string name="size">&#1056;&#1072;&#1079;&#1084;&#1077;&#1088;</string>
+			<group name="method">
+				<string name="any">&#1051;&#1102;&#1073;&#1086;&#1081;</string>
+				<string name="last">&#1055;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1080;&#1081;</string>
+				<string name="at-least">&#1050;&#1072;&#1082; &#1084;&#1080;&#1085;&#1080;&#1084;&#1091;&#1084;</string>
+				<string name="at-most">&#1050;&#1072;&#1082; &#1084;&#1072;&#1082;&#1089;&#1080;&#1084;&#1091;&#1084;</string>
+				<string name="between">&#1052;&#1077;&#1078;&#1076;&#1091;</string>
+			</group>
+			<string name="and">&#1080;</string>
+			<string name="go-tooltip">&#1053;&#1072;&#1095;&#1072;&#1090;&#1100; &#1087;&#1086;&#1080;&#1089;&#1082; &#1087;&#1088;&#1086;&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1085;&#1099;&#1093; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+			<string name="files-tooltip">&#1042;&#1082;&#1083;&#1102;&#1095;&#1072;&#1103; &#1085;&#1086;&#1088;&#1084;&#1072;&#1083;&#1100;&#1085;&#1099;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099;</string>
+			<string name="folders-tooltip">&#1042;&#1082;&#1083;&#1102;&#1095;&#1072;&#1103; &#1085;&#1086;&#1088;&#1084;&#1072;&#1083;&#1100;&#1085;&#1099;&#1077; &#1087;&#1072;&#1087;&#1082;&#1080;</string>
+			<string name="system-tooltip">&#1042;&#1082;&#1083;&#1102;&#1095;&#1072;&#1103; &#1089;&#1080;&#1089;&#1090;&#1077;&#1084;&#1085;&#1099;&#1077; &#1080; &#1089;&#1082;&#1088;&#1099;&#1090;&#1099;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099;/&#1087;&#1072;&#1087;&#1082;&#1080;</string>
+			<string name="links-tooltip">&#1042;&#1082;&#1083;&#1102;&#1095;&#1072;&#1103; soft-links &#1080; &#1090;&#1086;&#1095;&#1082;&#1080; &#1087;&#1086;&#1076;&#1082;&#1083;&#1102;&#1095;&#1077;&#1085;&#1080;&#1103;</string>
+			<string name="regex-tooltip">Enable full regex mode (case-insensitive)&#10;(&#1056;&#1072;&#1079;&#1088;&#1077;&#1096;&#1080;&#1090;&#1077; &#1101;&#1090;&#1086; &#1090;&#1086;&#1083;&#1100;&#1082;&#1086; &#1077;&#1089;&#1083;&#1080; &#1091;&#1084;&#1077;&#1077;&#1090;&#1077; &#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1100;&#1089;&#1103; regex &#1074;&#1099;&#1088;&#1072;&#1078;&#1077;&#1085;&#1080;&#1103;&#1084;&#1080;)</string>
+		</group>
+
+		<!-- Default pie-slice names -->
+		<group name="default-pie-slices">
+			<!-- Names from page 1 (extremely common types) -->
+			<string name="Images">&#1048;&#1079;&#1086;&#1073;&#1088;&#1072;&#1078;&#1077;&#1085;&#1080;&#1103;</string>
+			<string name="Audio">&#1040;&#1091;&#1076;&#1080;&#1086;</string>
+			<string name="Video">&#1042;&#1080;&#1076;&#1077;&#1086;</string>
+			<string name="Documents">&#1044;&#1086;&#1082;&#1091;&#1084;&#1077;&#1085;&#1090;&#1099;</string>
+			<string name="Programs">&#1055;&#1088;&#1086;&#1075;&#1088;&#1072;&#1084;&#1084;&#1099;</string>
+			<string name="Packages">&#1055;&#1072;&#1082;&#1077;&#1090;&#1099;</string>
+			<string name="Personal">&#1044;&#1088;&#1091;&#1075;&#1080;&#1077; &#1083;&#1080;&#1095;&#1085;&#1099;&#1077; &#1076;&#1072;&#1085;&#1085;&#1099;&#1077;</string>
+
+			<!-- Names from page 2 (semi-common types) -->
+			<string name="Raw-Photos">Raw &#1060;&#1086;&#1090;&#1086;</string>
+			<string name="Source-Code">&#1056;&#1077;&#1089;&#1091;&#1088;&#1089;&#1085;&#1099;&#1081; &#1050;&#1086;&#1076;</string>
+			<string name="Object-Files">&#1060;&#1072;&#1081;&#1083;&#1099; &#1086;&#1073;&#1098;&#1077;&#1082;&#1090;&#1086;&#1074;</string>
+			<string name="Vector-Art">&#1042;&#1077;&#1082;&#1090;&#1086;&#1088;&#1085;&#1072;&#1103; &#1075;&#1088;&#1072;&#1092;&#1080;&#1082;&#1072;</string>
+			<string name="Web-Docs">Web &#1044;&#1086;&#1082;&#1091;&#1084;&#1077;&#1085;&#1090;&#1099;</string>
+			<string name="CD-DVD">CD/DVD &#1054;&#1073;&#1088;&#1072;&#1079;&#1099;</string>
+		</group>
+
+		<!-- Other titles on the statistics page -->
+		<group name="stat">
+			<string name="Disk-Size">&#1055;&#1086;&#1083;&#1085;&#1099;&#1081; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088; &#1076;&#1080;&#1089;&#1082;&#1072;</string>
+			<string name="Used-Size">&#1048;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1085;&#1086;</string>
+			<string name="Free-Size">&#1057;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;</string>
+			<string name="System-Size">&#1053;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1090;&#1089;&#1103;</string>
+			<string name="Hidden-Size">&#1057;&#1082;&#1088;&#1099;&#1090;&#1086;</string>
+			<string name="Cluster-Size">&#1056;&#1072;&#1079;&#1084;&#1077;&#1088; &#1082;&#1083;&#1072;&#1089;&#1090;&#1077;&#1088;&#1072;</string>
+			<string name="File-System">File System</string>
+			<string name="Total-Files">&#1050;&#1086;&#1083;&#1080;&#1095;&#1077;&#1089;&#1090;&#1074;&#1086; &#1060;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+			<string name="Total-Folders">&#1050;&#1086;&#1083;&#1080;&#1095;&#1077;&#1089;&#1090;&#1074;&#1086; &#1087;&#1072;&#1087;&#1086;&#1082;</string>
+			<string name="Avg-File-Size">&#1059;&#1089;&#1088;&#1077;&#1076;&#1085;&#1077;&#1085;&#1085;&#1099;&#1081; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088; &#1092;&#1072;&#1081;&#1083;&#1072;</string>
+			<string name="Approx-Median">Approximate Median</string>
+			<string name="System-Slice">&#1053;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1090;&#1089;&#1103;</string>
+			<string name="Hidden-Slice">&#1057;&#1082;&#1088;&#1099;&#1090;&#1086;</string>
+			<string name="Free-Slice">&#1057;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;</string>
+			<string name="Used-Slice">&#1044;&#1088;&#1091;&#1075;&#1086;&#1077;</string>
+		</group>
+
+		<!-- Text before location bar -->
+		<string name="RootLocation">&#1056;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077;</string>
+
+		<!-- Comment for dynamically-added scan menu entries -->
+		<string name="scan-disk-tooltip">&#1053;&#1072;&#1095;&#1072;&#1090;&#1100; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077; &#1101;&#1090;&#1086;&#1075;&#1086; &#1076;&#1080;&#1089;&#1082;&#1072;</string>
+
+		<!-- Text to display beside hidden files/folders in menus -->
+		<string name="show-file-tooltip">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1101;&#1090;&#1086;&#1090; &#1089;&#1082;&#1088;&#1099;&#1090;&#1099;&#1081; &#1092;&#1072;&#1081;&#1083;/&#1087;&#1072;&#1087;&#1082;&#1091;</string>
+		<string name="too-many-hidden">&#1057;&#1083;&#1080;&#1096;&#1082;&#1086;&#1084; &#1084;&#1085;&#1086;&#1075;&#1086; to list individually</string>
+		<string name="unhide-all">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; ^&#1074;&#1089;&#1077; $(x) &#1089;&#1082;&#1088;&#1099;&#1090;&#1099;&#1077; &#1101;&#1083;&#1077;&#1084;&#1077;&#1085;&#1090;&#1099;&tab;Ctrl-H</string>
+		<string name="unhide-all-none">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; ^&#1074;&#1089;&#1077; &#1089;&#1082;&#1088;&#1099;&#1090;&#1099;&#1077; &#1101;&#1083;&#1077;&#1084;&#1077;&#1085;&#1090;&#1099;&tab;Ctrl-H</string>
+
+		<!-- Text in treemaps -->
+		<group name="treemaps">
+			<string name="Free">&#1057;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;</string>
+			<string name="System">&#1053;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1090;&#1089;&#1103;</string>
+			<string name="Hidden">&#1057;&#1082;&#1088;&#1099;&#1090;&#1086;</string>
+			<string name="Bad-Paths">&#1053;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1084;&#1099;&#1077; &#1087;&#1072;&#1087;&#1082;&#1080;:</string>
+		</group>
+
+		<!-- Text in status bar -->
+		<group name="status-bar">
+			<string name="Scanning">&#1057;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077;</string>
+			<string name="Files">&#1060;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+			<string name="Folders">&#1055;&#1072;&#1087;&#1086;&#1082;</string>
+
+			<string name="no-sel">&#1053;&#1077;&#1090; &#1074;&#1099;&#1073;&#1088;&#1072;&#1085;&#1085;&#1099;&#1093; &#1092;&#1072;&#1081;&#1083;&#1086;&#1074; &#1080;&#1083;&#1080; &#1087;&#1072;&#1087;&#1086;&#1082;</string>
+			<string name="sel">$(x) &#1074;&#1099;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;</string>
+			<string name="0-files">no files</string>
+			<string name="1-file">&#1086;&#1076;&#1080;&#1085; &#1092;&#1072;&#1081;&#1083;</string>
+			<string name="x-files">$(x) &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+			<string name="0-folders">no folders</string>
+			<string name="1-folder">&#1086;&#1076;&#1085;&#1072; &#1087;&#1072;&#1087;&#1082;&#1072;</string>
+			<string name="x-folders">$(x) &#1087;&#1072;&#1087;&#1086;&#1082;</string>
+			<string name="total">$(x) &#1074;&#1089;&#1077;&#1075;&#1086;</string>
+		</group>
+
+		<!--*****************************************************************
+		**  Various error messages
+		-->
+
+		<group name="errors">
+
+			<!-- What gets displayed when we can't launch an external program -->
+			<string name="launch-title">Error running external program</string>
+			<string name="launch">[P][FONT SIZE=+1][B]Error:  Unable to open "$(name)".[/FONT][/B][/P]
+				[P][B]Reason, as determined by Windows:  [I]$(error)[/I][/B][/P]
+				[P]Many different problems could cause this:[/P]
+				[UL]
+				[LI]The file/folder/program you are trying to open may not exist;[/LI]
+				[LI]A program required to open this may not currently be installed on your computer;[/LI]
+				[LI]It may be installed in a different location than is named above;[/LI]
+				[LI]It may be damaged;[/LI]
+				[LI]Or it may require other software or components that are not currently
+					installed.[/LI]
+				[/UL]
+			</string>
+
+			<!-- What gets displayed when we can't scan a disk. -->
+			<string name="scan-fail">
+				Error:  SpaceMonger is unable to scan the path "$(name)".
+
+				Reason:  $(error) (Windows error code #$(errorid))
+
+				&#1048;&#1084;&#1103; &#1087;&#1091;&#1090;&#1080; &#1085;&#1077;&#1082;&#1086;&#1088;&#1088;&#1077;&#1082;&#1090;&#1085;&#1086;, &#1080;&#1083;&#1080; &#1076;&#1080;&#1089;&#1082; &#1074;&#1086;&#1079;&#1084;&#1086;&#1078;&#1085;&#1086; &#1087;&#1086;&#1074;&#1088;&#1077;&#1078;&#1076;&#1077;&#1085; &#1080;&#1083;&#1080; &#1086;&#1090;&#1082;&#1083;&#1102;&#1095;&#1077;&#1085; &#1080;&#1083;&#1080; &#1074;&#1099;&#1085;&#1091;&#1090; &#1080;&#1079; &#1087;&#1088;&#1080;&#1074;&#1086;&#1076;&#1072;.
+			</string>
+
+			<!-- The error to display when the user tries to open a file that
+			     has no program registered for it. -->
+			<string name="launch-no-app">&#1053;&#1077; &#1080;&#1085;&#1089;&#1090;&#1072;&#1083;&#1083;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1072; &#1087;&#1088;&#1086;&#1075;&#1088;&#1072;&#1084;&#1084;&#1072; &#1082;&#1086;&#1090;&#1086;&#1088;&#1072;&#1103; &#1084;&#1086;&#1078;&#1077;&#1090; &#1086;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100;
+				&#1101;&#1090;&#1086;&#1090; &#1074;&#1080;&#1076; &#1092;&#1072;&#1081;&#1083;&#1072;.</string>
+
+			<!-- What gets displayed when we can't copy/move/delete a file -->
+			<group name="file-op">
+				<string name="title">Cannot $(op) file</string>
+				<string name="launch">[P][FONT SIZE=+1][B]Error:  Unable to $(op) "$(name)".[/FONT][/B][/P]
+					[P][B]Reason, as determined by Windows:  [I]$(error)[/I][/B][/P]
+					[P]How should we proceed?[/P]
+				</string>
+				<string name="op-read">read from</string>
+				<string name="op-write">write to</string>
+				<string name="op-copy">copy</string>
+				<string name="op-move">move</string>
+				<string name="retry">^Retry this file</string>
+				<string name="skip">^&#1055;&#1088;&#1086;&#1087;&#1091;&#1089;&#1090;&#1080;&#1090;&#1100; &#1101;&#1090;&#1086;&#1090; &#1092;&#1072;&#1081;&#1083;</string>
+				<string name="auto-retry">&#1055;&#1086;&#1087;&#1088;&#1086;&#1073;&#1086;&#1074;&#1072;&#1090;&#1100; ^&#1077;&#1097;&#1077; &#1088;&#1072;&#1079;,&nl;&#1079;&#1072;&#1090;&#1077;&#1084; &#1087;&#1088;&#1086;&#1087;&#1091;&#1089;&#1090;&#1080;&#1090;&#1100;</string>
+				<string name="stop">S^top operation</string>
+				<string name="all">Do the same for any other error in this batch</string>
+			</group>
+		</group>
+
+		<!--*****************************************************************
+		**  Various warning messages
+		-->
+
+		<group name="warnings">
+
+			<!-- Warning displayed if you try to change important files -->
+			<group name="important-change">
+				<string name="title">&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;!  These may be important files!</string>
+				<string name="text">
+					[P]&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;!  You've asked to change files in one of the Windows
+					folders.  If you're not careful, changing files in these folders
+					could cause Windows to crash, or never boot again, or something
+					equally horrible.  Some files are safe to change, but you should
+					know which ones are and which ones aren't before you change any
+					of them.  SpaceMonger can't determine which are which
+					automatically, since the list can vary widely between computers.[/P]
+
+					[P]&#1042;&#1099; &#1091;&#1074;&#1077;&#1088;&#1077;&#1085;&#1099; &#1095;&#1090;&#1086; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1079;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100; &#1101;&#1090;&#1086;?[/P]
+				</string>
+				<string name="yes">^&#1044;&#1072;, go ahead</string>
+				<string name="no">^&#1053;&#1077;&#1090;, &#1085;&#1080;&#1095;&#1077;&#1075;&#1086; &#1085;&#1077; &#1076;&#1077;&#1083;&#1072;&#1090;&#1100;</string>
+			</group>				
+
+			<!-- Warning displayed for overwriting -->
+			<group name="overwrite">
+				<string name="title">&#1042;&#1086;&#1087;&#1088;&#1086;&#1089;:  Should we overwrite?</string>
+				<string name="text">
+					[P]There is a file in the destination directory with the
+					same name as one that you're copying/moving:[/P]
+
+					[P][B]Source:[/B] [PRE]$(srcname)[/PRE][/NOBR][BR]
+					&nbsp;&nbsp;&nbsp;&nbsp;&#1056;&#1072;&#1079;&#1084;&#1077;&#1088;: $(srcsize)[BR]
+					&nbsp;&nbsp;&nbsp;&nbsp;&#1048;&#1079;&#1084;&#1077;&#1085;&#1077;&#1085;: $(srcdate)[BR]
+					[BR]
+					[B]Destination:[/B] [PRE]$(destname)[/PRE][/NOBR][BR]
+					&nbsp;&nbsp;&nbsp;&nbsp;&#1056;&#1072;&#1079;&#1084;&#1077;&#1088;: $(destsize)[BR]
+					&nbsp;&nbsp;&nbsp;&nbsp;&#1048;&#1079;&#1084;&#1077;&#1085;&#1077;&#1085;: $(destdate)[/P]
+
+					[P]How should we proceed?[/P]
+				</string>
+				<string name="overwrite">^Overwrite: Source&nl;replaces dest.</string>
+				<string name="skip">^Skip: Leave dest.&nl;file unchanged</string>
+				<string name="newer">^Newer: Take file&nl;with newest date</string>
+				<string name="older">^Older: Take file&nl;with oldest date</string>
+				<string name="larger">^Larger: Take file&nl;with largest size</string>
+				<string name="smaller">S^maller: Take file&nl;with smallest size</string>
+				<string name="stop">S^top this action</string>
+				<string name="all">Do same for ^all files whose names match</string>
+				<string name="move-delete">Delete source file even if it isn't moved</string>
+			</group>
+
+			<!-- Warning displayed if you try to open a lot of files at once -->
+			<group name="many-open">
+				<string name="title">&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;!  This could take a lot of time!</string>
+				<string name="text">
+					[P]&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;!  You've asked to open more than 3 files at once, which
+					is pretty unusual.  Opening many files at once can make the
+					system slow and unresponsive or can even make it crash, and can
+					produce confusing displays when many windows suddenly appear.[/P]
+
+					[P]&#1042;&#1099; &#1091;&#1074;&#1077;&#1088;&#1077;&#1085;&#1099; &#1095;&#1090;&#1086; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1079;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100; &#1101;&#1090;&#1086;?[/P]
+				</string>
+				<string name="yes">^&#1044;&#1072;, &#1086;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; &#1074;&#1089;&#1077; $number &#1092;&#1072;&#1081;&#1083;&#1086;&#1074;</string>
+				<string name="no">^&#1053;&#1077;&#1090;, &#1085;&#1080;&#1095;&#1077;&#1075;&#1086; &#1085;&#1077; &#1086;&#1090;&#1082;&#1088;&#1099;&#1074;&#1072;&#1090;&#1100;</string>
+			</group>				
+
+			<!-- Warnings (if enabled) for when you perform file operations -->
+			<group name="file-op">
+				<string name="title-delete">&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;!  You're about to permanently delete a file!</string>
+				<string name="text-delete">
+					[P]You asked to permanently delete file(s):[BR][BR]
+					[b]$(name)[/b][BR][BR]
+					&#1042;&#1099; &#1091;&#1074;&#1077;&#1088;&#1077;&#1085;&#1099; &#1095;&#1090;&#1086; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1079;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100; &#1101;&#1090;&#1086;?[/P]
+				</string>
+				<string name="title-recycle">&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;!  You're about to recycle a file!</string>
+				<string name="text-recycle">
+					[P]You asked to move file(s) to the recycle bin:[BR][BR]
+					[b]$(name)[/b][BR][BR]
+					&#1042;&#1099; &#1091;&#1074;&#1077;&#1088;&#1077;&#1085;&#1099; &#1095;&#1090;&#1086; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1079;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100; &#1101;&#1090;&#1086;?[/P]
+				</string>
+				<string name="title-copymove">&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;!  You're about to $(op) a file!</string>
+				<string name="text-copymove">
+					[P]You asked to $(op) file(s) to a new location:[BR][BR]
+					Files: [b]$(name)[/b][BR][BR]
+					Destination: [b]$(target)[/b][BR][BR]
+					&#1042;&#1099; &#1091;&#1074;&#1077;&#1088;&#1077;&#1085;&#1099; &#1095;&#1090;&#1086; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1079;&#1076;&#1077;&#1083;&#1072;&#1090;&#1100; &#1101;&#1090;&#1086;?[/P]
+				</string>
+				<string name="op-delete">&#1091;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100;</string>
+				<string name="op-recycle">recycle</string>
+				<string name="op-copy">&#1082;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;</string>
+				<string name="op-move">&#1087;&#1077;&#1088;&#1077;&#1084;&#1077;&#1089;&#1090;&#1080;&#1090;&#1100;</string>
+				<string name="yes">^&#1044;&#1072;, $(op) it</string>
+				<string name="no">^No, don't $(op) it</string>
+			</group>				
+
+			<!-- Warning when you click "default" in the setup dialog -->
+			<group name="setup-default">
+				<string name="title">&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;: Are you sure about this?</string>
+				<string name="intro">
+					The "Default" button resets all of the settings in the Setup dialog box
+					to default values (the same as when you installed the program).
+					This will [I][B]not[/B][/I] change your favorites list or the current
+					language setting, but it will reset just about everything else.  Are
+					you absolutely sure you want to do this?[BR][BR]
+
+					(Note: If you answer yes, you can still undo this resetting by
+					clicking "Cancel" in the Setup dialog box, but if you click on
+					"Apply" or "OK" after answering yes, the resetting will be made
+					permanent.  If you want your old settings back after that, you'll
+					have to change them back yourself, one by one.)[BR][BR]
+				</string>
+				<string name="ok">^&#1044;&#1072;, &#1086;&#1073;&#1085;&#1086;&#1074;&#1080;&#1090;&#1100; &#1074;&#1089;&#1077;</string>
+				<string name="cancel">^&#1053;&#1077;&#1090;! &#1053;&#1080;&#1095;&#1077;&#1075;&#1086; &#1085;&#1077; &#1080;&#1079;&#1084;&#1077;&#1085;&#1103;&#1090;&#1100;!</string>
+			</group>
+
+			<!-- Warning when you request to delete all favorites -->
+			<group name="fav-clear">
+				<string name="title">&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;!  You're about to remove all favorites!</string>
+				<string name="text">
+					[P]&#1042;&#1085;&#1080;&#1084;&#1072;&#1085;&#1080;&#1077;!  You're about to remove [B]all[/B] favorites
+					from the favorites list.  This action can't be undone:  Once
+					you answer "&#1044;&#1072;," the favorites will be gone, and if you want
+					them back, you'll have to rebuild the list, from scratch, by hand.
+					&#1042;&#1099; &#1072;&#1073;&#1089;&#1086;&#1083;&#1102;&#1090;&#1085;&#1086; &#1091;&#1074;&#1077;&#1088;&#1077;&#1085;&#1099; &#1095;&#1090;&#1086; &#1093;&#1086;&#1090;&#1080;&#1090;&#1077; &#1086;&#1095;&#1080;&#1089;&#1090;&#1080;&#1090;&#1100; [B]&#1074;&#1077;&#1089;&#1100;[/B] &#1089;&#1087;&#1080;&#1089;&#1086;&#1082;?[/P]
+				</string>
+				<string name="yes">^&#1044;&#1072;, &#1091;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; &#1074;&#1089;&#1077;</string>
+				<string name="no">^&#1053;&#1077;&#1090;, &#1085;&#1077; &#1091;&#1076;&#1072;&#1083;&#1103;&#1090;&#1100; &#1085;&#1080;&#1095;&#1077;&#1075;&#1086;</string>
+			</group>
+
+		</group>
+
+		<!--*****************************************************************
+		**  SpaceMonger's menus, inclidng popups, pulldowns, and toolbars
+		-->
+
+		<!-- Special menu "main" is always shown as a series of buttons
+			 across the top of the main window. -->
+		<menu name="main" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item submenu="scan" icon="2">&#1057;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;</item>
+			<sep/>
+			<item action="open-selected &amp;" icon="18" comment="Open this file or folder --- Enter">&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100;</item>
+			<item action="copymove-selected &amp;" icon="8" comment="Copy/Move selected items to another folder or disk --- C">&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;/&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1089;&#1090;&#1080;&#1090;</item>
+			<item action="hide-selected" icon="10" comment="Hide the selected files from view --- H">&#1057;&#1082;&#1088;&#1099;&#1090;&#1100;</item>
+			<item submenu="hidden" icon="11">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100;</item>
+			<item action="delete-selected &amp;" icon="12" comment="Delete the selected files --- Del">&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100;</item>
+			<sep/>
+			<item action="find-bar toggle" icon="19" comment="Show/hide the &quot;Find Files Bar&quot; --- F3">&#1053;&#1072;&#1081;&#1090;&#1080;</item>
+			<sep/>
+			<item submenu="tools" icon="20">&#1048;&#1085;&#1089;&#1090;&#1088;&#1091;&#1084;&#1077;&#1085;&#1090;&#1099;</item>
+			<sep/>
+			<item action="setup" icon="16" comment="Change SpaceMonger's configuration --- Alt-S">&#1059;&#1089;&#1090;&#1072;&#1085;&#1086;&#1074;&#1082;&#1080;</item>
+			<sep/>
+			<item submenu="help" icon="17">&#1057;&#1087;&#1088;&#1072;&#1074;&#1082;&#1072;</item>
+			<sep style="big" />
+			<item submenu="app" icon="80"></item>
+		</menu>
+
+		<!-- A submenu containing things related to the disk-scan results.  This menu will
+			automatically have a list of scannable disks appended to it. -->
+		<menu name="scan" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="full-rescan" icon="1" comment="Rescan the entire disk; don't simply update">&#1055;&#1086;&#1083;&#1085;&#1086;&#1077; &#1087;&#1086;&#1074;&#1090;&#1086;&#1088;&#1085;&#1086;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077;&tab;Ctrl-F5</item>
+			<item action="refresh-all" icon="1" comment="Rescan and update every file and folder">&#1054;&#1073;&#1085;&#1086;&#1074;&#1080;&#1090;&#1100; &#1074;&#1089;&#1077;&tab;F5</item>
+			<item action="refresh-selected" icon="1" comment="Rescan and update the selected files/folders">&#1054;&#1073;&#1085;&#1086;&#1074;&#1080;&#1090;&#1100; &#1074;&#1099;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077;&tab;Shift-F5</item>
+			<item action="full-stop" icon="89" comment="Stop all disk scanning, including disk watching">&#1054;&#1089;&#1090;&#1072;&#1085;&#1086;&#1074;&#1080;&#1090;&#1100; &#1074;&#1089;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1103;</item>
+			<sep/>
+			<item action="map-select-all" icon="96" comment="Select all files and folders">&#1042;&#1099;&#1073;&#1088;&#1072;&#1090;&#1100; &#1074;&#1089;&#1077;&tab;Ctrl-A</item>
+			<item action="map-select-all-files" icon="91" comment="Select all files, but exclude folders">&#1042;&#1099;&#1073;&#1088;&#1072;&#1090;&#1100; &#1092;&#1072;&#1081;&#1083;&#1099;&tab;Ctrl-Shift-A</item>
+			<item action="map-select-none" icon="95" comment="Deselect anything that's selected">&#1054;&#1090;&#1084;&#1077;&#1085;&#1072; &#1074;&#1099;&#1073;&#1086;&#1088;&#1072;&tab;Esc</item>
+			<sep/>
+			<item action="show-bad-paths" icon="86" comment="Display a list of all folders SpaceMonger couldn't scan">&#1057;&#1087;&#1080;&#1089;&#1086;&#1082; &#1085;&#1077;&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1084;&#1099;&#1093; &#1087;&#1072;&#1087;&#1086;&#1082;...</item>
+		</menu>
+
+		<!-- A generic popup menu containing various external tools. -->
+		<menu name="tools" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="exec (c:/) $(COMSPEC) &amp;" icon="21" comment="Open a command prompt">&#1050;&#1086;&#1084;&#1072;&#1085;&#1076;&#1085;&#1072;&#1103; &#1089;&#1090;&#1088;&#1086;&#1082;&#1072;&tab;Alt-P</item>
+			<sep/>
+			<item action="open desktop &amp;" icon="92" comment="Open the desktop">&#1056;&#1072;&#1073;&#1086;&#1095;&#1080;&#1081; &#1089;&#1090;&#1086;&#1083;&tab;Alt-D</item>
+			<item action="open drives &amp;" icon="22" comment="Open My Computer">&#1052;&#1086;&#1081; &#1082;&#1086;&#1084;&#1087;&#1100;&#1102;&#1090;&#1077;&#1088;&tab;Alt-E</item>
+			<item action="open controls &amp;" icon="25" comment="Open the Windows Control Panel">&#1055;&#1072;&#1085;&#1077;&#1083;&#1100; &#1091;&#1087;&#1088;&#1072;&#1074;&#1083;&#1077;&#1085;&#1080;&#1103;&tab;Alt-A</item>
+			<item action="properties drives &amp;" icon="84" comment="Open System Properties dialog box">&#1057;&#1074;&#1086;&#1081;&#1089;&#1090;&#1074;&#1072;: &#1057;&#1080;&#1089;&#1090;&#1077;&#1084;&#1072;&tab;Win-Pause</item>
+			<item action="open network &amp;" when="winver < winnt" icon="81" comment="Open the Network Neighborhood">&#1057;&#1077;&#1090;&#1077;&#1074;&#1086;&#1077; &#1086;&#1082;&#1088;&#1091;&#1078;&#1077;&#1085;&#1080;&#1077;</item>
+			<item action="open network &amp;" when="winver >= winnt" icon="81" comment="Open the Network Places window">&#1057;&#1077;&#1090;&#1100;</item>
+			<item action="properties network &amp;" when="winver < winnt" icon="85" comment="Open the Network Settings window">&#1057;&#1077;&#1090;&#1077;&#1074;&#1099;&#1077; &#1085;&#1072;&#1089;&#1090;&#1088;&#1086;&#1081;&#1082;&#1080;</item>
+			<item action="properties network &amp;" when="winver >= winnt" icon="85" comment="Open the Network Connections window">&#1057;&#1077;&#1090;&#1077;&#1074;&#1099;&#1077; &#1089;&#1086;&#1077;&#1076;&#1080;&#1085;&#1077;&#1085;&#1080;&#1103;</item>
+			<item action="open bitbucket &amp;" icon="82" comment="Open the Recycle Bin">&#1050;&#1086;&#1088;&#1079;&#1080;&#1085;&#1072;&tab;Alt-B</item>
+			<item action="properties bitbucket &amp;" icon="83" comment="Open the Recycle Bin's Properties dialog box">&#1057;&#1074;&#1086;&#1081;&#1089;&#1090;&#1074;&#1072;: &#1050;&#1086;&#1088;&#1079;&#1080;&#1085;&#1072;</item>
+			<item action="open printers &amp;" icon="13" comment="Open the printers folder">&#1055;&#1088;&#1080;&#1085;&#1090;&#1077;&#1088;&#1099;</item>
+			<sep/>
+			<item action="open fonts &amp;" icon="7" comment="Open the installed-fonts folder">&#1064;&#1088;&#1080;&#1092;&#1090;&#1099;</item>
+			<item action="open favorites &amp;" icon="26" comment="Open your Favorites">&#1048;&#1079;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077;</item>
+			<item action="open profile &amp;" icon="35" comment="Open your profile folder">&#1052;&#1086;&#1081; &#1087;&#1088;&#1086;&#1092;&#1080;&#1083;&#1100;</item>
+			<sep/>
+			<item action="map-network-drive" icon="114" comment="Connect a remote network disk to a local drive letter">^&#1055;&#1086;&#1076;&#1082;&#1083;&#1102;&#1095;&#1077;&#1085;&#1080;&#1077; &#1089;&#1077;&#1090;&#1077;&#1074;&#1086;&#1075;&#1086; &#1076;&#1080;&#1089;&#1082;&#1072;</item>
+			<item action="unmap-network-drive" icon="115" comment="Disconnect a mapped remote network disk">^&#1054;&#1090;&#1082;&#1083;&#1102;&#1095;&#1077;&#1085;&#1080;&#1077; &#1089;&#1077;&#1090;&#1077;&#1074;&#1086;&#1075;&#1086; &#1076;&#1080;&#1089;&#1082;&#1072;</item>
+			<sep/>
+			<item action="exec notepad.exe &amp;" icon="27" comment="Open the Windows Notepad">&#1041;&#1083;&#1086;&#1082;&#1085;&#1086;&#1090;&tab;Alt-N</item>
+			<item action="exec calc.exe &amp;" icon="28" comment="Open the Windows Calculator">&#1050;&#1072;&#1083;&#1100;&#1082;&#1091;&#1083;&#1103;&#1090;&#1086;&#1088;&tab;Alt-C</item>
+			<sep/>
+			<item action="exec (c:/) scandisk.exe &amp;" when="winver < winnt" icon="30" comment="Run ScanDisk to check a disk for errors">&#1055;&#1088;&#1086;&#1074;&#1077;&#1088;&#1082;&#1072; &#1076;&#1080;&#1089;&#1082;&#1072;</item>
+			<item action="chkdsk &amp;" when="winver >= winnt" icon="30" comment="Run &quot;chkdsk&quot; to check a disk for errors">&#1047;&#1072;&#1087;&#1091;&#1089;&#1090;&#1080;&#1090;&#1100; Chkdsk</item>
+			<item action="exec (c:/) defrag.exe &amp;" when="winver < winnt" icon="29" comment="Run Defrag to optimize a disk's performance">&#1044;&#1077;&#1092;&#1088;&#1072;&#1075;&#1084;&#1077;&#1085;&#1090;&#1072;&#1090;&#1086;&#1088;</item>
+			<item action="exec (c:/) mmc.exe $(SYSDIR)/dfrg.msc &amp;" when="winver >= winnt" icon="29" comment="Run Disk Defragmenter to optimize a disk's performance">&#1044;&#1077;&#1092;&#1088;&#1072;&#1075;&#1084;&#1077;&#1085;&#1090;&#1072;&#1090;&#1086;&#1088; &#1044;&#1080;&#1089;&#1082;&#1072;</item>
+		</menu>
+
+		<!-- A menu with options for displaying the help documentation. -->
+		<menu name="help" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="help doc/us/index.html" icon="33" comment="Table of contents for the entire electronic User's Manual">&#1054;&#1075;&#1083;&#1072;&#1074;&#1083;&#1077;&#1085;&#1080;&#1077;&tab;F1</item>
+			<sep/>
+			<item action="help doc/us/intro.html" icon="35" comment="Never used SpaceMonger before?  Learn about it here!">&#1042;&#1074;&#1077;&#1076;&#1077;&#1085;&#1080;&#1077; &#1076;&#1083;&#1103; &#1085;&#1086;&#1074;&#1099;&#1093; &#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1090;&#1077;&#1083;&#1077;&#1081;</item>
+			<item action="help doc/us/whatsnew.html" icon="36" comment="Learn all about the cool new features of 2.1!">&#1063;&#1090;&#1086; &#1085;&#1086;&#1074;&#1086;&#1075;&#1086; &#1074; &#1074;&#1077;&#1088;&#1089;&#1080;&#1080; 2.1</item>
+			<item action="web http://www.sixty-five.cc/sm/faq.php" icon="37" comment="Have a question?  The answer is probably here!">&#1063;&#1072;&#1089;&#1090;&#1086; &#1047;&#1072;&#1076;&#1072;&#1074;&#1072;&#1077;&#1084;&#1099;&#1077; &#1042;&#1086;&#1087;&#1088;&#1086;&#1089;&#1099;</item>
+			<sep/>
+			<item action="help doc/us/keys.html" icon="38" comment="Special keys you can press to make things happen">&#1043;&#1086;&#1088;&#1103;&#1095;&#1080;&#1077; &#1082;&#1083;&#1072;&#1074;&#1080;&#1096;&#1080;</item>
+			<item action="help doc/us/custom.html" icon="39" comment="Change SpaceMonger to suit your needs">&#1053;&#1072;&#1089;&#1090;&#1088;&#1086;&#1081;&#1082;&#1072; &#1080; &#1071;&#1079;&#1099;&#1082;&#1080;</item>
+			<item action="help doc/us/cmdline.html" icon="41" comment="Parameters you can give to SpaceMonger at the command-line">&#1054;&#1087;&#1094;&#1080;&#1080; &#1082;&#1086;&#1084;&#1072;&#1085;&#1076;&#1085;&#1086;&#1081; &#1089;&#1090;&#1088;&#1086;&#1082;&#1080;</item>
+			<sep/>
+			<item action="copyright" icon="80" comment="Copyright, trademark, and version information">&#1054; SpaceMonger...</item>
+		</menu>
+
+		<!-- A menu with application-related options. -->
+		<menu name="app" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="set-enhanced toggle" icon="116" comment="&#1055;&#1077;&#1088;&#1077;&#1082;&#1083;&#1102;&#1095;&#1077;&#1085;&#1080;&#1077; &#1084;&#1077;&#1078;&#1076;&#1091; &#1059;&#1074;&#1077;&#1083;&#1080;&#1095;&#1077;&#1085;&#1085;&#1099;&#1084; &#1080; &#1055;&#1088;&#1086;&#1089;&#1090;&#1099;&#1084; &#1084;&#1077;&#1090;&#1086;&#1076;&#1072;&#1084;&#1080;">&#1059;&#1074;&#1077;&#1083;&#1080;&#1095;&#1077;&#1085;&#1085;&#1099;&#1081; &#1052;&#1077;&#1090;&#1086;&#1076;</item>
+			<sep/>
+			<item action="license-dialog" icon="43" comment="Update or view your license">&#1042;&#1082;&#1083;&#1072;&#1076;&#1082;&#1072; &#1083;&#1080;&#1094;&#1077;&#1085;&#1079;&#1080;&#1080;</item>
+			<sep/>
+			<item action="web http://www.sixty-five.cc/contact.php" icon="98" comment="Contact us!">&#1057;&#1074;&#1103;&#1079;&#1072;&#1090;&#1100;&#1089;&#1103; &#1089;  Sixty-Five...</item>
+			<item action="web http://www.sixty-five.cc/sm/redir/report-bug.php" icon="97" comment="&#1053;&#1072;&#1096;&#1083;&#1080; &#1073;&#1072;&#1075;?  &#1057;&#1086;&#1086;&#1073;&#1097;&#1080;&#1090;&#1077; &#1085;&#1072;&#1084;!">&#1057;&#1086;&#1086;&#1073;&#1097;&#1080;&#1090;&#1100; &#1086;&#1073; &#1086;&#1096;&#1080;&#1073;&#1082;&#1077;...</item>
+			<item action="web http://www.sixty-five.cc/sm/redir/suggest-feature.php" icon="71" comment="Want something new?  Have a good idea?  Tell us!">&#1055;&#1088;&#1077;&#1076;&#1083;&#1086;&#1078;&#1080;&#1090;&#1100; &#1091;&#1083;&#1091;&#1095;&#1096;&#1077;&#1085;&#1080;&#1077;...</item>
+			<item action="web http://www.sixty-five.cc/sm/latest-version.php" icon="81" comment="Click here to find out if a newer version of SpaceMonger is available for download">&#1053;&#1072;&#1083;&#1080;&#1095;&#1080;&#1077; &#1085;&#1086;&#1074;&#1086;&#1081; &#1074;&#1077;&#1088;&#1089;&#1080;&#1080;...</item>
+			<item action="web http://www.sixty-five.cc" icon="79" comment="&#1055;&#1086;&#1089;&#1077;&#1090;&#1080;&#1090;&#1077; &#1085;&#1072;&#1096; &#1089;&#1072;&#1081;&#1090;!">&#1057;&#1072;&#1081;&#1090; Sixty-Five...</item>
+			<sep/>
+			<item action="copyright" icon="80" comment="Copyright, trademark, and version information">&#1054; SpaceMonger...</item>
+		</menu>
+
+		<!-- Special menu "hidden" will automatically have the list of
+			 currently-hidden objects appended to it. -->
+		<menu name="hidden" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="unhide-all" icon="11" comment="Show all hidden files and folders"></item>
+			<sep />
+			<item action="show-free-space toggle" icon="107" comment="Show or hide free space">&#1057;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;&tab;F</item>
+			<item action="show-system-space toggle" icon="86" comment="Show or hide unscanned/hidden space">&#1053;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1090;&#1089;&#1103;/&#1057;&#1082;&#1088;&#1099;&#1090;&#1086;&tab;G</item>
+		</menu>
+
+		<!-- Special menu "map-context-menu" is displayed when the user
+			 right-clicks on a file/folder in the treemap. -->
+		<menu name="map-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="zoom-fit" icon="46" comment="Zoom and pan so that selected items fill the display">^&#1047;&#1072;&#1087;&#1086;&#1083;&#1085;&#1080;&#1090;&#1100; &#1086;&#1082;&#1085;&#1086;&tab;Shift-Z</item>
+			<sep/>
+			<item action="refresh-selected" icon="1" comment="Scan the disk for changes to selected items">^&#1054;&#1073;&#1085;&#1086;&#1074;&#1080;&#1090;&#1100;&tab;Shift-F5</item>
+			<sep/>
+			<item action="zoom-container-selected" icon="4" comment="Zoom and pan so that selected items' containers fill the display">^Zoom To Container&tab;/</item>
+			<item action="zoom-back" icon="42" comment="Go back to previous zoom or position">^&#1053;&#1072;&#1079;&#1072;&#1076; &#1082; &#1087;&#1088;&#1077;&#1076;&#1099;&#1076;&#1091;&#1097;&#1077;&#1084;&#1091; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073;&#1091;&tab;[</item>
+			<item action="zoom-forward" icon="43" comment="Go forward to next zoom or position">^&#1042;&#1087;&#1077;&#1088;&#1077;&#1076; &#1082; &#1089;&#1083;&#1077;&#1076;&#1091;&#1102;&#1097;&#1077;&#1084;&#1091; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073;&#1091;&tab;]</item>
+			<sep/>
+			<item action="open-selected &amp;" icon="18" comment="Open this file or folder">^&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100;&tab;Ctrl-O</item>
+			<item action="open-container-selected &amp;" icon="4" comment="Open the folder that contains this file or folder">&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; ^&#1050;&#1086;&#1085;&#1090;&#1077;&#1081;&#1085;&#1077;&#1088;</item>
+			<item action="exec notepad.exe $(FILE) &amp;" icon="27" comment="Open the highlighted file in Notepad">&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; &#1074; ^&#1041;&#1083;&#1086;&#1082;&#1085;&#1086;&#1090;&#1077;</item>
+			<item action="hide-selected" icon="10" comment="Hide selected items from view">^&#1057;&#1082;&#1088;&#1099;&#1090;&#1100;&tab;H</item>
+			<item action="copymove-selected &amp;" icon="8" comment="Copy/Move selected items to another folder or disk">^&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;/&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1089;&#1090;&#1080;&#1090;&#1100;...&tab;C</item>
+			<sep/>
+			<item action="delete-selected &amp;" icon="12" comment="Delete selected items">^&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100;&tab;Del</item>
+			<sep/>
+			<item action="set-root-selected" icon="24" comment="Change the location to the selected folder and start scanning it">^&#1057;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1087;&#1072;&#1087;&#1082;&#1091;</item>
+			<sep/>
+			<item action="name-clip" icon="9" comment="Copy selected filenames to clipboard">&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1080;&#1084;&#1103; &#1074; Cl^ipboard</item>
+			<item action="properties-selected" icon="47" comment="Display &quot;Properties&quot; tab for selected items">^&#1057;&#1074;&#1086;&#1081;&#1089;&#1090;&#1074;&#1072;&tab;Alt-Enter</item>
+		</menu>
+
+		<!-- Special menu "free-context-menu" is displayed when the user
+			 right-clicks on the free-space chunk in the treemap. -->
+		<menu name="free-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="zoom-back" icon="42" comment="Go back to previous zoom or position">^&#1053;&#1072;&#1079;&#1072;&#1076; &#1082; &#1087;&#1088;&#1077;&#1076;&#1099;&#1076;&#1091;&#1097;&#1077;&#1084;&#1091; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073;&#1091;&tab;[</item>
+			<item action="zoom-forward" icon="43" comment="Go forward to next zoom or position">^&#1042;&#1087;&#1077;&#1088;&#1077;&#1076; &#1082; &#1089;&#1083;&#1077;&#1076;&#1091;&#1102;&#1097;&#1077;&#1084;&#1091; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073;&#1091;&tab;]</item>
+			<sep/>
+			<item action="show-free-space toggle" icon="107" comment="Show or hide the free-space chunk">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; ^&#1057;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086;&tab;F</item>
+		</menu>
+
+		<!-- Special menu "system-context-menu" is displayed when the user
+			 right-clicks on the unscanned-space chunk in the treemap. -->
+		<menu name="system-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="zoom-back" icon="42" comment="Go back to previous zoom or position">^&#1053;&#1072;&#1079;&#1072;&#1076; &#1082; &#1087;&#1088;&#1077;&#1076;&#1099;&#1076;&#1091;&#1097;&#1077;&#1084;&#1091; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073;&#1091;&tab;[</item>
+			<item action="zoom-forward" icon="43" comment="Go forward to next zoom or position">^&#1042;&#1087;&#1077;&#1088;&#1077;&#1076; &#1082; &#1089;&#1083;&#1077;&#1076;&#1091;&#1102;&#1097;&#1077;&#1084;&#1091; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073;&#1091;&tab;]</item>
+			<sep/>
+			<item action="unhide-all" icon="11" comment="&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1074;&#1089;&#1077; &#1089;&#1082;&#1088;&#1099;&#1090;&#1099;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099; &#1080; &#1087;&#1072;&#1087;&#1082;&#1080;">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; ^&#1074;&#1089;&#1077; &#1089;&#1082;&#1088;&#1099;&#1090;&#1099;&#1077; &#1101;&#1083;&#1077;&#1084;&#1077;&#1085;&#1090;&#1099;&tab;Ctrl-H</item>
+			<item action="show-system-space toggle" icon="86" comment="Show or hide the unscanned-space and hidden-space chunks">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; ^&#1053;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1090;&#1089;&#1103;/&#1057;&#1082;&#1088;&#1099;&#1090;&#1086;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086;&tab;G</item>
+			<sep/>
+			<item action="show-bad-paths" icon="86" comment="Display a list of all folders SpaceMonger couldn't scan">&#1057;&#1087;&#1080;&#1089;&#1086;&#1082; &#1085;&#1077;&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1084;&#1099;&#1093; &#1087;&#1072;&#1087;&#1086;&#1082;...</item>
+		</menu>
+
+		<!-- Special menu "sel-context-menu" is displayed when the user
+			 right-clicks on a file/folder in the selection list. -->
+		<menu name="sel-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="sel-deselect" comment="&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; &#1074;&#1099;&#1076;&#1077;&#1083;&#1077;&#1085;&#1085;&#1099;&#1077; &#1101;&#1083;&#1077;&#1084;&#1077;&#1085;&#1090;&#1099; &#1080;&#1079; &#1089;&#1087;&#1080;&#1089;&#1082;&#1072;">&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; &#1080;&#1079; ^&#1089;&#1087;&#1080;&#1089;&#1082;&#1072;&tab;Backspace</item>
+			<item action="sel-deselect-others" comment="Remove the UN-highlighted items from the list">&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; O^thers&tab;Shift-Bkspc</item>
+			<item action="map-select-none" icon="95" comment="Deselect anything that's selected">&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; ^&#1074;&#1089;&#1077;</item>
+			<sep/>
+			<item action="sel-zoom-fit" icon="46" comment="Zoom and pan so that highlighted items fill the display">^&#1047;&#1072;&#1087;&#1086;&#1083;&#1085;&#1080;&#1090;&#1100; &#1086;&#1082;&#1085;&#1086;&tab;Shift-Z</item>
+			<item action="sel-zoom-container-selected" icon="4" comment="Zoom and pan so that highlighted items' containers fill the display">^Zoom To Container&tab;/</item>
+			<sep/>
+			<item action="sel-open-selected &amp;" icon="18" comment="Open the highlighted file or folder">^&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100;&tab;Ctrl-O</item>
+			<item action="sel-open-container-selected &amp;" icon="4" comment="Open the folder that contains this file or folder">&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; ^&#1050;&#1086;&#1085;&#1090;&#1077;&#1081;&#1085;&#1077;&#1088;</item>
+			<item action="exec notepad.exe $(FILE) &amp;" icon="27" comment="Open the highlighted file in Notepad">&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; &#1074; ^&#1041;&#1083;&#1086;&#1082;&#1085;&#1086;&#1090;&#1077;</item>
+			<item action="sel-hide-selected" icon="10" comment="Hide highlighted items from view">^&#1057;&#1082;&#1088;&#1099;&#1090;&#1100;&tab;H</item>
+			<item action="sel-copymove-selected &amp;" icon="8" comment="Copy/Move highlighted items to another folder or disk">^&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;/&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1089;&#1090;&#1080;&#1090;&#1100;...&tab;C</item>
+			<sep/>
+			<item action="sel-delete-selected &amp;" icon="12" comment="Delete highlighted items">^&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100;&tab;Del</item>
+			<sep/>
+			<item action="sel-name-clip" icon="9" comment="Copy selected filenames to clipboard">&#1050;&#1086;&#1087;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1085;&#1072;&#1079;&#1074;&#1072;&#1085;&#1080;&#1103; &#1074; ^&#1041;&#1091;&#1092;&#1077;&#1088;</item>
+			<item action="sel-properties-selected" icon="47" comment="Display &quot;Properties&quot; tab for selected items">^&#1057;&#1074;&#1086;&#1081;&#1089;&#1090;&#1074;&#1072;&tab;Alt-Enter</item>
+		</menu>
+
+		<!-- Special menu "file-context-menu" is displayed when the user
+			 right-clicks on a file/folder anywhere else -->
+		<menu name="file-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="open $(FILE) &amp;" icon="18" comment="Open this file or folder in the Windows Explorer">^&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100;</item>
+			<sep/>
+			<item action="set-root $(FILE)" icon="24" comment="Change the location to the selected folder and start scanning it">^&#1057;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1087;&#1072;&#1087;&#1082;&#1091;</item>
+			<item action="fav-add $(FILE)" icon="57" comment="Add this location to the favorites">&#1044;&#1086;&#1073;&#1072;&#1074;&#1080;&#1090;&#1100; &#1074; ^&#1048;&#1079;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077;</item>
+			<sep/>
+			<item action="properties $(FILE)" icon="47" comment="Display &quot;Properties&quot; tab for selected items">^&#1057;&#1074;&#1086;&#1081;&#1089;&#1090;&#1074;&#1072;</item>
+		</menu>
+
+		<!-- Special menu "disk-context-menu" is displayed when the user
+			 right-clicks on a disk in the drive bar -->
+		<menu name="disk-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="open $(FILE) &amp;" icon="18" comment="&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; &#1101;&#1090;&#1086;&#1090; &#1076;&#1080;&#1089;&#1082; &#1074; &#1055;&#1088;&#1086;&#1074;&#1086;&#1076;&#1085;&#1080;&#1082;&#1077; Windows">^&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100;</item>
+			<sep/>
+			<item action="set-root $(FILE)" icon="24" comment="Change the location to the selected disk and start scanning it">^&#1057;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1076;&#1080;&#1089;&#1082;</item>
+			<item action="fav-add $(FILE)" icon="57" comment="Add this location to the favorites">&#1044;&#1086;&#1073;&#1072;&#1074;&#1080;&#1090;&#1100; &#1074; ^&#1048;&#1079;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077;</item>
+			<sep/>
+			<item action="map-network-drive" icon="114" comment="Connect a remote network disk to a local drive letter">^&#1055;&#1086;&#1076;&#1082;&#1083;&#1102;&#1095;&#1080;&#1090;&#1100; &#1089;&#1077;&#1090;&#1077;&#1074;&#1086;&#1081; &#1076;&#1080;&#1089;&#1082;</item>
+			<item action="unmap-network-drive" icon="115" comment="Disconnect a mapped remote network disk">^&#1054;&#1090;&#1082;&#1083;&#1102;&#1095;&#1080;&#1090;&#1100; &#1089;&#1077;&#1090;&#1077;&#1074;&#1086;&#1081; &#1076;&#1080;&#1089;&#1082;</item>
+			<sep/>
+			<item action="properties $(FILE)" icon="47" comment="Display &quot;Properties&quot; tab for this disk">^&#1057;&#1074;&#1086;&#1081;&#1089;&#1090;&#1074;&#1072;</item>
+		</menu>
+
+		<!-- Special menu "fav-context-menu" is displayed when the user
+			 right-clicks on an entry in the favorites bar -->
+		<menu name="fav-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="open $(FILE) &amp;" icon="18" comment="Open this disk/folder in the Windows Explorer">^&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100;</item>
+			<sep/>
+			<item action="set-root $(FILE)" icon="24" comment="Change the location to the selected disk/folder and start scanning it">^&#1057;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1087;&#1072;&#1087;&#1082;&#1091;</item>
+			<item action="fav-remove-sel" icon="58" comment="Remove this location">^&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100;</item>
+			<sep/>
+			<item action="properties $(FILE)" icon="47" comment="Display &quot;Properties&quot; tab for this disk/folder">^&#1057;&#1074;&#1086;&#1081;&#1089;&#1090;&#1074;&#1072;</item>
+		</menu>
+
+		<!-- Special menu "recent-context-menu" is displayed when the user
+			 right-clicks on an entry in the recent bar -->
+		<menu name="recent-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="open $(FILE) &amp;" icon="18" comment="&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100; &#1101;&#1090;&#1086;&#1090; &#1076;&#1080;&#1089;&#1082;/&#1087;&#1072;&#1087;&#1082;&#1091; &#1074; &#1055;&#1088;&#1086;&#1074;&#1086;&#1076;&#1085;&#1080;&#1082;&#1077;">^&#1054;&#1090;&#1082;&#1088;&#1099;&#1090;&#1100;</item>
+			<sep/>
+			<item action="set-root $(FILE)" icon="24" comment="Change the location to the selected disk/folder and start scanning it">^&#1057;&#1082;&#1072;&#1085;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100; &#1087;&#1072;&#1087;&#1082;&#1091;</item>
+			<item action="fav-add $(FILE)" icon="57" comment="&#1044;&#1086;&#1073;&#1072;&#1074;&#1080;&#1090;&#1100; &#1101;&#1090;&#1086; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077; &#1074; &#1048;&#1079;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077;">&#1044;&#1086;&#1073;&#1072;&#1074;&#1080;&#1090;&#1100; &#1074; ^&#1048;&#1079;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077;</item>
+			<item action="recent-remove-sel" icon="58" comment="&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; &#1101;&#1090;&#1086; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077;">&#1059;^&#1076;&#1072;&#1083;&#1080;&#1090;&#1100;</item>
+			<sep/>
+			<item action="properties $(FILE)" icon="47" comment="Display &quot;Properties&quot; tab for this disk/folder">^&#1057;&#1074;&#1086;&#1081;&#1089;&#1090;&#1074;&#1072;</item>
+		</menu>
+
+		<!-- Special menu "pie-context-menu" is displayed when the user
+			 right-clicks on a slice in the pie chart -->
+		<menu name="pie-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="pie-select" comment="Select all files within this slice">^&#1042;&#1099;&#1073;&#1088;&#1072;&#1090;&#1100; &#1101;&#1090;&#1080; &#1092;&#1072;&#1081;&#1083;&#1099;</item>
+			<item action="pie-select-others" comment="Select all files in all other slices">&#1042;&#1099;&#1073;&#1088;&#1072;&#1090;&#1100; &#1074;&#1089;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099; ^&#1053;&#1077; &#1074; &#1101;&#1090;&#1086;&#1084; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088;&#1077;</item>
+			<sep/>
+			<item action="pie-addsel" comment="Add all files within this slice to selection">^&#1044;&#1086;&#1073;&#1072;&#1074;&#1080;&#1090;&#1100; &#1101;&#1090;&#1080; &#1092;&#1072;&#1081;&#1083;&#1099; &#1074; &#1074;&#1099;&#1073;&#1086;&#1088;&#1082;&#1091;</item>
+			<item action="pie-addsel-others" comment="Add all files in all other slices to selection">&#1044;&#1086;&#1073;&#1072;^&#1074;&#1080;&#1090;&#1100; &#1074;&#1089;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099; &#1085;&#1077; &#1074; &#1101;&#1090;&#1086;&#1084; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088;&#1077;</item>
+			<sep/>
+			<item action="pie-hide" comment="Hide all files within this slice">&#1057;&#1082;^&#1088;&#1099;&#1090;&#1100; &#1101;&#1090;&#1080; &#1092;&#1072;&#1081;&#1083;&#1099;</item>
+			<item action="pie-hide-others" comment="&#1057;&#1082;&#1088;&#1099;&#1090;&#1100; &#1074;&#1089;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099; &#1074;&#1086; &#1074;&#1089;&#1077;&#1093; &#1076;&#1088;&#1091;&#1075;&#1080;&#1093; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088;&#1072;&#1093;">&#1057;&#1082;&#1088;&#1099;&#1090;&#1100; &#1074;&#1089;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099; &#1053;&#1077; &#1074; &#1101;&#1090;&#1086;&#1084; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088;&#1077;</item>
+			<sep/>
+			<item action="map-select-none" comment="Deselect anything that's selected">&#1054;&#1090;&#1084;&#1077;&#1085;&#1072; &#1074;&#1099;&#1073;&#1086;&#1088;&#1072;</item>
+		</menu>
+
+		<!-- Special menu "pie-system-context-menu" is displayed when the user
+			 right-clicks on the unscanned-space slice in the pie chart. -->
+		<menu name="pie-system-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="unhide-all" icon="11" comment="Show all hidden files and folders">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; ^&#1074;&#1089;&#1077; &#1089;&#1082;&#1088;&#1099;&#1090;&#1099;&#1077; &#1101;&#1083;&#1077;&#1084;&#1077;&#1085;&#1090;&#1099;&tab;Ctrl-H</item>
+			<item action="show-system-space toggle" icon="86" comment="Show or hide the unscanned-space and hidden-space chunks">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; ^&#1053;&#1077; &#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1090;&#1089;&#1103;/&#1057;&#1082;&#1088;&#1099;&#1090;&#1086; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086;&tab;G</item>
+			<sep/>
+			<item action="show-bad-paths" icon="86" comment="Display a list of all folders SpaceMonger couldn't scan">&#1057;&#1087;&#1080;&#1089;&#1086;&#1082; &#1085;&#1077;&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1084;&#1099;&#1093; &#1087;&#1072;&#1087;&#1086;&#1082;...</item>
+		</menu>
+
+		<!-- Special menu "pie-free-context-menu" is displayed when the user
+			 right-clicks on the free-space slice in the pie chart. -->
+		<menu name="pie-free-context-menu" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="show-free-space toggle" icon="107" comment="Show or hide the free-space chunk">&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; ^&#1057;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086;&tab;F</item>
+		</menu>
+
+		<!-- Special menu "map-toolbar" is always shown as a toolbar down
+			 the left side of any of the three map displays. -->
+		<menu name="map-toolbar" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="select-tool" icon="48" comment="&#1042;&#1099;&#1073;&#1086;&#1088; &#1080;&#1085;&#1089;&#1090;&#1088;&#1091;&#1084;&#1077;&#1085;&#1090;&#1072; --- S"></item>
+			<item action="power-select" icon="94" comment="Toggle power-select mode --- Shift-S"></item>
+			<item action="zoom-tool" icon="3" comment="&#1052;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073; --- Z"></item>
+			<item action="pan-tool" icon="59" comment="&#1057;&#1076;&#1074;&#1080;&#1075; --- A"></item>
+			<sep/>
+			<item action="zoom-in" icon="44" comment="&#1059;&#1074;&#1077;&#1083;&#1080;&#1095;&#1080;&#1090;&#1100; &#1074;&#1076;&#1074;&#1086;&#1077; &times; &#1090;&#1077;&#1082;&#1091;&#1097;&#1080;&#1081; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073; --- Plus"></item>
+			<item action="zoom-out" icon="45" comment="&#1059;&#1084;&#1077;&#1085;&#1100;&#1096;&#1080;&#1090;&#1100;: &frac12; &times; &#1090;&#1077;&#1082;&#1091;&#1097;&#1080;&#1081; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073; --- Minus"></item>
+			<item action="zoom-fit" icon="46" comment="&#1047;&#1072;&#1087;&#1086;&#1083;&#1085;&#1080;&#1090;&#1100; &#1074;&#1099;&#1073;&#1088;&#1072;&#1085;&#1085;&#1099;&#1084; &#1074;&#1089;&#1077; &#1086;&#1082;&#1085;&#1086; --- Shift-Z"></item>
+			<item action="zoom-container-selected" icon="4" comment="Zoom and pan so that selected items' containers fill the display --- /"></item>
+			<item action="zoom-full" icon="5" comment="Zoom all the way out --- Shift-A"></item>
+			<sep/>
+			<item action="zoom-back" icon="42" comment="&#1053;&#1072;&#1079;&#1072;&#1076; &#1082; &#1087;&#1088;&#1077;&#1076;&#1099;&#1076;&#1091;&#1097;&#1077;&#1084;&#1091; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073;&#1091; &#1080;&#1083;&#1080; &#1087;&#1086;&#1079;&#1080;&#1094;&#1080;&#1080; --- ["></item>
+			<item action="zoom-forward" icon="43" comment="&#1042;&#1087;&#1077;&#1088;&#1077;&#1076; &#1082; &#1089;&#1083;&#1077;&#1076;&#1091;&#1102;&#1097;&#1077;&#1084;&#1091; &#1084;&#1072;&#1089;&#1096;&#1090;&#1072;&#1073;&#1091; &#1080;&#1083;&#1080; &#1087;&#1086;&#1079;&#1080;&#1094;&#1080;&#1080; --- ]"></item>
+			<sep/>
+			<item action="show-free-space toggle" icon="107" comment="&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1089;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086; --- F"></item>
+			<item action="show-system-space toggle" icon="86" comment="&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1085;&#1077;&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1084;&#1086;&#1077;/&#1089;&#1082;&#1088;&#1099;&#1090;&#1086;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086; --- G"></item>
+			<sep/>
+			<item action="physical-map" icon="50" comment="&#1060;&#1080;&#1079;&#1080;&#1095;&#1077;&#1089;&#1082;&#1072;&#1103; &#1082;&#1072;&#1088;&#1090;&#1072;: &#1054;&#1088;&#1075;&#1072;&#1085;&#1080;&#1079;&#1091;&#1077;&#1090; &#1092;&#1072;&#1081;&#1083;&#1099; &#1087;&#1086; &#1080;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1085;&#1080;&#1102; &#1092;&#1080;&#1079;&#1080;&#1095;&#1077;&#1089;&#1082;&#1086;&#1075;&#1086; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1072;"></item>
+			<item action="logical-map" icon="51" comment="&#1051;&#1086;&#1075;&#1080;&#1095;&#1077;&#1089;&#1082;&#1072;&#1103; &#1082;&#1072;&#1088;&#1090;&#1072;: &#1054;&#1088;&#1075;&#1072;&#1085;&#1080;&#1079;&#1091;&#1077;&#1090; &#1092;&#1072;&#1081;&#1083;&#1099; &#1087;&#1086; &#1080;&#1093; &#1086;&#1095;&#1077;&#1074;&#1080;&#1076;&#1085;&#1099;&#1084; &#1088;&#1072;&#1079;&#1084;&#1077;&#1088;&#1072;&#1084;"></item>
+			<item action="uniform-map" icon="52" comment="Uniform Map: &#1054;&#1090;&#1086;&#1073;&#1088;&#1072;&#1078;&#1072;&#1077;&#1090; &#1074;&#1089;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099; &#1082;&#1072;&#1082; &#1077;&#1089;&#1090;&#1100;"></item>
+			<item action="log-map" icon="34" comment="Log Map: &#1054;&#1090;&#1086;&#1073;&#1088;&#1072;&#1078;&#1072;&#1077;&#1090; &#1074;&#1089;&#1077; &#1092;&#1072;&#1081;&#1083;&#1099; &#1082;&#1072;&#1082; &#1077;&#1089;&#1090;&#1100;, &#1085;&#1086; &#1073;&#1086;&#1083;&#1100;&#1096;&#1080;&#1077; &#1095;&#1091;&#1090;&#1100; &#1082;&#1088;&#1091;&#1087;&#1085;&#1077;&#1077;"></item>
+			<item action="dirweighted-map" icon="113" comment="&#1050;&#1072;&#1088;&#1090;&#1072; &#1087;&#1072;&#1087;&#1086;&#1082;: &#1054;&#1090;&#1086;&#1073;&#1088;&#1072;&#1078;&#1072;&#1077;&#1090; &#1087;&#1072;&#1087;&#1082;&#1080; &#1073;&#1086;&#1083;&#1100;&#1096;&#1080;&#1084;&#1080; &#1080; &#1092;&#1072;&#1081;&#1083;&#1099; &#1084;&#1072;&#1083;&#1099;&#1084;&#1080;"></item>
+		</menu>
+
+		<!-- Special menu "piechart-toolbar" is displayed beside the pie chart. -->
+		<menu name="piechart-toolbar" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="show-used-slice toggle" icon="105" comment="&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088; &#1076;&#1088;&#1091;&#1075;&#1086;&#1077;-&#1080;&#1089;&#1087;&#1086;&#1083;&#1100;&#1079;&#1086;&#1074;&#1072;&#1085;&#1086;&#1077;-&#1087;&#1088;&#1086;&#1089;&#1090;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086; --- H"></item>
+			<item action="show-system-space toggle" icon="86" comment="&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088;&#1072; &#1085;&#1077;&#1089;&#1082;&#1072;&#1085;&#1080;&#1088;&#1091;&#1077;&#1084;&#1086;&#1077;/&#1089;&#1082;&#1088;&#1099;&#1090;&#1086;&#1077; --- G"></item>
+			<item action="show-free-space toggle" icon="107" comment="&#1055;&#1086;&#1082;&#1072;&#1079;&#1072;&#1090;&#1100; &#1089;&#1077;&#1082;&#1090;&#1086;&#1088; &#1089;&#1074;&#1086;&#1073;&#1086;&#1076;&#1085;&#1086;&#1077; &#1087;&#1088;&#1086;&#1089;&#1090;&#1088;&#1072;&#1085;&#1089;&#1090;&#1074;&#1086; --- F"></item>
+		</menu>
+
+		<!-- Special menu "favorites-toolbar" is always shown as a toolbar across
+			 the top of the favorites list. -->
+		<menu name="favorites-toolbar" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="fav-add-current" icon="57" comment="&#1044;&#1086;&#1073;&#1072;&#1074;&#1080;&#1090;&#1100; &#1090;&#1077;&#1082;&#1091;&#1097;&#1077;&#1077; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077;"></item>
+			<item action="fav-remove-sel" icon="58" comment="&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; &#1074;&#1099;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077;/&#1088;&#1072;&#1079;&#1076;&#1077;&#1083;&#1080;&#1090;&#1077;&#1083;&#1100;"></item>
+			<item action="fav-add-sep" icon="90" comment="&#1044;&#1086;&#1073;&#1072;&#1074;&#1080;&#1090;&#1100; &#1088;&#1072;&#1079;&#1076;&#1077;&#1083;&#1080;&#1090;&#1077;&#1083;&#1100;"></item>
+			<sep/>
+			<item action="fav-remove-all" icon="89" comment="&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; &#1048;&#1079;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077;"></item>
+		</menu>
+
+		<!-- Special menu "recent-toolbar" is always shown as a toolbar across
+			 the top of the recent list. -->
+		<menu name="recent-toolbar" icons="../icons/toolbar.tga" icon-height="16" icon-width="16">
+			<item action="recent-remove-sel" icon="58" comment="&#1059;&#1076;&#1072;&#1083;&#1080;&#1090;&#1100; &#1074;&#1099;&#1073;&#1088;&#1072;&#1085;&#1085;&#1086;&#1077; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077;"></item>
+			<sep/>
+			<item action="recent-remove-all" icon="89" comment="&#1054;&#1095;&#1080;&#1089;&#1090;&#1080;&#1090;&#1100; &#1089;&#1087;&#1080;&#1086;&#1082; &#1087;&#1088;&#1077;&#1076;&#1099;&#1076;&#1091;&#1097;&#1080;&#1093; &#1088;&#1072;&#1089;&#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1081;"></item>
+		</menu>
+
+	</group>
+
+
+	<!--*****************************************************************
+	**  END SPACEMONGER-SPECIFIC SECTION
+	*****************************************************************-->
+
+
+</lang-database>

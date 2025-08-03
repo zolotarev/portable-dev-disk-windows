@@ -1,0 +1,31 @@
+REGEDIT4
+
+;--------------- Windows registry file -----------;
+;  File created by Neo Utilities - Tweak Manager  ;
+;---------- Copyright 2005 Kostenjuk K.V. --------;
+;--------------- http://www.neo.twi.ru -----------;
+
+;Показывать подсказки для кнопок в заголовке окна
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:80,01,32,90
+
+;Плавное исчезновение меню
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:80,01,32,90
+
+;Плавное исчезновение выбора
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:80,01,32,90
+
+;Плавное появление посказок
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:80,01,32,90
+
+;Плавное исчезновение посказок
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:80,01,32,90
+
+;Тень курсора
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"UserPreferencesMask"=hex:80,01,32,90
+

@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=instr
+Languages=english,russian 
+
+[English]
+name=Disable User Tracking
+instr_title=Disable User Tracking
+instr_info=This setting stops Windows from recording user tracking information including which applications a user runs and which files and documents are being accessed. Note: If this restriction is enabled customized menus and other features that require user tracking information are disabled.
+restrictions=You may need to log-off for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=Security
+2=Restrictions
+
+[Russian]
+name=Отключить слежение Windows XP за пользователем
+instr_title=Отключить слежение Windows XP за пользователем
+instr_info=Windows XP постоянно записывает действия пользователя, какие программы он запускал, какие открывал документы и т.д. В целях безопасности данную опцию можно отключить. Примечание: НЕ БУДЕТ СОХРАНЯТЬСЯ список часто вызываемых программ (в меню Пуск), недавние документы и пр.
+restrictions=Чтобы изменения вступили войдите в сиситему еще раз.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Безопасность
+2=Запреты
+
+[instr]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoInstrumentation
+valtype=REG_DWORD
+valtrue=1
+Default=0

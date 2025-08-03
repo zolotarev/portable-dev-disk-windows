@@ -1,0 +1,5 @@
+{
+	"go.shortcut.description": "Go 扩展配置",
+	"go-helper.enableGoModulesIntegration.description": "启用 Go Modules 集成。",
+	"go-helper.enableGoModulesIntegration.description2": "使用 Go 模块时，自动配置 `GO111MODULE`。"
+}

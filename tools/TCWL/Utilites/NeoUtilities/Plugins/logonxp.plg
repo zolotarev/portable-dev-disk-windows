@@ -1,0 +1,98 @@
+[main]
+version=2.3
+date=06.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP
+objects=logontype,switch,Administrator,alterlogon,DishotmailMess
+languages=english,russian 
+
+[english]
+name=Windows XP welcome screen
+logontype_title=Don't Use Windows XP welcome screen
+logontype_info=This setting controls which type of logon screen is shown, either the classic Windows NT/2000 format or the Windows XP welcome screen.Note: Using the classic logon method will also disable the use of fast user switching, where applications remain active in other users sessions.
+switch_title=Enable Fast User Switching 
+switch_info=Fast user switching allows you to quickly switch to another user account without having to close any programs. This setting controls whether fast user switching is available. Note: Windows XP users must use the standard Welcome Screen logon method.
+alterlogon_title=Alternative Windows XP welcome screen
+alterlogon_info=
+DishotmailMess_title=Disable the Unread Mail Message on the Welcome Screen
+DishotmailMess_info=If you have a hotmail account and are using Windows Messenger, Windows Messenger will from time to time check your hotmail account for new messages. This setting can be used to remove the message on the Windows Welcome screen showing the number of unread e-mails.
+administrator_title=Show Administrator on the Welcome Screen
+administrator_info=When logging into Windows the Administrator account is not normally available on the Welcome screen. This tweak adds it to the Welcome screen and allows you to login like a normal account. Note: This tweak will not work if you have renamed the Administrator account.
+Restriction=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\Login
+1=Dialogs
+
+[russian]
+name=Экран приветствия Windows XP
+logontype_title=Запретить новый вид экрана приветствия XP
+logontype_info=Если параметр выключен то при логине вы увидите Экран приветствия в стиле Windows XP, если параметр включен то окно логина будет имет обычный классический вид как в Windows NT/2000. Эта политика работает только в тех случаях, когда компьютер не входит в домен.
+switch_title=Разрешить быстрое переключение пользователей
+switch_info=Быстрое переключение пользователей позволяет сменить пользователя без закрытия открытых программ.
+alterlogon_title=Альтернативный Экран приветствия Windows XP
+alterlogon_info=Существует возможность замены экрана приветствия без модификации самого файла logonui.exe, в котором содержится внешний вид экрана. Для этого скачайте из интернета или создайте самостоятельно такой экран. Затем укажите в этом поле полный путь к новому файлу экрана.
+DishotmailMess_title=Запретить показ кол-ва непрочитанных сообщений Windows Messenger
+DishotmailMess_info=Если вы имеете аккаунт hotmail и используете Windows Messenger, то по умолчанию в окне приветствия показывается кол-во непрочитанных сообщений. Чтобы отключить показ кол-ва сообщений используйте этот параметр.
+administrator_title=Показывать аккаунт Администратора в окне Приветствия
+administrator_info=Этот параметр позволяет получить полный доступ в систему если вы забыли пароль:). Этот параметр не будет работать если вы переименовали аккаунт администратора.
+Restriction=Перезагрузите Windows или Войдите под другим именем.
+
+[russian_subjects]
+0=Система\Логин
+1=Диалоги
+
+[logontype]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=LogonType
+valtype=REG_DWORD
+valtrue=0
+valfalse=1
+default=0
+recommended=1
+dbllist=switch,alterlogon,DishotmailMess,administrator
+dblvalue=1
+
+[switch]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=AllowMultipleTSSessions
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+recommended=1
+
+[alterlogon]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+valtype=reg_expand_sz
+ValName=UIHost
+default=logonui.exe
+delete_value_if_empty=1
+dialogbutton=open_file
+dialogfiltr=Exectable files *.exe|*.exe
+
+[DishotmailMess]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\UnreadMail
+ValName=MessageExpiryDays
+valtype=REG_DWORD
+valtrue=0
+valfalse=3
+default=0
+recommended=1
+
+[administrator]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon\SpecialAccounts\UserList
+ValName=Administrator
+valtype=REG_DWORD
+valtrue=1
+Default=0

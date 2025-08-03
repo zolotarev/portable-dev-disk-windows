@@ -1,0 +1,211 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=classicshell,dontsavesett,fon,smallicons,nocustom,noshowhide,nofilemenu,showhidden,showall,nooptions,dontprettypath,autoexpandtree,display
+flags=
+Languages=english,russian 
+
+[english]
+name=Explorer Restrictions
+info=
+ClassicShell_title=Force Windows to Use the Classic Desktop
+ClassicShell_info=This tweak disables the various enhanced features of the Windows shell which are included in newer releases of Windows and Internet Explorer. It will remove features including Active Desktop, Web view, thumbnail views and the quick launch toolbar. Note: Requires Internet Explorer 4.0 or greater.
+fon_title=Background Bitmap on Explorer Toolbars
+fon_info=This tweak allows you to choose a a bitmap image to display as the background for the explorer toolbars.
+smallicons_title=Use small icons on the Explorer Toolbar
+smallicons_info=
+nocustom_title=Disable the Ability to Customize Toolbars
+nocustom_info=By right clicking on a toolbar you are usually given the option to Customize, which allows you to change which functions are available from the toolbar. This tweak allows you to disable that function.
+noshowhide_title=Remove the Option to Change or Hide Toolbars
+noshowhide_info=By default users are able to select which toolbars are displayed either be right clicking the toolbar itself, or by changing the options from the View menu. This tweak locks the toolbars, removing the ability to change which are displayed.
+nofilemenu_title=Remove File Menu from Explorer
+nofilemenu_info=This setting is used to Remove the File option from the Explorers toolbar.
+nooptions_title=Disable Folder Options Menu
+nooptions_info=This tweak allows you to hide the Folder Options function from the folder Tools menu. Allowing you to restrict access to numerous advanced folder features. Log-off or restart Windows for the changes to take effect.
+showhidden_title=Show Hidden Operating System Files
+showhidden_info=This setting controls whether the normally hidden operating system files should be displayed when using explorer to browse the file system.
+showall_title=Show Hidden Folders and Files
+showall_info=This setting controls whether hidden files and folders are displayed in explorer when browsing the file system.
+dontsavesett_title=Disable Save Settings at Exit
+dontsavesett_info=When Windows exits it normally saves the desktop layout, including icon location, appearance and other parameters. This setting disables any changes from being saved therefore allowing you to preserve a configured layout.
+dontprettypath_title=Show File and Folder Names Using the Correct Case
+dontprettypath_info=Some versions of Windows will attempt to adjust the capitalization of files and folders that are in all uppercase to make them more visually pleasing. For example, if you create a folder named "C:\ALLINCAPS" Windows will actually display it as "C:\Allincaps". This feature can be disabled using this tweak.
+display_title=Explorer
+autoexpandtree_title=Automatically Expand Folders in Explorer
+autoexpandtree_info=When using Windows Explorer the selected folder is automatically expanded in the left-hand folder list. This setting allows you to control that functionality.
+restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Restrictions
+
+[Russian]
+name=Запреты Проводника
+info=
+ClassicShell_title=Использовать классический вид в Проводнике
+ClassicShell_info=Проводник Windows содержит пункты меню, как Переход и Избранное, которые отражают новые Web-возможности Windows. Если нет необходимости использовать новые возможности, то можно использовать классический стиль окон оболочки и проводника. Этот параметр работает при установленном Internet Explore 4.0 и выше.
+fon_title=Фон Панели инструментов
+fon_info=Этот параметр дает вам возможность установки своего фона для панели инструментов в Проводнике. Здесь укажите полное имя BMP-файла с нужной картинкой - она и замостится мозаикой на панелях окон. Для возврата к обычному виду панели инструментов просто оставьте это поле чистым.
+smallicons_title=Использовать маленькие иконки на панели инструментов
+smallicons_info=По умолчанию размер иконок на панели инструментов проводника нельзя изменить. Этот параметр позволит уменьшить размер иконок.
+nocustom_title=Запретить настройку панели инструментов
+nocustom_info=Если щелкнуть правой кнопкой мыши на панели инструментов, то появлятся всплывающее меню, содержащее пункт Настройка, который позволяте настраивать панель инструментов. Чтобы скрыть этот пункт поставьте этот параметр.
+noshowhide_title=Удалить возможность изменять и скрывать панели инструментов
+noshowhide_info=По умолчанию пользователи могут выбрать какие панели инструментов будут показываться правым щелчком мыши на панели, или изменив параметры в меню Вид. Этот параметр блокирует анели инструментов и не позволяет изменять их вид.
+nofilemenu_title=Удалить пункт меню "Файл" из Проводника
+nofilemenu_info=Удаляет пункт меню "Файл" из Проводника. Также будет удален этот пункт из окна Мои документы, Internet Explorer и других мест, использующих оболочку Windows. Для возврата к первоначальному виду требуется перезагрузить Проводник.
+nooptions_title=Удалить пункт Свойства папки
+nooptions_info=Удаляет пункт Свойства папки из меню Проводника, а также апплет из Панели управления.После перезагрузки пункт Свойства папки исчезнет из меню Проводника и из Панели управления. Примечание: В Windows 98 Свойства папки находились не на Панели управления, а в меню Настройка кнопки Пуск.
+showhidden_title=Показывать скрытые системные файлы
+showhidden_info=Показывать скрытые системные файлы в проводнике по умолчанию.
+showall_title=Показывать скрытые файлы и папки
+showall_info=This setting controls whether hidden files and folders are displayed in explorer when browsing the file system.
+dontsavesett_title=Отключить сохранение параметров настройки при выходе
+dontsavesett_info=Обычно, при выходе Windows сохраняет настольную конфигурацию, включая расположение значков, вид и т.д. Этот параметр отключает сохранение изменений этих настроек. Такая функция может быть полезна, как в безопасной среде, так и тогда, когда Вы не хотите, чтобы другие люди изменили любимый вид Вашего Рабочего стола.
+dontprettypath_title=Учитывать регистр при показе файлов и папок
+dontprettypath_info=Некоторые версии Windows пытаются регулировать регистр файлов и папок, показывая их только в одном регистре. Например, если Вы создаете папку с названнием "C:\ALLINCAPS" то Проводник отобразит это как "C:\Allincaps". Эта особенность может быть отключена.
+display_title=Проводник
+autoexpandtree_title=Автоматически раскрывать папки в дереве каталогов
+autoexpandtree_info=При включении этого параметра при выделении папки в дереве каталогов она автоматически будет раскрываться.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[Russian_subjects]
+0=Система\Проводник
+1=Запреты
+
+[ClassicShell]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=ClassicShell
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[fon]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\SOFTWARE\Microsoft\Internet Explorer\Toolbar
+ValName=BackBitmapShell
+dialogbutton=open_picture
+default=
+
+[smallicons]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+ValName=SmallIcons
+valtype=REG_SZ
+ValTrue=Yes
+Valfalse=No
+CaseSensitivity=0
+Default=0
+recommended=1
+
+[nocustom]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoToolbarCustomize
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[noshowhide]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoBandCustomize
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[nofilemenu]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoFileMenu
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[nooptions]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoFolderOptions
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[showhidden]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=ShowSuperHidden
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+recommended=1
+
+[showall]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=Hidden
+valtype=REG_DWORD
+ValTrue=1
+Valfalse=2
+Default=0
+recommended=1
+
+[dontsavesett]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoSaveSettings
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+recommended=0
+
+[dontprettypath]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=DontPrettyPath
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+recommended=1
+
+[autoexpandtree]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=FriendlyTree
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+recommended=1
+
+
+[Display]
+Type=button
+run=explorer.exe

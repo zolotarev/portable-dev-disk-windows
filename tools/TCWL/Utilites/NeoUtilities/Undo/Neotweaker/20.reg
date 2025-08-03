@@ -1,0 +1,11 @@
+REGEDIT4
+
+;--------------- Windows registry file -----------;
+;  File created by Neo Utilities - Tweak Manager  ;
+;---------- Copyright 2005 Kostenjuk K.V. --------;
+;--------------- http://www.neo.twi.ru -----------;
+
+;Назначение функции Double click
+[HKEY_LOCAL_MACHINE\SOFTWARE\Logitech\MouseWare\CurrentVersion\SerialV\DoubleClick]
+@="001"
+

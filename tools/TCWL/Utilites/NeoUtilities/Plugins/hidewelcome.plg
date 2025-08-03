@@ -1,0 +1,45 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=hidewelcome,welcomebutton
+languages=english,russian 
+flags=
+
+[english]
+name=Hide the Welcome Screen
+hidewelcome_title=Hide the Welcome Screen
+hidewelcome_info=This setting hides the welcome screen that is normally displayed each time the user logs on to Windows 2000 or XP Professional. Users can still display the welcome screen by selecting it on the Start menu or by typing "Welcome" in the Run dialog box.
+welcomebutton_title=Show Welcome window
+Restriction=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Login
+1=Dialogs
+
+[russian]
+name=Не показывать Окно "Первое знакомство"
+hidewelcome_title=Не показывать Окно "Первое знакомство" при первом входе в систему
+hidewelcome_info=Этот параметр прячет окно "Первое знакомство" которое по умолчанию отображается каждый раз при первом входе пользователя в систему Windows 2000 или XP Professional. Пользователи все равно смогут открыть окно приветствия, выбрав соответствующую команду в меню "Пуск" или введя команду "Welcome" в диалоговом окне "Выполнить". Эта политика применяется только для Windows 2000 Professional и Windows XP Professional.
+welcomebutton_title=Показать окно "Первое знакомство"
+Restriction=Перезагрузите Windows.
+
+[russian_subjects]
+0=Система\Логин
+1=Диалоги
+
+[hidewelcome]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoWelcomeScreen
+valtype=REG_DWORD
+valtrue=1
+Default=0
+recommended=1
+
+[welcomebutton]
+type=button
+run=welcome

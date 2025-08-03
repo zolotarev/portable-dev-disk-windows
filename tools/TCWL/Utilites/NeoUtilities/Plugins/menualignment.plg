@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=menualigment
+Languages=english,russian 
+
+[English]
+name=Change the Alignment of Drop-Down Menus
+menualigment_title=Right Alignment of Drop-Down Menus
+menualigment_info=By default, Windows drop-down menus are aligned to the left, with this tweak you can change the default behavior to align the menus to the right instead.
+Restrictions=Restart Windows for the change to take effect. 
+
+
+[Russian]
+name=—мена показа выпадающих меню
+menualigment_title=ѕоказывать всплывающие меню слева от курсора
+menualigment_info=ѕо умолчанию, всплывающие меню показываютс€ справа от курсора мыши, этот параметр позвол€ет изменить положение меню.
+Restrictions=”становки вступ€т в силу после перезагрузки системы. ѕри включении данного параметра все всплывающие меню будут выводитьс€ слева от курсора.
+
+
+[menualigment]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=MenuDropAlignment
+valtype=REG_SZ
+valtrue=1
+recommended=0
+default=0
+
+[russian_subjects]
+0=—истема\»нтерфейс
+1=ѕроводник
+[english_subjects]
+0=System\Interface
+1=Explorer

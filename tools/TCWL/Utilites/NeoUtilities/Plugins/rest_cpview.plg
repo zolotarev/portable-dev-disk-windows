@@ -1,0 +1,39 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=forcecpview
+flags=
+Languages=english,russian 
+
+[english]
+name=Control Panel Display Style
+forcecpview_title=Force the Control Panel Display Style
+forcecpview_info=This setting specifies the visual style of the Control Panel. Allowing you to either force the use of the new XP style, classic style or allow the user to select the preferred style.
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+2=Paths
+
+[Russian]
+name=Вид панели управления
+forcecpview_title=Использовать классический вид панели управления
+forcecpview_info=Этот параметр позволит принудительно назначить вид Панели управления поумолчанию. При включенном параметре вид Панели Управления  - классический, при выключенном - новый.
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+2=Пути, каталоги, папки
+
+[forcecpview]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=ForceClassicControlPanel
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+recommended=1

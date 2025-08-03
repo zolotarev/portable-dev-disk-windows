@@ -1,0 +1,1 @@
+{"config.gulp.autoDetect":"Gulp タスク検出の有効化を制御します。Gulp タスク検出を行うと、開いているワークスペース内のファイルが実行される可能性があります。","description":"VS Code に Gulp 機能を追加する拡張機能。","displayName":"VSCode の Gulp サポート","gulp.taskDefinition.file.description":"タスクを提供する Gulp ファイル。省略できます。","gulp.taskDefinition.type.description":"カスタマイズする Gulp タスク。"}

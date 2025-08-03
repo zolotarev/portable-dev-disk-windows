@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="Windows Latin-1" standalone="no"?>
+<!DOCTYPE config SYSTEM "wink-cfg.dtd">
+
+<config app="SpaceMonger" appver="2.1" vendor="Sixty-Five">
+
+	<typedefs>
+		define font-style enum[normal,bold,italic,bold-italic]
+		define basic-font-info [FontName string, Style font-style]
+		define full-font-info [FontName string, PointSize uint, Style font-style]
+
+		define app-tabs enum[about,treemap,stats,dup]
+		define left-bar-tabs enum[drives,tree,favorites,recent]
+		define setup-tabs enum[map-layout,map-style,map-colors,special-colors,
+			fonts,schemes,tooltips,pie-chart,scanning,integration,misc,themes]
+		define setup-pie-tabs enum[system-settings,user-slices,more-slices]
+		define window-modes enum[normal,min,max]
+		define window-layouts enum[simple,enhanced]
+		define edge-style enum[raised,lowered,bright,dark,flat]
+		define rollover-style enum[normal,neon,glowing,white,black,color,tint]
+		define treemap-placement enum[quilt,squarified,alpha]
+		define treemap-tool enum[select,zoom,pan]
+		define treemap-mode enum[physical,logical,uniform,log,dirweighted]
+		define offscreen-drawing-mode enum[none,prevent-flicker,full]
+		define selection-column enum[name,folder,size,date,physsize,type]
+		define find-method enum[any,last,between,at-least,at-most]
+		define theme enum[generic,xp]
+	</typedefs>
+
+	<group name="animate">
+		<var name="logo" type="bool">true</var>
+		<var name="menu-speed" type="uint">150</var>
+		<var name="menus" type="bool">true</var>
+		<var name="zooming" type="bool">true</var>
+	</group>
+	<group name="drive-bar">
+		<group name="cd">
+			<var name="list" type="bool">true</var>
+			<var name="update" type="uint">0</var>
+		</group>
+		<group name="floppy">
+			<var name="list" type="bool">false</var>
+			<var name="update" type="uint">0</var>
+		</group>
+		<group name="hard">
+			<var name="list" type="bool">true</var>
+			<var name="update" type="uint">5000</var>
+		</group>
+		<group name="network">
+			<var name="list" type="bool">true</var>
+			<var name="update" type="uint">0</var>
+		</group>
+		<group name="ram">
+			<var name="list" type="bool">true</var>
+			<var name="update" type="uint">5000</var>
+		</group>
+		<group name="unknown">
+			<var name="list" type="bool">false</var>
+			<var name="update" type="uint">0</var>
+		</group>
+		<group name="virtual">
+			<var name="list" type="bool">true</var>
+			<var name="update" type="uint">5000</var>
+		</group>
+	</group>
+	<group name="fonts">
+		<var name="button" type="basic-font-info">[Arial,normal]</var>
+		<var name="default" type="full-font-info">[Arial,13,normal]</var>
+		<var name="edit" type="basic-font-info">[Arial,normal]</var>
+		<var name="icon" type="basic-font-info">[Arial,normal]</var>
+		<var name="list" type="basic-font-info">[Arial,normal]</var>
+		<var name="menu" type="basic-font-info">[Arial,normal]</var>
+		<var name="titlebar" type="basic-font-info">[Arial,normal]</var>
+		<var name="treemap" type="full-font-info">[&quot;Small Fonts&quot;,9,normal]</var>
+	</group>
+	<group name="integration">
+		<var name="allow-drag" type="bool">true</var>
+		<var name="allow-drop" type="bool">true</var>
+		<var name="auto-tab" type="bool">true</var>
+		<var name="right-click-disk" type="bool">true</var>
+		<var name="right-click-folder" type="bool">true</var>
+	</group>
+	<group name="last">
+		<group name="find-bar">
+			<group name="attrs">
+				<var name="files" type="bool">true</var>
+				<var name="folders" type="bool">true</var>
+				<var name="links" type="bool">true</var>
+				<var name="system" type="bool">true</var>
+			</group>
+			<group name="date">
+				<var name="count-kind" type="int[0..6]">2</var>
+				<var name="count-value" type="int[1..99999]">1</var>
+				<var name="kind" type="find-method">any</var>
+			</group>
+			<group name="size">
+				<var name="count-kind" type="int[1..5]">2</var>
+				<var name="count-value" type="int[0..99999]">0</var>
+				<var name="from-kind" type="int[1..5]">2</var>
+				<var name="from-value" type="int[0..99999]">0</var>
+				<var name="kind" type="find-method">any</var>
+				<var name="to-kind" type="int[1..5]">2</var>
+				<var name="to-value" type="int[0..99999]">0</var>
+			</group>
+			<var name="name" type="string"></var>
+			<var name="regex-mode" type="bool">false</var>
+			<var name="shown" type="bool">false</var>
+		</group>
+		<group name="pie-chart">
+			<var name="show-used-slice" type="bool">true</var>
+		</group>
+		<group name="selection-bar">
+			<group name="column-order">
+				<var name="ca" type="selection-column">type</var>
+				<var name="cb" type="selection-column">name</var>
+				<var name="cc" type="selection-column">folder</var>
+				<var name="cd" type="selection-column">date</var>
+				<var name="ce" type="selection-column">size</var>
+				<var name="cf" type="selection-column">physsize</var>
+			</group>
+			<group name="column-width">
+				<var name="ca" type="int[0..10000]">800</var>
+				<var name="cb" type="int[0..10000]">2200</var>
+				<var name="cc" type="int[0..10000]">3200</var>
+				<var name="cd" type="int[0..10000]">2200</var>
+				<var name="ce" type="int[0..10000]">1200</var>
+				<var name="cf" type="int[0..10000]">1200</var>
+			</group>
+			<var name="height" type="int[0..65536]">16384</var>
+			<var name="shown" type="bool">false</var>
+			<var name="sort-descending" type="bool">false</var>
+			<var name="sort-mode" type="selection-column">folder</var>
+			<var name="use-units" type="bool">true</var>
+		</group>
+		<group name="window">
+			<var name="layout" type="window-layouts">enhanced</var>
+			<var name="mode" type="window-modes">normal</var>
+			<var name="rect" type="rect">[[66,59],[914,612]]</var>
+		</group>
+		<var name="app-tab" type="app-tabs">treemap</var>
+		<var name="first-time" type="bool">true</var>
+		<var name="left-bar-tab" type="left-bar-tabs">drives</var>
+		<var name="left-bar-width" type="int">204</var>
+		<var name="power-select" type="bool">false</var>
+		<var name="setup-pie-tab" type="setup-pie-tabs">system-settings</var>
+		<var name="setup-tab" type="setup-tabs">map-layout</var>
+		<var name="show-find-bar" type="bool">false</var>
+		<var name="show-free-space" type="bool">true</var>
+		<var name="show-system-space" type="bool">true</var>
+		<var name="treemap-mode" type="treemap-mode">physical</var>
+		<var name="treemap-tool" type="treemap-tool">select</var>
+	</group>
+	<group name="license">
+		<var name="day-of-install" type="uint">732323</var>
+		<var name="key" type="string"></var>
+		<var name="num-usages" type="uint">2584</var>
+		<var name="organization" type="string"></var>
+		<var name="user" type="string"></var>
+	</group>
+	<group name="pie-chart">
+		<group name="system-slices">
+			<var name="border" type="color">#000000</var>
+			<var name="free" type="color">#33CC33</var>
+			<var name="line" type="color">#000000</var>
+			<var name="reserved" type="color">#404040</var>
+			<var name="system" type="color">#606060</var>
+			<var name="text" type="color">#000000</var>
+			<var name="used" type="color">#808080</var>
+		</group>
+		<group name="user-slices">
+			<group name="slice01">
+				<var name="color" type="color">#6666CC</var>
+				<var name="name" type="string">[Images]</var>
+				<var name="pattern" type="string">*.jpg;*.jpeg;*.jpe;*.gif;*.png;*.bmp;*.pcx;*.tif;*.tiff;*.tga;*.img;*.psd;*.cpt</var>
+			</group>
+			<group name="slice02">
+				<var name="color" type="color">#CCCCFF</var>
+				<var name="name" type="string">[Audio]</var>
+				<var name="pattern" type="string">*.mp3;*.mp2;*.ogg;*.wav;*.au;*.ra;*.wma;*.aac;*.m4p;*.m4a</var>
+			</group>
+			<group name="slice03">
+				<var name="color" type="color">#990099</var>
+				<var name="name" type="string">[Video]</var>
+				<var name="pattern" type="string">*.mpg;*.mpeg;*.mpe;*.qt;*.mov;*.avi;*.wmv;*.swf;*.tivo</var>
+			</group>
+			<group name="slice04">
+				<var name="color" type="color">#E070AA</var>
+				<var name="name" type="string">[Documents]</var>
+				<var name="pattern" type="string">*.doc;*.wpd;*.txt;*.rtf;*.pdf;*.xls;*.wb?;*.wq?</var>
+			</group>
+			<group name="slice05">
+				<var name="color" type="color">#990000</var>
+				<var name="name" type="string">[Programs]</var>
+				<var name="pattern" type="string">*.exe;*.dll;*.com;*.vxd;*.drv;*.sys;*.ocx;*.vbx</var>
+			</group>
+			<group name="slice06">
+				<var name="color" type="color">#E03333</var>
+				<var name="name" type="string">[Packages]</var>
+				<var name="pattern" type="string">*.zip;*.gz;*.tar;*.tgz;*.taz;*.lzh;*.lha;*.arj;*.rar;*.cab;*.wad;*.pkg</var>
+			</group>
+			<group name="slice07">
+				<var name="color" type="color">#994C00</var>
+				<var name="name" type="string">[Personal]</var>
+				<var name="pattern" type="string">\Windows\Desktop;\Documents and Settings</var>
+			</group>
+			<group name="slice08">
+				<var name="color" type="color">#FF9933</var>
+				<var name="name" type="string">Program Files</var>
+				<var name="pattern" type="string">\Program Files</var>
+			</group>
+			<group name="slice09">
+				<var name="color" type="color">#CC9933</var>
+				<var name="name" type="string">Windows</var>
+				<var name="pattern" type="string">\WinNT;\Windows</var>
+			</group>
+			<group name="slice10">
+				<var name="color" type="color">#FFE000</var>
+				<var name="name" type="string"></var>
+				<var name="pattern" type="string"></var>
+			</group>
+			<group name="slice11">
+				<var name="color" type="color">#006633</var>
+				<var name="name" type="string">[Raw-Photos]</var>
+				<var name="pattern" type="string">*.pcd;*.crw;*.cr2;*.nef;*.raf;*.orf;*.mrw;*.dng;*.kdc;*.thm</var>
+			</group>
+			<group name="slice12">
+				<var name="color" type="color">#33CC33</var>
+				<var name="name" type="string">[Source-Code]</var>
+				<var name="pattern" type="string">*.c;*.cc;*.cpp;*.h;*.hpp;*.hxx;*.cxx;*.asm;*.pas;*.s;*.m4;*.lsp;*.86;*.java;*.l;*.y;*.scm;*.pl;*.py</var>
+			</group>
+			<group name="slice13">
+				<var name="color" type="color">#669999</var>
+				<var name="name" type="string">[Object-Files]</var>
+				<var name="pattern" type="string">*.obj;*.res;*.o;*.lib;*.a;*.lo;*.la;*.pdb;*.pch;*.ilk;*.idb;*.plg;*.class;*.ncb;*.map</var>
+			</group>
+			<group name="slice14">
+				<var name="color" type="color">#B0F0F0</var>
+				<var name="name" type="string">[Vector-Art]</var>
+				<var name="pattern" type="string">*.ai;*.ps;*.eps;*.wmf;*.emf;*.cdr;*.cmx;*.cgm;*.svg;*.wpg</var>
+			</group>
+			<group name="slice15">
+				<var name="color" type="color">#6666FF</var>
+				<var name="name" type="string">[Web-Docs]</var>
+				<var name="pattern" type="string">*.htm;*.html;*.xml;*.css;*.js;*.php;*.php3;*.asp;*.aspx</var>
+			</group>
+			<group name="slice16">
+				<var name="color" type="color">#CCCCFF</var>
+				<var name="name" type="string">[CD-DVD]</var>
+				<var name="pattern" type="string">*.iso;*.nrg;*.mdf</var>
+			</group>
+			<group name="slice17">
+				<var name="color" type="color">#7F007F</var>
+				<var name="name" type="string"></var>
+				<var name="pattern" type="string"></var>
+			</group>
+			<group name="slice18">
+				<var name="color" type="color">#CC33FF</var>
+				<var name="name" type="string"></var>
+				<var name="pattern" type="string"></var>
+			</group>
+			<group name="slice19">
+				<var name="color" type="color">#CC3300</var>
+				<var name="name" type="string"></var>
+				<var name="pattern" type="string"></var>
+			</group>
+			<group name="slice20">
+				<var name="color" type="color">#FF9999</var>
+				<var name="name" type="string"></var>
+				<var name="pattern" type="string"></var>
+			</group>
+			<var name="regex-file-cache" type="string">0xD13B9034
+0x1E4C2060
+229,33,46,77,33,
+1,0,33,33,31,32,27,33,29,33,25,33,0,33,33,33,33,33,33,12,5,8,16,18,30,3,24,7,2,23,21,9,22,10,4,14,13,15,6,28,19,11,17,26,20,33,0,33,33,33,33,12,5,8,16,18,30,3,24,7,2,23,21,9,22,10,4,14,13,15,6,28,19,11,17,26,20,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,29,3,3,3,3,3,3,3,30,3,3,31,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,32,3,3,3,3,3,3,3,3,3,3,3,3,33,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,35,3,3,3,39,3,3,36,37,3,3,3,3,40,34,38,42,3,41,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,43,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,45,3,3,3,44,3,3,3,3,47,3,3,3,3,46,3,3,3,3,3,3,48,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,49,3,3,3,3,3,52,51,3,3,3,3,50,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,62,53,3,3,3,57,61,54,3,55,56,3,63,60,58,3,3,3,59,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,64,3,3,3,3,3,66,3,68,67,3,3,69,3,3,3,3,3,3,3,3,3,3,65,3,3,3,3,3,3,
+13,0,2,3,70,3,73,3,3,71,3,3,3,3,72,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,76,77,3,3,3,75,3,3,74,3,78,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,84,3,3,3,3,80,82,3,83,3,3,3,81,3,3,3,3,3,3,3,3,79,3,3,3,3,3,
+0,0,2,3,3,3,3,86,3,3,3,3,3,85,3,3,3,3,3,87,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,88,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,91,3,3,89,3,3,3,3,3,3,3,92,3,3,3,3,3,3,90,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,93,3,3,95,3,3,3,3,3,3,3,94,96,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,98,3,3,3,3,3,3,3,3,3,3,3,97,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,100,3,3,3,3,101,3,3,3,3,3,3,3,99,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,103,3,3,3,3,3,3,3,3,3,3,3,102,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,104,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,108,3,3,109,3,110,3,3,107,3,3,3,3,105,3,3,3,106,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,112,3,3,3,3,113,3,3,3,3,111,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,114,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,115,3,117,3,3,3,3,3,3,3,3,3,3,116,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,118,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,119,3,3,3,3,3,3,3,3,3,3,3,3,3,3,120,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,121,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+15,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,122,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,123,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,125,124,3,3,3,3,3,3,126,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,127,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,129,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,128,3,3,3,
+0,0,2,3,130,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,131,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,132,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,133,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,134,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,136,3,3,3,3,3,3,3,3,3,3,135,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,137,3,3,3,3,3,3,3,138,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,139,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,140,3,3,3,3,3,3,141,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,142,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,143,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,144,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,145,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,146,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,148,3,147,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,149,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,150,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,151,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,152,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,153,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,154,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,155,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,156,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,157,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,158,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,161,3,3,3,3,3,3,3,3,3,3,3,3,3,3,162,3,3,3,3,3,3,3,3,3,3,3,3,160,159,3,
+12,0,2,3,3,163,3,3,3,3,3,3,3,164,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,165,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,166,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,167,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,168,3,3,3,
+0,0,2,3,169,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,170,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,171,3,3,3,
+0,0,2,172,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,174,3,3,173,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,175,3,3,3,3,3,3,176,3,3,3,3,3,3,3,3,3,3,177,3,3,3,
+0,0,2,3,179,3,3,3,3,3,3,3,3,3,3,3,3,178,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,180,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,181,
+0,0,182,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,183,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,184,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,185,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,186,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,188,3,3,3,3,187,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,189,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,190,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,191,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,192,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,193,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,194,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,195,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,196,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,197,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,198,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,199,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,200,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,201,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,202,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,203,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,204,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,205,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,206,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,207,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,208,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,209,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,210,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,211,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,212,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,213,3,3,3,
+0,0,2,3,3,3,214,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,215,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,216,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,217,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,218,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,219,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,220,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,221,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+4,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+15,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,222,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,223,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,224,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+4,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+16,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+5,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,225,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+15,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,0,2,3,226,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+16,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+5,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+4,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+4,0,2,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,3,3,3,3,3,3,3,
+4,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+4,0,2,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,3,3,3,3,3,3,3,
+4,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+2,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+15,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,227,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+4,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+5,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+4,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+5,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+5,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+4,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+15,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+5,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+14,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+5,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+5,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+6,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+16,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+11,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+15,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,228,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+12,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+15,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+1,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+0,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,229,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+3,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+15,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+15,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+13,0,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,
+</var>
+			<var name="regex-folder-cache" type="string">0xEB9B3642
+0x95FA544E
+58,20,32,88,0,
+17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,0,9,3,14,18,11,0,5,0,20,19,13,8,6,4,0,7,16,12,10,0,2,0,0,0,0,0,0,0,0,0,15,0,9,3,14,18,11,0,5,0,20,19,13,8,6,4,0,7,16,12,10,0,2,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,3,4,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,12,0,0,0,0,13,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,14,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,15,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,17,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,
+9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,25,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,26,0,0,0,0,0,0,0,
+0,0,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,28,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,0,0,0,
+9,0,0,0,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,31,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,0,0,
+0,0,0,0,0,0,35,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,36,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,
+0,0,0,0,0,0,0,0,0,40,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,42,0,0,0,0,0,0,0,0,
+0,0,0,0,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0,0,0,0,
+0,0,0,0,0,0,0,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46,0,0,0,
+0,0,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0,0,0,0,
+8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,51,0,0,0,0,0,0,
+7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,52,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,53,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,55,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,56,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,
+0,0,58,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+</var>
+		</group>
+	</group>
+	<group name="scanner">
+		<var name="auto-refresh" type="bool">false</var>
+		<var name="auto-refresh-measure" type="int[0..2]">0</var>
+		<var name="auto-refresh-rate" type="uint">0</var>
+		<var name="auto-show-free" type="bool">true</var>
+		<var name="critical-percent" type="int[0..100]">8</var>
+		<var name="fixup-names" type="bool">true</var>
+		<var name="highlight-changes" type="bool">true</var>
+		<var name="ignore-network-clusters" type="bool">true</var>
+		<var name="ignore-network-clusters-size" type="uint">1024</var>
+		<var name="ignore-ntfs-clusters" type="bool">true</var>
+		<var name="ignore-ntfs-clusters-size" type="uint">1024</var>
+		<var name="poll-disks" type="bool">true</var>
+		<var name="poll-disks-rate" type="uint">10000</var>
+		<var name="update-layout" type="bool">true</var>
+		<var name="update-layout-rate" type="uint">100</var>
+		<var name="watch-changes" type="bool">true</var>
+	</group>
+	<group name="security">
+		<var name="ask-any" type="bool">false</var>
+		<var name="ask-delete" type="bool">true</var>
+		<var name="disable-delete" type="bool">false</var>
+		<var name="hard-delete" type="bool">false</var>
+		<var name="read-only" type="bool">false</var>
+	</group>
+	<group name="startup">
+		<var name="clear-favorites" type="bool">false</var>
+		<var name="clear-find" type="bool">false</var>
+		<var name="clear-history" type="bool">false</var>
+		<var name="remember-mode" type="bool">true</var>
+		<var name="remember-pos" type="bool">true</var>
+	</group>
+	<group name="tips">
+		<group name="info">
+			<group name="style">
+				<var name="attr" type="bool">true</var>
+				<var name="date" type="bool">true</var>
+				<var name="icon" type="bool">true</var>
+				<var name="name" type="bool">true</var>
+				<var name="path" type="bool">false</var>
+				<var name="root" type="bool">false</var>
+				<var name="size" type="bool">true</var>
+			</group>
+			<var name="delay" type="uint">500</var>
+			<var name="show" type="bool">true</var>
+		</group>
+		<group name="name">
+			<var name="delay" type="uint">100</var>
+			<var name="show" type="bool">true</var>
+		</group>
+		<var name="show-menu" type="bool">true</var>
+		<var name="show-other" type="bool">true</var>
+		<var name="show-pie-chart" type="bool">true</var>
+		<var name="show-toolbar" type="bool">true</var>
+	</group>
+	<group name="treemaps">
+		<group name="color">
+			<group name="file">
+				<var name="color01" type="color">#FF9090</var>
+				<var name="color02" type="color">#FFC080</var>
+				<var name="color03" type="color">#FFFF00</var>
+				<var name="color04" type="color">#80FF80</var>
+				<var name="color05" type="color">#80FFFF</var>
+				<var name="color06" type="color">#C0C0FF</var>
+				<var name="color07" type="color">#C0C0BF</var>
+				<var name="color08" type="color">#FF80FF</var>
+			</group>
+			<group name="folder">
+				<var name="color01" type="color">#FF9090</var>
+				<var name="color02" type="color">#FFC080</var>
+				<var name="color03" type="color">#FFFF00</var>
+				<var name="color04" type="color">#80FF80</var>
+				<var name="color05" type="color">#80FFFF</var>
+				<var name="color06" type="color">#C0C0FF</var>
+				<var name="color07" type="color">#C0C0BF</var>
+				<var name="color08" type="color">#FF80FF</var>
+			</group>
+			<group name="special">
+				<group name="special01">
+					<var name="color" type="color">#FF0000</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special02">
+					<var name="color" type="color">#FF7F00</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special03">
+					<var name="color" type="color">#FFFF00</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special04">
+					<var name="color" type="color">#00FF00</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special05">
+					<var name="color" type="color">#007FFF</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special06">
+					<var name="color" type="color">#0000FF</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special07">
+					<var name="color" type="color">#FF00FF</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special08">
+					<var name="color" type="color">#BFBFBF</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special09">
+					<var name="color" type="color">#BF3F3F</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special10">
+					<var name="color" type="color">#BF7F3F</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special11">
+					<var name="color" type="color">#BFBF3F</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special12">
+					<var name="color" type="color">#3FBF3F</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special13">
+					<var name="color" type="color">#3F7FBF</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special14">
+					<var name="color" type="color">#3F3FBF</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special15">
+					<var name="color" type="color">#BF3FBF</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<group name="special16">
+					<var name="color" type="color">#7F7F7F</var>
+					<var name="pattern" type="string"></var>
+				</group>
+				<var name="regex-cache" type="string"></var>
+			</group>
+			<var name="default-free-color" type="bool">true</var>
+			<var name="default-system-color" type="bool">true</var>
+			<var name="free" type="color">#E0DFE3</var>
+			<var name="opacity" type="int[0..100]">33</var>
+			<var name="selected" type="color">#000000</var>
+			<var name="system" type="color">#A3A0AC</var>
+		</group>
+		<group name="layout">
+			<var name="bias" type="int[-32..32]">0</var>
+			<var name="density" type="int[0..5]">3</var>
+			<var name="exaggerate" type="bool">false</var>
+			<var name="exaggerate-amount" type="int[0..32]">0</var>
+			<var name="offscreen-drawing" type="offscreen-drawing-mode">full</var>
+			<var name="placement" type="treemap-placement">squarified</var>
+		</group>
+		<group name="style">
+			<group name="file">
+				<var name="center-name" type="bool">true</var>
+				<var name="show-icon" type="bool">true</var>
+				<var name="show-stat" type="bool">true</var>
+			</group>
+			<group name="folder">
+				<var name="center-name" type="bool">false</var>
+				<var name="show-counts" type="bool">true</var>
+				<var name="show-icon" type="bool">true</var>
+				<var name="show-stat" type="bool">true</var>
+			</group>
+			<var name="center-zoom" type="bool">false</var>
+			<var name="edge-size" type="int[0..16]">1</var>
+			<var name="edges" type="edge-style">raised</var>
+			<var name="pad-size" type="int[0..16]">1</var>
+			<var name="rollover" type="rollover-style">normal</var>
+			<var name="rollover-color" type="color">#FFFF00</var>
+			<var name="smart-scroll" type="bool">true</var>
+		</group>
+	</group>
+
+	<var name="favorites" type="string"></var>
+	<var name="lang" type="string">us</var>
+	<var name="local-time" type="bool">true</var>
+	<var name="recent" type="string"></var>
+	<var name="theme" type="theme">xp</var>
+
+</config>
+

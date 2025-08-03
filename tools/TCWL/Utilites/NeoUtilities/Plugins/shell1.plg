@@ -1,0 +1,36 @@
+[main]
+Plugintype=ini
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+inifilename=system.ini
+objects=shell
+Languages=english,russian 
+
+[English]
+name=Use an Alternative User Interface
+shell_title=Shell file path
+shell_info=This setting allows you to specify an alternate shell to use as the Windows user interface instead of the default explorer shell. Sample: progman.exe
+Restrictions=You may need to restart computer for the change to take effect.
+
+[English_subjects]
+0=System\Explorer
+
+[Russian]
+name=Использ-е альтернативной оболочки Windows
+shell_title=Файл для запуска оболочки Windows
+shell_info=Надоел Проводник в качестве оболочки Windows? Можно поставить любую программу, которая может случить в качестве такой оболочки, например, progman.exe, входящий в стандартную поставку Windows.
+Restrictions=Установки вступят в силу после перезагрузки компьютера.
+
+[Russian_subjects]
+0=Система\Проводник
+
+[shell]
+type=edit
+section=Boot
+valname=shell
+valtype=string
+dialogbutton=open_file
+dialogfiltr=Exe files *.exe,*.com,*.bat|*.exe;*.com;*.bat
+default=explorer.exe

@@ -1,0 +1,5 @@
+{
+	"go.shortcut.description": "Go Extension Configuration",
+	"go-helper.enableGoModulesIntegration.description": "Enable Go Modules integration",
+	"go-helper.enableGoModulesIntegration.description2": "When utilizing Go Modules, automatically configure `GO111MODULE`."
+}

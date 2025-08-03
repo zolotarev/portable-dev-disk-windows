@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=DisableGPO
+Languages=english,russian 
+
+[English]
+name=Disable Group Policy Objects
+DisableGPO_title=Disable Group Policy Objects
+DisableGPO_info=This setting is used to disable the use of group policy objects on the local computer.
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\Control Panel
+1=Security
+2=Restrictions
+
+[Russian]
+name=Запрет использования Групповых политик
+DisableGPO_title=Запретить Объекты Групповых политик
+DisableGPO_info=Этот параметр запрещает использование Объектов Групповых политик (Group Policy Objects) на локальном компьютере.
+restrictions=Возможно потребуется перезагрузка Windows или смена пользователя для вступления изменений в силу.
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Безопасность
+2=Запреты
+
+[DisableGPO]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Windows\System
+ValName=DisableGPO
+valtype=REG_DWORD
+valtrue=1
+Default=0

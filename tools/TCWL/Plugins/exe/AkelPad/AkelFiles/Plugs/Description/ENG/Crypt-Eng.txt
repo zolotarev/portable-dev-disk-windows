@@ -1,0 +1,24 @@
+*****************************************************************
+***                  Crypt AkelPad plugin v1.1                ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Encrypt selection text.
+
+
+*** Functions ***
+
+Crypt::Encrypt
+Text encryption dialog.
+
+Crypt::Decrypt
+Text decryption dialog.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

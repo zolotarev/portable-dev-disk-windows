@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000
+objects=iocashe
+Languages=english,russian 
+
+[English]
+name=Increase File System Caching Memory
+iocashe_title=maximum number of Kbytes to be allocated to I/O operations
+iocashe_info=Windows will normally limit the amount of RAM that can be locked for I/O operations. Using this setting will allow you to override the automatic value. Set the value to equal the maximum number of Kbytes to be allocated to I/O operations as per the table below: 32MB RAM - 4096000, 64MB RAM - 8192000, 128MB RAM - 16384000, 256MB RAM+ - 65536000. As with all performance related changes, get a baseline measurement using performance monitor and then make your changes in small increments and retest the performance after each change.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=System SpeedUp
+
+[Russian]
+name=Ускорение кеширования файловой системы
+iocashe_title=Макс. число страниц
+iocashe_info=Если у вас много оперативной памяти, то можете ускорить действие файловой системы. Данная опция увеличит число страниц, которые система будет читать или писать на жесткий диск за один раз. Исходя из этого, должна вырасти производительность. Когда значение параметра равно 0, то кэш будет равен 512КБ. Установка максимального значения должна основываться на объеме памяти в Вашей системе. 32MB - 4096, 64MB - 8192, 128MB - 16384, 256MB - 65536, 512MB - 131072. Перед изменением параметра, установите минимальное значение, основываясь на эффективности значения за определенный период времени. Производите изменения, постепенно увеличивая параметр на небольшие значения.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+
+[iocashe]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+ValName=IoPageLockLimit
+valtype=REG_DWORD
+valtrue=1
+Default=0
+recommended=RAM*128
+width=80

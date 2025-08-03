@@ -1,0 +1,42 @@
+[main]
+version=2.2
+date=30.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=ME,2000,XP,2003
+objects=NoNearMe
+Languages=english,russian 
+
+[English]
+name=Hide Computers Near Me in Network Places
+NoNearMe_title=Hide Computers Near Me in Network Places
+NoNearMe_info=This setting allows you to show or hide the computers listed Near Me in My Network Places.
+
+[English_subjects]
+0=System\Network
+
+[Russian]
+name=Cкрытие "Соседние компьютеры" в Сетевом окружении
+NoNearMe_title=Cкрыть "Соседние компьютеры" в Сетевом окружении
+NoNearMe_info=Эта системная политика нацелена на удаление из списка сетевых ресурсов в "Проводнике" и окне Мое сетевое окружение компьютеров, входящих в рабочую группу. Она не имеет влияния на компьютеры, входящие в домен пользователя. Когда эта политика активизирована, система удаляет "Соседние компьютеры" и значки, отображающие соседние компьютеры, из папки Мое сетевое окружение и из диалогового окна обзора для подключения сетевых дисков. Когда политика активна, пользователям не запрещено подключаться к компьютерам в своей рабочей группе или домене другими способами. Подключение можно произвести, набрав полное сетевое имя разделенного ресурса в формате UNC, в диалоговых окнах команд "Выполнить" или "Подключить сетевой диск".
+
+[Russian_subjects]
+0=Система\Сеть
+
+[NoNearMe]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyXP=HKEY_LOCAL_MACHINE
+rootkey2003=HKEY_LOCAL_MACHINE
+rootkeyallusers2000=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+keypathME=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+keypathXP=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\NetworkCrawler\Objects\WorkgroupCrawler
+keypath2003=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\NetworkCrawler\Objects\WorkgroupCrawler
+ValName=NoComputersNearMe
+ValNameME=NoNetCrawling
+ValNameXP=WorkgroupOnly
+ValName2003=WorkgroupOnly
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0

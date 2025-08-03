@@ -1,0 +1,32 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=wheelscroll
+languages=english,russian 
+
+[english]
+name=Adjust IntelliMouse Scroll Function
+wheelscroll_title=Number of lines
+wheelscroll_info=This entry determines the number of lines scrolled for each rotation of the mouse wheel on a Microsoft IntelliMouse when no modifier keys (such as [Ctrl] or [Shift]) are pressed. If the value of this entry is 0, the screen will not scroll when the mouse wheel is turned. If the value of this entry is greater than the number of lines visible in the window, the screen will scroll up or down by one page. To direct Windows NT to interpret all wheel rotations as page-up or page-down commands, set the value of this entry to 0xffffffff.
+
+[english_subjects]
+0=Hardware\Mouse
+
+[russian]
+name= орректировка функции прокрутки IntelliMouse
+wheelscroll_title=„исло линий прокручиваемых при вращении колеса мыши
+wheelscroll_info=Ётот параметр определ€ет число линий, прокручиваемых при каждом вращении колеса мыши Microsoft IntelliMouse! (по умолчанию 3), когда клавиши <Ctrl> или <Shift> не нажаты. ≈сли значение этого параметра равно '0', то экран не будет прокручиватьс€ при перемещении колеса мыши. ≈сли значение этого параметра большее чем число линий, видимых в окне, экран будет прокручиватьс€ по целой странице. „тобы Windows NT интерпретировала все вращени€ колеса как команду PAGE UP или PAGE DOWN, установите значение этого параметра равным 0xffffffff. ≈сли с минусом то число страниц а не линий.
+
+[russian_subjects]
+0=∆елезо\ћышь
+
+[wheelscroll]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=WheelScrollLines
+valtype=REG_SZ
+Default=3
+Recommended=5

@@ -1,0 +1,44 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=timeinterval,butt
+languages=english,russian 
+flags=
+
+[english]
+name=Modify the Internet Time Synchronization Schedule
+timeinterval_title=Number of hours
+timeinterval_info=This setting is used to modify the number of hours to wait between attempts to synchronize the system clock to an accurate time source on the Internet.
+butt_title=Show Time and Date setting
+Restrictions=You may need to restart or log out of Windows for the change to take effect. 
+
+[english_subjects]
+0=System\Date and Time
+1=Clock and Time
+
+[russian]
+name=Синхронизация системных часов
+timeinterval_title=Интервал синхронизации часов компьютера с time-сервером в часах.
+timeinterval_info=Для изменения интервала синхронизации системных часов компьютера с time-сервером. Изменяем это значение: оно должно быть равно требуемому интервалу между синхронизациями системного времени, выраженному в часах. Чтобы настроить сервер, с которым Windows XP будет сверять время, выберите в Панели управления - Дата и время, затем перейдите на вкладку Время Интернета. По умолчанию Windows XP использует интервал в 7 дней=168 часов.
+Restrictions=Примечание: Значение интервала вступит в силу только после синхронизации времени Windows или вручную.
+butt_title=Показать настройки Даты и Времени
+
+[russian_subjects]
+0=Система\Дата и Время
+1=Часы и Время
+
+[timeinterval]
+Type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\NtpClient
+valtype=reg_dword
+ValName=SpecialPollInterval
+scale=0.0002777
+Default=168
+width=80
+
+[butt]
+type=button
+run=rundll32 shell32,Control_RunDLL timedate.cpl,,3

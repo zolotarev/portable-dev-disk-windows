@@ -1,0 +1,55 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=disswap,clearswap
+flags=danger
+Languages=english,russian 
+
+[English]
+name=Swap file
+disswap_title=Disable system paging
+disswap_info=On systems with large amount of RAM this tweak can be enabled to force the core Windows system to be kept in memory and not paged to disk.
+clearswap_title=Clear the Page File at System Shutdown
+clearswap_info=Windows does not normally clear or recreate the page file. On a heavily used system this can be both a security threat and performance drop. Enabling this setting will cause Windows to clear the page file whenever the system is shutdown.
+Restrictions=Restart Windows for the change to take effect.
+
+
+[Russian]
+name=Файл подкачки (swap)
+disswap_title=Не использовать файл подкачки для хранения ядра системы
+disswap_info=По умолчанию, все запущенные системные драйвера и пользовательские коды, которые не помещаются в памяти, сбрасываются в файл подкачки на диске. При большой памяти компьютера можно разрешить не сохранять данные на диске. Используйте данную опцию при наличии не менее 256 МБ оперативной памяти. Рекомендуется 512 МБ и более. Примечание: Не применять эту опцию, если используете "Ждущий" (standby) или "Спящий" (hibernate) режимы. И помните, что если по какой либо причине в ходе работы возникнет нехватка оперативной памяти, это может привести к краху системы.
+clearswap_title=Очищать файл подкачки при выходе из Windows
+clearswap_info=Файл подкачки (в Windows 95/98/Me называлось своп-файлом) pagefile.sys находится в корне каждого или только системного диска. Там могут оставаться ваши пароли к различным ресурсам и прочая конфиденциальная информация. Если данная опция включена, возможно значительное увеличение времени выключения компьютера.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+
+[clearswap]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+ValName=ClearPageFileAtShutdown
+valtype=REG_DWORD
+valtrue=1
+default=0
+
+[disswap]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+ValName=DisablePagingExecutive
+valtype=REG_DWORD
+valtrue=1
+default=0
+
+[russian_subjects]
+0=Система\Файловая система
+1=Безопасность
+2=Ускорение работы системы
+3=Запреты
+[english_subjects]
+0=System\File system
+1=Security
+2=System SpeedUp
+3=Restrictions

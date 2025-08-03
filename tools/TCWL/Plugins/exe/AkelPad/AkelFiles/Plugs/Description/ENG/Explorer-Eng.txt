@@ -1,0 +1,21 @@
+*****************************************************************
+***                Explorer AkelPad plugin v2.4               ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Displays explorer panel (based on Selom Ofori's code).
+
+
+*** Functions ***
+
+Explorer::Main
+Main function for start and stop plugin.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

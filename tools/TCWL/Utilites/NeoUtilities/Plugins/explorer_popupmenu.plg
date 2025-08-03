@@ -1,0 +1,87 @@
+[main]
+version=2.2
+date=24.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=Add,Copyto,Moveto,cmdmenu
+languages=english,russian
+
+[russian_subjects]
+0=Система\Проводник
+1=Названия, надписи, описания
+
+[english_subjects]
+0=System\Explorer
+1=Names, titles, descriptions
+
+[english]
+name=Folder context menu
+info=This tweak allows you to easily move and copy files and folders by adding two new right-click menu options to "Move To Folder..." and "Copy To Folder...". Simply highlight the file, right-click the option and select the destination folder.
+Copyto_title=Add the "Copy To Folder" menu 
+Copyto_info=
+Moveto_title=Add "Move To Folder" menu
+Moveto_info=
+add_title=Show "Send To" menu item
+cmdmenu_title=Add Command Prompt Option to Every Folder
+cmdmenu_info=If you still use the DOS prompt regularly then this setting creates a new right-click menu option to open a command prompt at the selected directory. Now right-click on a folder and the new option of 'Command Prompt...' should be available.
+cmdstr=Command Prompt...
+restrictions=Changes should take effect immediately, right click on folder to view the new options.
+
+[russian]
+name=Контекстное меню папок
+Copyto_title=Добавить пункт меню "Копировать в папку..."
+Copyto_info=
+Moveto_title=Добавить пункт меню "Переместить в папку..."
+Moveto_info=
+add_title=Отображать в меню пункт "Отправить..."
+cmdmenu_title=Добавить пункт "Коммандная строка..." в контекстное меню папок
+cmdmenu_info=Если вы часто пользуетесь командной строкой, то возможно вам будет гораздо поместить вызов этой команды в контекстное меню папки в Проводнике. Для этого включите данный параметр. Теперь, щелкнув правой кнопкой мыши на любой папке в Проводнике, вы можете выбрать пункт "Коммандная строка...", которая запустить командный процессор в этой папке.
+cmdstr=Коммандная строка...
+restrictions=Изменения вступают в силу немедленно :) !
+
+
+[Copyto]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\AllFilesystemObjects\shellex\ContextMenuHandlers\Copy To
+ValName=
+valtype=reg_sz
+valtrue={C2FBB630-2971-11d1-A18C-00C04FD75D13}
+valfalse=
+default=0
+
+[Moveto]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\AllFilesystemObjects\shellex\ContextMenuHandlers\Move To
+ValName=
+valtype=reg_sz
+valtrue={C2FBB631-2971-11D1-A18C-00C04FD75D13}
+valfalse=
+default=0
+
+[Add]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\AllFilesystemObjects\shellex\ContextMenuHandlers\Send To
+ValName=
+valtype=reg_sz
+valtrue={7BA4C740-9E81-11CF-99D3-00AA004AE837}
+valfalse=
+default=1
+
+[cmdmenu]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\Directory\shell\[cmdstr]\Command
+ValName=
+valtype=REG_SZ
+valtrue=cmd.exe /k cd "%1"
+valtrue95=command.com /k cd "%1"
+valtrue98=command.com /k cd "%1"
+valtrueME=command.com /k cd "%1"
+valfalse=
+delete_key=0
+delete_key_path=\Directory\shell\[cmdstr]
+default=0
+recommended=1

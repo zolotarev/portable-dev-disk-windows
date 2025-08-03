@@ -1,0 +1,20 @@
+HKCU\Software\XP Tweaker\Options
+SetValue "RestorePoint"=dword:00000001 (1)
+Start program 02.12.2008 8:30:53
+HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+SetValue "ClearPageFileAtShutdown"=dword:00000001 (1)
+HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+SetValue "LargeSystemCache"=dword:00000001 (1)
+HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\System
+SetValue "DisableTaskMgr"=dword:00000000 (0)
+HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\System
+SetValue "DisableRegistryTools"=dword:00000000 (0)
+HKLM\SOFTWARE\Classes\lnkfile
+DeleteValue IsShortcut
+HKLM\SOFTWARE\Classes\piffile
+DeleteValue IsShortcut
+HKLM\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
+SetValue "SackOpts"=dword:00000000 (0)
+Start program 16.12.2008 2:26:33
+HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+SetValue "ClearPageFileAtShutdown"=dword:00000000 (0)

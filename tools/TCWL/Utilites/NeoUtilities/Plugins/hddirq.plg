@@ -1,0 +1,39 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=hddirq
+languages=english,russian 
+flags=danger
+
+[english]
+name=Interrupts from hard disk controller
+hddirq_title=Terminate interrupts from the hard disk controller
+hddirq_info=This switch allows Windows to terminate interrupts from the hard disk controller, bypassing the ROM routine that handles these interrupts. Some hard drives might require that this setting be disabled in order for interrupts to be processed correctly. If this setting is disabled, the ROM routine handles the interrupts.
+Restrictions=You may need to log off or restart Windows for the change to take effect.
+
+[english_subjects]
+0=Hardware\Hard Drive
+1=Troubleshooting
+
+[russian]
+name=ѕрерывани€ контроллера жесткого диска
+hddirq_title=Ќе обрабатывать прерывани€ контроллера жесткого диска
+hddirq_info=Ётот параметр позволит Windows прекратить действие прерываний контроллера жесткого диска, в обход подпрограммы ROM (посто€нное запоминающее устройство), котора€ обрабатывает эти прерывани€. Ќекоторые жесткие диски могут потребовать, чтобы эта установка была заблокирована дл€ прерываний, насчет которых известно, что они будут обработаны правильно. ≈сли эта установка заблокирована, то подпрограмма ROM будет обрабатывать прерывани€.
+Restrictions=¬ы должны войти перезагрузить Windows дл€ вступлени€ изменений в силу.
+
+[russian_subjects]
+0=∆елезо\∆есткий диск
+1=–ешение проблем
+
+[hddirq]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Control\FileSystem
+ValName=VirtualHDIRQ
+valtype=REG_BINARY
+binsize=4
+ValTrue=0
+ValFalse=1
+Default=0

@@ -1,0 +1,25 @@
+*****************************************************************
+***                LogView AkelPad plugin v1.0                ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+View logs in real-time.
+
+
+*** Functions ***
+
+LogView::Main
+Main function for start and stop plugin.
+
+LogView::Settings
+Settings dialog.
+
+
+*** Requirements ***
+
+AkelPad 4.0.0 or higher
+AkelPad 3.6.0 or higher (partial compatibility)

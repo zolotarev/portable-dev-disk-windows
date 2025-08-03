@@ -1,0 +1,34 @@
+[main]
+version=2.2
+date=01.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=ME,XP,2003
+objects=diszip,eblzip
+languages=english,russian 
+
+[english]
+name=Enable/Disable zip files as folders
+diszip_title=Disable zip files as folders
+eblzip_title=Enable zip files as folders 
+
+[english_subjects]
+0=System\File system
+1=System SpeedUp
+
+[russian]
+name=Работа с zip-архивами в Windows XP
+info=По умолчанию Windows XP считает zip-файлы папками - это удобно, если у вас быстрый компьютер. На медленных компьютерах можно отключить эту возможность. Также Windows не будет искать файлы в архивах, что значительно ускорит поиск.
+diszip_title=Отключить работу с zip-архивами как с папками
+eblzip_title=Включить работу с zip-архивами как с папками 
+
+[russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+
+[diszip]
+type=button
+run=regsvr32 /u /s zipfldr.dll
+
+[eblzip]
+type=button
+run=regsvr32 /s zipfldr.dll

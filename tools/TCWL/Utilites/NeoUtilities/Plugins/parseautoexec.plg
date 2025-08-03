@@ -1,0 +1,37 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=ParseAutoexec
+languages=english,russian 
+flags=
+
+[english]
+name=Read Environment Variables in Autoexec.bat File
+ParseAutoexec_title=Enable Reading Environment Variables in Autoexec.bat
+ParseAutoexec_info=When this value is enabled the variables declared in the Autoexec.bat file will be parsed and included in the current user environment. 
+Restriction=You may need to restart or log out of Windows for the change to take effect.
+
+[russian]
+name=Считывать переменные окружения из файла Autoexec.bat
+ParseAutoexec_title=Разрешить обработку файла Autoexec.bat
+ParseAutoexec_info=Если этот параметр включен то переменные объявленные в файле Autoexec.bat будут считаны и включены в текущий список переменных среды окружения.
+Restriction=Требуется перезагрузка для вступления изменений в силу.
+
+[ParseAutoexec]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows NT\CurrentVersion\Winlogon
+valtype=reg_sz
+ValName=ParseAutoexec
+valtrue=1
+Default=0
+recommended=1
+
+[russian_subjects]
+0=Система\Загрузка
+1=DOS, Консоль
+[english_subjects]
+0=System\Run
+1=Console and DOS apps

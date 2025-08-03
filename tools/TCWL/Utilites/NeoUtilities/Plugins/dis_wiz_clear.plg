@@ -1,0 +1,40 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=disrunwiz
+flags=
+languages=english,russian 
+
+[english]
+name=Disable Desktop Cleanup Wizard
+disrunwiz_title=Disable Desktop Cleanup Wizard
+disrunwiz_info=By default Windows will run the Desktop Cleanup Wizard every 60 days to remove unused desktop items and shortcuts. This setting will disable it from running automatically.
+restrictions=You may need to restart for the change to take effect.
+
+[english_subjects]
+0=System\Desktop
+1=Restrictions
+2=Icons
+
+[russian]
+name=Мастер Очистки Рабочего стола
+disrunwiz_title=Запретить запуск мастера Очистки каждые 60 дней
+disrunwiz_info=По умолчанию Windows каждые 60 дней запускает мастер Очистки Рабочего стола для удаления неиспользуемых элементов и ярлыков. Этот параметр запретит автоматический запуск этого мастера.
+restrictions=Для появления эффекта перезагрузите систему.
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Запреты
+2=Иконки
+
+[disrunwiz]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Desktop\CleanupWiz
+ValName=NoRun
+valtype=reg_dword
+valtrue=1
+Default=0
+recommended=1

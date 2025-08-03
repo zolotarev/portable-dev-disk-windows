@@ -1,0 +1,39 @@
+[main]
+version=1.0
+date=01.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=ME,2000,XP,2003
+objects=NoFileAssociate
+Languages=english,russian 
+
+[english]
+name=Disable changes in "File Types" tab
+NoFileAssociate_title=Disable changes in "File Types" tab
+NoFileAssociate_info=This settings controls the ability of the Tools -> Folder Options -> "File Types" tab inside Explorer. This tab is used to control which files are opened with which applications.
+Restrictions=You may need to log off for the changes to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Security
+2=Restrictions
+
+[Russian]
+name=Запреты вкладки "Типы файлов"
+NoFileAssociate_title=Запретить редактирование вкладки "Типы файлов"
+NoFileAssociate_info=Этот параметр запрещает в свойствах проводника редактирование вкладки "Типы файлов". Она находится по адресу "Сервис"->"Свойства папки..."->"Типы файлов".
+Restrictions=Возможна потребуется перезагрузка Explorer'а.
+
+[Russian_subjects]
+0=Система\Проводник
+1=Безопасность
+2=Запреты
+
+[NoFileAssociate]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoFileAssociate
+valtype=REG_DWORD
+ValTrue=1
+Default=0

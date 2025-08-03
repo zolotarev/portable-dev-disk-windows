@@ -1,0 +1,132 @@
+======================================================================
+|         Change log for TC UP New...                                |
+======================================================================
+
+Changes from version 1.3 --------------------------2007. 08. 23. 23:35
+ -until now TC UP New always lost the name you typed in when you changed
+  mode (Directory / File), when you didn't notice that wrong mode was
+  set and started typing...
+ -Ultima Prime wanted me to change those menu buttons (Edit, Open
+  directory, Close), so I did
+  you can switch these menus on or off in Settings
+ -Ultima Prime wanted me to make the Extensions dropdown list more
+  useful when Directory is selected as mode, to let the user change
+  the attributes of the new directory there... done!
+ -fixed bug: with 0 extensions (a bit unreal but bug), on startup the
+  program loaded an extension without name ('')
+ -fixed bug: with 0 extensions (a bit unreal but bug), on exit the
+  program couldn't close and displayed an Access Violation error
+ -fixed bug: the program switched AutoComplete function on even if
+  the user didn't want to
+ -changed TabOrder of the main form: you can access the functions of
+  TC UP New with a keyboard, Tab key is working fine
+ -improved "Always on Top": until now it was only staying on top,
+  but now it retrieves the focus from any other application, so if
+  you click on TC (for example) you don't have to activate New again
+  it "stays active" (reactivates itself after 1 millisecond)
+ -fixed bug: a side effect of the previous entry, when the user hit
+  a key after hitting F7, TC UP New was not active, so user had to
+  activate it manually, but not any more (note: you can't use it
+  if you don't set TC UP New to be always on top)
+ -changed method of directory creation: until now TC UP New created
+  the directory, now it sends commands and directory name to Total
+  Commander
+ -fixed bug: the problems with directory creation, like "dir1\dir2\
+  dir3" are solved as a side effect of the previous entry
+ -also a side effect: Total Commander now moves the cursor to the
+  directory what TC UP New creates
+ -also a side effect: opening the directory is faster now, it does
+  not run TC with special parameters, only sends Enter (key) input
+  to the program
+ -from now the active tab of TC can be changed if the mode of TC UP
+  New is Directory, File creation can't be done this way
+ -added hotkeys: hit Alt+F (first character of "File" in your language)
+  hit Alt+D (first character of "Directory" in your language, the
+  hotkeys are underlined by the way
+ -improved functionality under non-administrator accounts,now saving
+  settings is totally stable, no error message is displayed, though
+  settings still can't be saved this way, to set something, you MUST
+  start the program as an Administrator (right click -> Run as...)
+ -as crowley wanted: the layout of Settings window has been changed
+ -the icon of the program has been changed according to an idea of
+  mine, the first special icon was made for TC UP QSP (in TC UP 3.1,
+  but I've already made it), the we thought why not customize all
+  TC UP tool icons? - So I did :D
+ -added some operations to send focus where it belongs :D
+
+
+Changes from version 1.2 --------------------------2007. 06. 23. 19:49
+ -added switch for Staying on top
+ -fixed a small hidden bug: the configuration file was kept in the
+   memory after loading all settings (so the program used more memory
+   than necessary)
+ -added switch for receiving position of TC UP and setting TC UP New's
+   position according to it (and this also fixes the bug with two
+   displays)
+ -from now the skin file can be changed
+ -added skins: 	Glacial, iTunes, LE4-BLACKC, LE4-DEFAULT, Luna (Longhorn
+   Revolution)-BLUE, macos, mxskin69, Plex Style (Media Center Edition)
+ -fixed some (critical :) )issues with the file/directory name
+   combobox
+ -fixed bug: if there was no editor set TC UP New didn't open the file
+   and showed an error message
+ -added different images for Edit and Close buttons, they change if you
+   set something in their menus (check it!)
+ -fixed bug: on starting if mode was directory the extension was not
+   empty, its value was 'txt'
+ -fixed bug: if the language value was wrong in the ini file, the program
+   displayed an error message, now it changes the language to English,
+   this is good if the user doesn't know how to change the language (I
+   know what you think, this is impossible, but what if it isn't?)
+ -fixed bug: if you tried to create a file or directory on an ftp server
+   or any other "Virtual place" like the Registry (wfx plugin of TC UP)
+   then TC UP New failed and you couldn't see the file or directory;
+   cause: if TC is in a virtual directory (see above) it sets the working
+    directory of TC UP New to 'c:\', so TC UP New created those files or
+	directories to 'c:\'
+   it's fixed now but TC UP New must be run with '%P' parameter from TC
+   you have nothing to do, TC UP does it by default
+   current state: TC UP New shows TC's New Directory dialog, I plan to make
+    a fully functional version later, which doesn't have to display this
+	dialog, but I'm not sure if it's possible to make it... I'll try ;)
+  -changed Close button's picture from shutdown to close button
+  -many of the users didn't like TC UP New because it didn't move the
+    cursor to the created directory ... until NOW! moving cursor is not
+	possible from an extarnal (so not TOTALCMD.EXE) program like TC UP
+	New, but opening a directory in TC can be done
+	Note: do not change the active panel of TC UP while running TC UP
+	      New, if you do it will open the created directory on the wrong
+		  panel
+  -TC UP New now can receive the file or directory name under the cursor
+    of TC, you can set how in Settings
+  -fixed the first bug reported by a user (csolaszol86), you can find more
+    information at http://tcup.pl/forum/showthread.php?tid=104&page=1
+  -fixed bugs with Settings window
+
+
+Changes from version 1.1 --------------------------------2007. 05. 29.
+ -added Windows XP style (if user switches Vista style off)
+ -added tooltips for Edit and Close buttons
+ -added support for filetypes like php or doc (these files are
+   bigger 0 bytes even if they are empty)
+   to add a template you just have to create a file in templates
+   directory in TC UP New...'s working directory with a name like
+   this: template.doc where doc means your extension
+ -fixed bug: when editing was off, program did not close
+ -on About tab names are changed to hyperlink buttons
+ -only 1 instance of TC UP New... can run at the same time
+ -default extension: on starting the program the selected extension
+   becomes the same as last used extension
+ -program saves version info into its config file
+ -you can easily exit TC UP New... by pressing the Escape button on 
+  your keyboard
+
+
+======================================================================
+|         Notes for TC UP New...                                     |
+======================================================================
+ 
+ -TC UP New has a bug that I don't know how to fix, but this isn't a
+   problem, because you'll never see this bug: if TC is on the taskbar
+   as icon then then getting its position doesn't work and TC UP New
+   sets its own position to an unreal value so it gets invisible...

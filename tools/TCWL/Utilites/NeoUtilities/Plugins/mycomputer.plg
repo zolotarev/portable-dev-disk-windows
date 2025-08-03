@@ -1,0 +1,36 @@
+[main]
+version=1.0
+date=01.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=NoManageMyComputerVerb
+Languages=english,russian 
+
+[english]
+name=Hiding "Manager" command in context menu
+NoManageMyComputerVerb_title=Hide Computer Management Option in "My computer" context menu
+NoManageMyComputerVerb_info=This setting allows you to remove the "Manage" option from the My Computer context menu. The Computer Management program is used to configure the system. Note: The computer management application can still be used by running "compmgmt.msc".
+Restrictions=You may need to log off for the changes to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Restrictions
+
+[Russian]
+name=Скрытие команды "Управление" в контекстном меню
+NoManageMyComputerVerb_title=Спрятать пункт "Управление" в контекстном меню "Мой компьютер"
+NoManageMyComputerVerb_info=Удаляет пункт Управление из контекстного меню значка Мой компьютер. Консоль "Управление компьютером" будет доступна по команде compmgmt.msc.
+Restrictions=Возможна потребуется перезагрузка Explorer'а.
+
+[Russian_subjects]
+0=Система\Проводник
+1=Запреты
+
+[NoManageMyComputerVerb]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoManageMyComputerVerb
+valtype=REG_DWORD
+ValTrue=1
+Default=0

@@ -1,0 +1,141 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=ME,2000,XP,2003
+objects=NoPlacesBar,NoFileMRU,NoBackButton,Place0,Place1,Place2,Place3,Place4,placesback
+Languages=english,russian
+
+[English]
+name=Open and Save Dialog Box Customization
+info=These settings allow you to remove the places bar, most-recently-used (MRU) list and the back button from the common dialog boxes.
+NoPlacesBar_title=Hides the places bar
+NoPlacesBar_info=
+NoFileMRU_title=Hides the most-recently-used (MRU) list
+NoFileMRU_info=
+NoBackButton_title=Hides the back button
+NoBackButton_info=
+Place0_title=Place 1 on the Places Bar
+Place1_title=Place 2 on the Places Bar
+Place2_title=Place 3 on the Places Bar
+Place3_title=Place 4 on the Places Bar
+Place4_title=Place 5 on the Places Bar
+placesback_title=BackUp standart Places Bar
+
+[English_subjects]
+0=System\Interface
+1=Dialogs
+
+[Russian]
+name=Диалоговое окно открытия и сохранения файла
+info=Windows Me/2000/XP имеет новое диалоговое окно "Открыть\Сохранить файл", которое можно изменить по Вашему желанию. Здесь вы можете это сделать.
+NoPlacesBar_title=Спрятать окно системных папок слева
+NoPlacesBar_info=Воспользуйтесь этим параметром, чтобы вернуться к старому виду диалогового окна Windows 95/98 без окна выбора системных папок слева (так называемого PlacesBar).
+NoFileMRU_title=Убрать список файлов
+NoFileMRU_info=Чтобы убрать выпадающее комбинированное окно со списком файлов (Имя файла), включите этот параметр.
+NoBackButton_title=Убрать кнопку Назад
+NoBackButton_info=Чтобы убрать кнопку Назад из Общего диалогового окна, включите этот параметр.
+Place0_title=Первая папка на панели быстрого доступа
+Place0_info=Здесь вы можете заместо стандартных папок на панели быстрого доступа назначить свои папки.
+Place1_title=Вторая папка на панели быстрого доступа
+Place2_title=Третья папка на панели быстрого доступа
+Place3_title=Четвертая папка на панели бытсрого доступа
+Place4_title=Пятая папка на панели быстрого доступа
+placesback_title=Восстановить стандартную Панель быстрого доступа
+
+[Russian_subjects]
+0=Система\Интерфейс
+1=Диалоги
+
+[NoPlacesBar]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32
+ValName=NoPlacesBar
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+Default=0
+
+[NoFileMRU]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32
+ValName=NoFileMRU
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+Default=0
+
+[NoBackButton]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32
+ValName=NoBackButton
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+Default=0
+
+[Place0]
+type=edit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar
+ValName=Place0
+dialogbutton=open_folder
+Delete_value_if_empty=1
+default=
+
+[Place1]
+type=edit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar
+ValName=Place1
+dialogbutton=open_folder
+Delete_value_if_empty=1
+default=
+
+[Place2]
+type=edit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar
+ValName=Place2
+dialogbutton=open_folder
+Delete_value_if_empty=1
+default=
+
+[Place3]
+type=edit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar
+ValName=Place3
+dialogbutton=open_folder
+Delete_value_if_empty=1
+default=
+
+[Place4]
+type=edit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar
+ValName=Place4
+dialogbutton=open_folder
+Delete_value_if_empty=1
+default=
+
+[Placesback]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32\PlacesBar
+Delete_key=1
+default=1
+dbllist=Place0,Place1,Place2,Place3,Place4
+dblvalue=1

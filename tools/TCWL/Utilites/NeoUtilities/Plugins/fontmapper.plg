@@ -1,0 +1,38 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=font
+languages=english,russian 
+
+
+[english]
+name=Font Mapper
+font_title=Font Mapper
+font_info=
+
+[english_subjects]
+0=Programs\Russian Fonts viewing
+1=Fonts
+2=Troubleshooting
+
+[russian]
+name=Исправление отображения русских шрифтов в программах
+font_title=Корректно отображать русские шрифты в программах
+font_info=Этот параметр может помочь вам если у вас в какой либо Windows-программе неправильно отображаются русские шрифты.
+
+[russian_subjects]
+0=Программы\Отображение русских шрифтов
+1=Шрифты
+2=Решение проблем
+
+[font]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows NT\CurrentVersion\Fontmapper
+ValName=
+ValType=Reg_sz
+valtrue=204
+Default=0
+recommended=1

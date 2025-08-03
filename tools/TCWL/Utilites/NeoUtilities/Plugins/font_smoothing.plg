@@ -1,0 +1,41 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=fontsmooth
+Languages=english,russian 
+
+[English]
+name=Font Smoothing
+fontsmooth_title=Enable Font Smoothing
+fontsmooth_info=This setting controls whether fonts are anti-aliased to appear smoother when displayed within Windows. Note: Font smoothing is only effective when using high color video modes.
+
+[English_subjects]
+0=System\Interface
+1=System SpeedUp
+2=Fonts
+
+[Russian]
+name=Сглаживание экранных шрифтов
+fontsmooth_title=Сглаживать неровности экранных шрифтов
+fontsmooth_info=В режиме "Все юзеры" вы можете установить сглаживание в Окне приветствия. Сглаживание шрифтов эффективно при использовании high color режимов особенно на LCD мониторах.
+Restrictions=Установки вступят в силу после перезагрузки системы или оболочки.
+
+[Russian_subjects]
+0=Система\Интерфейс
+1=Ускорение работы системы
+2=Шрифты
+
+[fontsmooth]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+rootkeyallusers=HKEY_USERS
+keypathallusers=\.DEFAULT\Control Panel\Desktop
+ValName=FontSmoothing
+valtype=REG_SZ
+valtrue=2
+valfalse=0
+recommended=0
+Default=1

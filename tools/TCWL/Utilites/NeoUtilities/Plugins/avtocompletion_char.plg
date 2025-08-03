@@ -1,0 +1,54 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=compchar,QuickEdit
+Languages=english,russian 
+
+[English]
+name=Work with Command Line
+compchar_title=Enable Command Line Completion
+compchar_info=Command completion allows you to type a portion of a file name, and then have the system complete the rest by pressing the specified key. This is similar to the UNIX shell command completion feature. Now when you type the first part of a filename then press the TAB key, Windows will complete the filename for you. Pressing the key multiple times 
+will scroll through all the options. 
+QuickEdit_title=Enable Quick Edit the Command Prompt
+QuickEdit_info=Quick Edit allows you to easily cut and paste text in the command prompt window using the mouse. The ability to use the Edit menu options is still possible.
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[Russian]
+name=Работа с командной строкой
+compchar_title=Включить автомат. дописывание имен файлов по клавише TAB
+compchar_info=После включения данного параметра вы получите возможность при работе в командной строке автоматически (точнее, полуавтоматически, по нажатию <Tab>) "дописывать" имена файлов или каталогов введя только первые буквы. Например, набрав строку CD PR и нажав клавишу <Tab>, вы получите: CD "E:\Program Files".   Особенно удобно при длинных именах с множеством пробелов.
+QuickEdit_title=Включить Быстрое редактирование в командной строке
+QuickEdit_info=Позволяет быстро копировать/вставлять текст в консоли, используя кнопки мыши. Левая кнопка используется для выделения текста в консоли, правая для копирования (если в консоли имеется выделенный текст) или для вставки текста. Примечание: если опция включена, контекстное меню будет не доступно.
+restrictions=Чтобы настройка вступила в силу, необходимо перезапустить консоль.
+
+[compchar]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Command Processor
+ValName=CompletionChar
+valtype=REG_DWORD
+valtrue=9
+default=0
+recommended=1
+
+[QuickEdit]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_USERS
+keypath=\Console
+keypathallusers=\.DEFAULT\Console
+ValName=QuickEdit
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+recommended=1
+
+[russian_subjects]
+0=Система\Файловая система
+1=DOS, Консоль
+[english_subjects]
+0=System\File system
+1=Console and DOS apps

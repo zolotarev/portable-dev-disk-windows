@@ -1,0 +1,46 @@
+[main]
+version=2.2
+date=01.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=qos,packetcount
+Languages=english,russian 
+
+[English]
+name=QoS Packet Scheduler
+qos_title=Reserved QoS Bandwidth
+qos_info=This setting determines the percentage of connection bandwidth that the system can reserve for QoS traffic. By default, the Packet Scheduler limits the system to 20 percent of the bandwidth of a connection. Note: This can be change on an adapter-by-adapter basis by creating the same value in [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Psched\Parameters\Adapters\{Adpater-ID}]. 
+packetcount_title=number of outstanding packets
+packetcount_info=This setting specifies the maximum number of outstanding packets permitted on the system. When the number of outstanding packets reaches this limit, the Packet Scheduler postpones all submissions to network adapters until the number falls below this limit.
+restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\Internet
+
+[Russian]
+name=Диспетчер пакетов QoS
+qos_title=% Ограничение пропускной способности
+qos_info=Windows XP по умолчанию выделяет часть интернет-канала для очень полезной штуки, которая называется Quality of Service (QoS). Назначение QoS - улучшать распределение трафика программ, написанных с учетом QoS API. Другое дело, что этих программ днем с огнем не сыскать (вернее, у меня лично они не стоят), поэтому резервирование канала под ненужный сервис - непозволительная роскошь. Этот параметр определяет долю в процентах пропускной способности, которая может быть зарезервирована системой. Внимание: если ограничение пропускной способности задано в реестре для конкретного сетевого адаптера, эта политика игнорируется при настройке этого сетевого адаптера.
+packetcount_title=Число пакетов
+packetcount_info=Указывает максимально допустимое число пакетов, ожидающих обработки на этом компьютере. Если количество пакетов, ожидающих обработки, достигает этого предела, диспетчер пакетов откладывает передачу пакетов сетевым адаптерам до тех пор, пока их число не станет меньше этого уровня. Если эта политика включена, можно ограничить число ожидающих обработки пакетов. Если эта политика отключена или не задана, эта политика не оказывает влияния на работу системы. Внимание: если максимальное число пакетов, ожидающих обработки, указано в реестре для конкретного сетевого адаптера, эта политика игнорируется при настройке этого сетевого адаптера.
+restrictions=Перезагрузите Windows
+
+[Russian_subjects]
+0=Система\Интернет
+
+[qos]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Windows\Psched
+ValName=NonBestEffortLimit
+valtype=REG_DWORD
+default=20
+recommended=0
+
+[packetcount]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Windows\Psched
+ValName=MaxOutstandingSends
+valtype=REG_DWORD
+default=65535

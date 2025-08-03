@@ -1,0 +1,60 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=enblrouting,RoutingBufSize,RoutingPackets
+Languages=english,russian 
+
+[English]
+name=Control TCP/IP Routing Parameters
+enblrouting_title=Enable routing
+enblrouting_info=
+RoutingBufSize_title=total amount of buffer space to allocate for routing packets
+RoutingBufSize_info=Set it equal the amount of buffer space to allocate for routing packets, the default is 73,216.
+RoutingPackets_title=maximum number of packets that can be routed simultaneously
+RoutingPackets_info=Set it to equal the number of packets that can be routed simultaneously, the default is 50.
+
+[English_subjects]
+0=System\Network
+
+[Russian]
+name=Установка параметров маршрутизации TCP/IP
+enblrouting_title=Разрешить маршрутизацию (роутинг)
+enblrouting_info=Указывает, активизирована ли статическая маршрутизация. Microsoft TCP/IP не предоставляет протокола маршрутизации, поэтому все элементы таблица маршрутизации должны быть введены с помощью команды route. Значение по умолчанию "отключено".
+RoutingBufSize_title=Размер буфера для хранения маршрутизируемых пакетов
+RoutingBufSize_info=Размер буфера для хранения маршрутизируемых пакетов. По умолчанию 73216.
+RoutingPackets_title=Количество одновременно маршрутизируемых пакетов
+RoutingPackets_info=Количество одновременно маршрутизируемых (перенаправляемых) пакетов. По умолчанию 50.
+
+[Russian_subjects]
+0=Система\Сеть
+
+[enblrouting]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\VxD\MSTCP
+ValName=EnableRouting
+valtype=REG_SZ
+valtrue=1
+dbllist=RoutingBufSize,RoutingPackets
+dblvalue=0
+Default=0
+
+[RoutingBufSize]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\VxD\MSTCP
+ValName=RoutingBufSize
+valtype=REG_dword
+valtype98=REG_SZ
+Default=73216
+
+[RoutingPackets]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\VxD\MSTCP
+ValName=RoutingPackets
+valtype=REG_dword
+valtype98=REG_SZ
+Default=50

@@ -1,0 +1,39 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=bighdd
+languages=english,russian
+flags=danger
+
+[english]
+name=Enable 48-bit LBA Support for Large Hard Drives
+bighdd_title=Enable 48-bit LBA Support for Large Hard Drives
+bighdd_info=If your ATAPI hard disk is bigger than 137 gigabytes, Windows XP (without any service pack) will be unable to take full advantage of it due to its 32-bit LBA support. This tweak allows you to use 48-bit LBA support - place a tick in the box to enable this. WARNING: Your system MUST meet these requirements: 1. You have a 48-bit LBA compatible BIOS. 2. You have a hard disk with a capacity greater than 137 gigabytes. Enabling this on systems that do not meet these requirements MAY RESULT IN DATA LOSS! You have been warned!!!
+Restrictions=Restart Windows to take effect.
+
+[russian]
+name=Включение 48-разрядный режим для больших дисков
+bighdd_title=Включить 48-разрядный режим для Hdd более 137 Гб
+bighdd_info=По умолчанию в Windows 2000,XP,2003 48-битная LBA поддержка для ATAPI жестких дисков отключена. С помощью этого параметра вы можете использовать жесткие диски объёмом более 137 ГБ, что является пределом для обычной на сегодня 28 битной адресации. Для правильной поддержки функционирования жестких дисков большой емкости в
+режиме 48-бит LBA ATAPI необходимо выполнение следующих условий: 1. На компьютере должна быть установлена версия BIOS, совместимая с режимом 48-бит LBA. 2. Жесткий диск компьютера должен иметь емкость более 137 гигабайт (ГБ). 3. На компьютере должен быть установлен Windows XP SP1. 4. Должна быть установлена поддержка данного режима.
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[bighdd]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Services\Atapi\Parameters
+ValName=EnableBigLba
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+recommended=1
+
+[russian_subjects]
+0=Железо\Жесткий диск
+1=Решение проблем
+
+[english_subjects]
+0=Hardware\Hard Drive
+1=Troubleshooting

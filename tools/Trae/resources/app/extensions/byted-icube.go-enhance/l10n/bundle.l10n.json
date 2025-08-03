@@ -1,0 +1,7 @@
+{
+	"Rich Go language support.": "Rich Go language support.",
+	"Run code snippet or code file for multiple languages": "Run code snippet or code file for multiple languages",
+	"Switching Go version when \"go.goroot\" is set is unsupported.": "Switching Go version when \"go.goroot\" is set is unsupported.",
+	"Reload Window so that the Go tools can respect the change to GO111MODULE": "Reload Window so that the Go tools can respect the change to GO111MODULE.",
+	"Reload": "Reload"
+}

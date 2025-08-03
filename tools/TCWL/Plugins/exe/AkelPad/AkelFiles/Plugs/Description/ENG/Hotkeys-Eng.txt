@@ -1,0 +1,75 @@
+*****************************************************************
+***                Hotkeys AkelPad plugin v1.2                ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Assign user hotkeys.
+
+
+*** Functions ***
+
+Hotkeys::Main
+Main function plugin.
+
+
+*** Syntax ***
+
+Variables:
+  %f active file
+  %d directory of active file
+  %a AkelPad's directory
+  %% symbol %
+
+Commands:
+  [Command(..) | Exec(..) | Call(..) | +Call(..) | Font(..) | Recode(..)]
+    Command(number)
+      Command(4162)
+        method calls the internal command at number 4162. In this case this code
+        is responsible for opening a dialog box "Go to line...".
+        For the full list of commands: see AkelDLL.h in source code of a plugin.
+    Exec("command line", ["working directory"])
+      Exec("notepad.exe")
+        method calls notepad.
+      Exec(`notepad.exe`)
+        method calls notepad.
+      Exec('notepad.exe')
+        method calls notepad.
+      Exec(`rundll32.exe shell32,ShellExec_RunDLL "%f"`, "%d")
+        method pass an active file for opening on Windows association.
+    Call("Plugin::Function", [additional parameters])
+      Call("Scripts::Main")
+        method calls Scripts plugin and Main function.
+    +Call("Plugin::Function", [additional parameters])
+      +Call("LineBoard::Main")
+        method calls LineBoard plugin and Main function. Plug-in will work also after
+        program restart.
+    Font("FaceName", Pattern, Size)
+      Font("Courier", 0, 10)
+        method sets Courier normal font with 10 pt.
+      Font("Courier", 1, 10)
+        method sets Courier italic font with 10 pt.
+      Font("Courier", 2, 10)
+        method sets Courier bold font with 10 pt.
+      Font("Courier", 3, 10)
+        method sets Courier bold italic font with 10 pt.
+    Recode(RecodeFrom, RecodeTo)
+      Recode(1252, 437)
+        method recodes the text from 1252 codepage to 437.
+
+Examples:
+  "Recode selection" Command(4182)
+  "" Command(4182)
+  "Sort lines" Call("Lines::SortStrAsc")
+  -"Spell check" Call("Scripts::Main", 1, "SpellCheck.js", "", 0)
+  "Syntax highlighting" +Call("HighLight::Main")
+  "Registry editor" Exec("regedit.exe")
+
+
+*** Requirements ***
+
+AkelPad 4.0.4 or higher
+AkelPad 3.6.1 or higher

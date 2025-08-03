@@ -1,0 +1,62 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=accounts,mailpath,title4
+languages=english,russian 
+
+[english] 
+name=Outlook Express
+mailpath_title=Location of the Outlook Express 3.x,4.x Mail and News Files 
+mailpath_info=This setting allows you to change the location of the mail and news files stored by Outlook Express to another directory or partition. Then move the 'mail' and 'news' folders from the old location to the new and restart Outlook Express. Note: The "mail" and "news" folder must be manually created or moved to the new location. 
+accounts_title=Disable Account Changes in Outlook Express
+accounts_info=This setting disables the ability for users to create or modify any mail, news or directory accounts in Outlook Express.
+title4_title=Outlook Express 4.0 Window Title
+title4_info=This setting allows you to customize Outlook Express by using your own window title. For example you could rename Outlook Express to 'My Mail Reader' or anything else you like!
+restrictions=Restart Outlook Express for the change to take effect.
+
+[english_subjects]
+0=Programs
+1=Internet
+2=Paths
+
+[russian]
+name=Outlook Express
+mailpath_title=Расположение файлов почты и новостей Outlook Express 3.x,4.x
+mailpath_info=Если Вы установили Windows на отдельном диске и хотите, чтобы на этот диск не производилась запись ненужных файлов, Вы можете изменить расположение файлов почты и новостей, сохраняемых Outlook Express на другой диск.  Не забудьте переместить папки "Mail" и "News" из старого места в новое.
+accounts_title=Запретить редактирование Учетных записей
+accounts_info=Скрывает команду "Учетные записи" в Outlook Express (Сервис-Учетные записи), и блокирует доступ к учетным записям.
+title4_title=Заголовок окна Outlook Express 4.0
+title4_info=
+restrictions=Требуется перезапуск Outlook Express
+
+[russian_subjects]
+0=Программы
+1=Интернет
+2=Пути, каталоги, папки
+
+[mailpath]
+Type=Edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Outlook Express
+ValName=Store Root
+dialogbutton=open_folder
+titletype=top
+default=
+
+[accounts]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Outlook Express
+ValName=No Modify Accts
+valtype=reg_dword
+valtrue=1
+default=0
+
+[title4]
+Type=Edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Outlook Express
+ValName=WindowTitle
+default=

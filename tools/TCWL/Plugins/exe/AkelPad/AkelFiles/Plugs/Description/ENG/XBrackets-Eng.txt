@@ -1,0 +1,88 @@
+-----------------------------------------------------------
+XBrackets plugin for AkelPad 3.6.0 (and above)
+-----------------------------------------------------------
+
+This plugin allows to:
+1) autocomplete brackets ([{""}]) i.e. it inserts 
+   corresponding right bracket when the left bracket 
+   is typed.
+   The plugin uses "smart" autocompletion: 
+   - next character is analysed for ([{ brackets;
+   - next & previous characters are analysed for " quote.
+2) highlight active brackets i.e. it highlights a bracket 
+   under the cursor and its corresponding pair bracket.
+
+Note:
+To prevent repainting of active brackets highlighted,
+XBrackets.dll must be loaded AFTER HighLight.dll.
+   
+--------
+History:
+--------
+v.2.3 (August 2008)
+ + several issues fixed
+
+v.2.2 (August 2008)
+ * for AkelPad 3.6.0+/4.0.1+
+ + now GoToMatchingBracket does not require brackets to be highlighted
+ + several issues fixed
+
+v.2.1 (August 2008)
+ + new function: GoToMatchingBracket
+ + small optimizations
+
+v.2.0 (July 2008)
+ * for AkelPad 3.6.0+
+
+v.1.9 (April 2008)
+ * the plugin's name has been changed to XBrackets
+ + several small improvements
+
+v.1.8 (March 2008)
+ - Fixed: crash when AkelPad 3.5.0 exits
+
+v.1.7 (January 2008)
+ + (optional) autocomplete ' '
+ + (optional) autocomplete and highlight < />
+
+v.1.6 (November 2007)
+ + Compatibility with AkelPad 3.4.2+
+
+v.1.5 (September 2007)
+ * for AkelPad 3.4.0+
+ - Fixed: commented brackets (C/C++/Pascal) were processed incorrectly
+
+v.1.4 (August 2007)
+ * for AkelPad 3.3.0+
+ - Fixed: highlighted brackets could mark the LineBoard panel
+ - Fixed: some internal variables were initialized incorrectly
+
+v.1.3 (July 2007)
+ * for AkelPad 3.3.0+
+ + brackets are not highlighted after // inside C/C++/Pascal files 
+ + calling Settings dialog does not activate the plugin (AkelBrackets::Main)
+ + the plugin can be activated/deactivated from Settings dialog
+
+v.1.2 (March 2007)
+ * for AkelPad 3.3.0+
+ - edit-control's formatting rectangle was determined incorrectly
+ + (option) autocomplete brackets even if corresponding right bracket exists
+ + size of dll-file is reduced (using Build.cmd)
+
+v.1.1 (Feb 2007)
+ * for AkelPad 3.2.1+
+ + highlight active brackets
+ + settings dialog
+
+v.1.0 (Oct 2006)
+ * initial version 
+ * for AkelPad 3.1.2+
+ + autocomplete brackets
+
+
+The author expresses his thanks to Aleksander Shengalts 
+aka Instructor for his help in creation and testing 
+of this plugin.
+-----------------------------------------------------------
+(C) Oct 2006 - Aug 2008, Vitaliy Dovgan aka DV
+          dvv81 <at> ukr <dot> net

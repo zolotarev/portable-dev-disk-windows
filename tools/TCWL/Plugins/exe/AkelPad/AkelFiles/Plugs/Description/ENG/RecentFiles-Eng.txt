@@ -1,0 +1,24 @@
+*****************************************************************
+***              RecentFiles AkelPad plugin v1.4              ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Work with recent files list.
+
+
+*** Functions ***
+
+RecentFiles::DeleteNonExistent
+Silently delete recent files records of non-existent files.
+
+RecentFiles::Show
+Show recent files menu.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

@@ -1,0 +1,36 @@
+[main]
+version=1.0
+date=08.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=98,ME,2000,XP,2003
+objects=WallPaperDir
+Languages=english,russian 
+
+[english]
+name=Wallpaper Additional Directory
+WallPaperDir_title=Wallpaper Additional Directory
+WallPaperDir_info=If you select the "Display" control inside your Control Panel, you can choose a wallpaper by selecting the "Desktop" tab. The list that is visible inside this tab does normally only show the pictures of two folders: Your Windows folder (C:\Windows for example) and the wallpaper folder below it (%SystemRoot%\Web\Wallpaper). If you have your own folder for wallpapers and want to activate a picture from the folder, you always need to click on the "Browse…" button to do so. To have the pictures from your folder directly selectable inside the "Desktop" tab, simply specify the folder here. That's much easier, isn't it?
+
+[english_subjects]
+0=System\Desktop
+1=Control Panel
+
+[Russian]
+name=Дополнительный каталог обоев рабочего стола
+WallPaperDir_title=Дополнительный каталог обоев рабочего стола
+WallPaperDir_info=Когда вы открываете окно настроек "Экран", на вкладке "Рабочий стол" вы можете выбрать фоновый рисунок из предложенного списка или нажав кнопку "Обзор" выбрать свой файл картинки. Стандартный предлагаемый список содержит рисунки из  двух каталогов: 1-Каталог Windows и 2-Дополнительный каталог. Воспользовавшись данным параметром вы можете переназначить второй дополнительный каталог после чего в списке будут отображаться все найденные в нем графические файлы.
+WallPaperDir_title=
+
+[Russian_subjects]
+0=Система\Рабочий Стол
+1=Панель управления
+
+[WallPaperDir]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion
+ValName=WallPaperDir
+valtype=REG_EXPAND_SZ
+Default=%SystemRoot%\Web\Wallpaper
+titletype=top
+dialogbutton=open_folder

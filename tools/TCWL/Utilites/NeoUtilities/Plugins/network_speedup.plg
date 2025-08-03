@@ -1,0 +1,46 @@
+[main]
+version=1.0
+date=29.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=noschedul,noprinters
+Languages=english,russian 
+
+[english_subjects]
+0=System\Network
+
+[English]
+name=Speed-up Browsing Remote Computers
+info=When you browse a Windows 95, 98 or Me machine from a Windows 2000 or XP computer extra time is taken to determine if any scheduled tasks or printers are enabled on the destination computer.
+noschedul_title=Disable checking for scheduled tasks
+noschedul_info=
+noprinters_title=Disable checking for printers
+noprinters_info=
+restrictions=The change should take effect immediately.
+
+[russian_subjects]
+0=Система\Сеть
+
+[Russian]
+name=Ускорение обзора сети
+info=При просмотре удаленной машины с установленной Windows 95,98,ME дополнительно тратиться время на поиск Назначенных заданий и Принтеров на этой машине. Чтобы повысить скорость просмотра включите данные параметры
+noschedul_title=Не искать Назначенные задания на удаленых компьютерах
+noschedul_info=
+noprinters_title=Не искать Принтеры задания на удаленых компьютерах
+noprinters_info=
+
+[noschedul]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\RemoteComputer\NameSpace\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}
+delete_key=1
+default=0
+recommended=1
+
+[noprinters]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\RemoteComputer\NameSpace\{2227A280-3AEA-1069-A2DE-08002B30309D}
+delete_key=1
+default=0
+recommended=1

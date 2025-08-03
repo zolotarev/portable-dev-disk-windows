@@ -1,0 +1,46 @@
+[main]
+PluginType=Registry 
+version=2.1
+date=01.04.2004
+Author=CraftWR tranceriver@mail.ru (one more time...) 
+Support=95,98,ME,NT,2000,XP,2003
+Objects=MaxConnectionsPer1_0Server,MaxConnectionsPerServer  
+Languages=russian,english
+
+[english]
+Name=Change the Number of Simultaneous HTTP Sessions
+Info=Windows normally limits the number of simultaneous connections made to a single web server. This behavior can be seen in Internet Explorer when downloading multiple files from a web site and only a certain number will be active at any one time.  Note: This affects all Windows Internet applications that use the standard API, including Internet Explorer.
+MaxConnectionsPer1_0Server_title=Number of Simultaneous Connections
+MaxConnectionsPerServer_title=Number of Simultaneous Connections 2
+Restrictions=
+
+[english_subjects]
+0=System\Internet
+
+[Russian_subjects]
+0=Система\Интернет
+
+[Russian]
+Name=Ускорение работы Inernet Explorer
+Info=В Internet Explorer количество одновременных сеансов загрузки ограничено до двух и дополнительно может выполняться один сеанс в режиме ожидания. Однако при повышении скорости соединения ограничение в два соединения становится сдерживающим фактором. Чтобы увеличить количество одновременных подключений к серверам Интернета используйте этот плагин. Рекомендуется ставить не более 8.
+Restrictions=Перезагрузите IE
+MaxConnectionsPer1_0Server_title=кол-во одновременных подключений
+MaxConnectionsPerServer_title=кол-во подключений к сереверам в internet
+
+[MaxConnectionsPer1_0Server]
+Type=Spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Internet Settings
+ValName=MaxConnectionsPer1_0Server
+valtype=REG_DWORD
+recommended=8
+Default=2
+
+[MaxConnectionsPerServer]
+Type=Spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Internet Settings
+ValName=MaxConnectionsPerServer
+valtype=REG_DWORD
+recommended=10
+Default=4

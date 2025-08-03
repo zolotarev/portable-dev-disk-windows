@@ -1,0 +1,40 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=Assistant
+languages=english,russian 
+
+[english] 
+name=Office XP - Assistant
+info=
+Assistant_title=Path for *.acs file
+Assistant_info=
+Restrictions=Restart Office.
+
+[english_subjects]
+0=Programs\Microsoft Windows Office
+1=Paths
+2=Microsoft Office
+
+[russian]
+name=Office XP - Ассистент
+Assistant_title=Путь к acs-файлу персонажа 
+Assistant_info=Можно подключать собственных персонажей к приложениям Office. Этот способ удобен, если ваш персонаж находится не в стандартной папке персонажей, который сканируется Office для выбора нового персонажа. Например, таким образом вы можете подключить персонаж Magic Gooddy, который находится в своей папке.
+Restrictions=Для вступления изменений в силу перезапустите приложения Office.
+
+[russian_subjects]
+0=Программы\Microsoft Windows Office
+1=Пути, каталоги, папки
+2=Microsoft Office
+
+[Assistant]
+Type=Edit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Office\Common\Assistant
+ValName=AsstFile
+dialogbutton=open_file
+dialogfiltr=Microsoft Office Assistant files *.acs|*.acs
+Default=

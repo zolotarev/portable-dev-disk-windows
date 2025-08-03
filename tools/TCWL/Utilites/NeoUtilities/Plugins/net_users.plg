@@ -1,0 +1,39 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=restanonim
+Languages=english,russian 
+
+[English]
+name=Restrict Anonymous User Access
+restanonim_title=Restrict Anonymous User Access
+restanonim_items=Allow anonymous users,Restrict anonymous users,Allow users with explicit anonymous permissions
+restanonim_info=Windows has a feature where anonymous users can list domain user names and enumerate share names. Users who want enhanced security may optionally restrict this functionality. Note: Users must be using a minimum of Windows NT 4.0 with Service Pack 3 for this setting to be enabled.
+restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\Network
+1=Security
+
+[Russian]
+name=Доступ к расшаренным ресурсам компьютера
+restanonim_title=Права анонимных пользователей
+restanonim_items=Разрешить доступ,Запретить просмотр ресурсов,Отказывать в любой неявном доступе
+restanonim_info=Этот параметр закрывает для анонимного пользователя доступ к реестру, и позволяет запретить выдачу ему списка сетевых ресурсов сервера и списка пользователей домена. Если параметр имеет значение "Запретить просмотр ресурсов" - запрещает анонимным юзерам просматривать удаленно учетные записи и расшаренные ресурсы. "Отказывать в любой неявном доступе" - отказывает любой неявный доступ к системе (в сетевом окружении компьютер не будет виден, однако, доступ к нему можно будет получить, обратившись к нему по его IP). В Windows NT 4.0 необходимо  наличие Service Pack 3.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[Russian_subjects]
+0=Система\Сеть
+1=Безопасность
+
+[restanonim]
+type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\LSA
+ValName=RestrictAnonymous
+valtype=REG_DWORD
+valcase=0,1,2
+default=0
+Recommended=1

@@ -1,0 +1,39 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=forceavtolog
+flags=
+Languages=english,russian 
+
+[English]
+name=Force the Use of Automatic Logon
+forceavtolog_title=Force the Use of Automatic Logon
+forceavtolog_info=Normally when a Windows machine is configured to automatically logon to a specified account users can bypass this and enter alternate account information. This tweak forces the machine to auto logon and to ignore any bypass attempts.
+restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\login
+1=Security
+2=Restrictions
+
+[Russian]
+name=Запрет на обход Автоматического входа в систему
+forceavtolog_title=Запретить обход Автоматического входа в систему
+forceavtolog_info=По умолчанию когда система настроенна на Автоматический вход в систему под определенным именем пользователь может обойти автологин. Тем самым вместо автоматической загрузки появиться окно ввода логина и пароля, что дает возможность загрузиться пользователю под другим аккаунтом и  воспользоваться информацией данного аккаунта. Этот параметр принудительно ставит  автологин и игнорирует всевозможные пути обхода автологина.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[Russian_subjects]
+0=Система\Логин
+1=Безопасность
+2=Запреты
+
+[forceavtolog]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=ForceAutoLogon
+ValType=Reg_sz
+valtrue=1
+Default=0

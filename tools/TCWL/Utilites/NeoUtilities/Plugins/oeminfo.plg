@@ -1,0 +1,106 @@
+[main]
+Plugintype=ini
+version=2.11
+date=21.05.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+inifilename=oeminfo.ini
+objects=Model,Manufacturer,info0,info1,oemimage,button
+Languages=english,russian 
+
+[English]
+name=Show Computer Manufacturer and Support Information
+info=This tip lets you include company and support information on the System Properties page in Control Panel. This is especially useful if you run a computer store and want your customers to be reminded where they bought their PC and where to get technical support. To add the manufacturer and support information you need to create two new files in the Windows system directly, normally "C:\WINDOWS\SYSTEM" for Windows 95, 98 and Me and "C:\WINNT\SYSTEM32" for Windows NT and 2000. The other file you need to create is a logo file. This is a standard Windows bitmap file (172 x 172 pixels), saved as "OEMLOGO.BMP" in the Windows System directory.
+Model_title=Computer Model
+Model_info=Your Computer Model
+Manufacturer_title=Your Company
+Manufacturer_info=Your Company, Inc.
+url_title=Your support site
+url_info=Sample: http://your.support.site/
+file_title=Html file to display
+file_info=Sample: c:\your\local\support\file.htm
+info0_title=Support
+info0_info=first line of support information
+info1_title=
+button_title=Show information window
+
+[English_subjects]
+0=System\Information
+
+[Russian]
+name=Информация о производителе и поддержке
+info=Здесь вы можете изменить информацию отображаемую в окне Свойства "Мой компьютер". Еще вы можете отобразить любой bmp файл в левом нижнем углу этого окна. В директорию Windows\system (\system32 для NT систем) записать файл oemlogo.bmp Параметры файла: 256-цветов, размер 180х114.
+Model_title=Модель
+Model_info=Здесь введите модель вашего компьютера. Этот параметр должен быть обязательно введен иначе ничего отображаться не будет.
+Manufacturer_title=Производитель
+Manufacturer_info=Здесь введите имя производителя вашего компьютера. В принципе можете вводить что угодно.
+url_title=Сайт поддержки
+url_info=Здесь можете ввести адрес сайта например: http://your.support.site
+file_title=Html файл
+file_info=Здесь введите локальный адрес Html-файла например: c:\your\local\support\file.htm
+info0_title=Поддержка
+info0_info=Здесь вы можете набрать любой текст, который будет отображаться при нажатии на появившуюся кнопку "Поддержка" в парвом нижнем углу вкладки "Общие".
+info1_title=
+oemimage_title=
+oemimage_info=Эта картинка показывается в Окне свойств компьютера.
+button_title=Показать окно информации
+
+
+[Russian_subjects]
+0=Система\Информация
+
+[Model]
+type=edit
+section=general
+valname=Model
+valtype=string
+default=
+dbllist=Manufacturer,url,file,info0,info1,oemimage
+dblvalue=
+
+[Manufacturer]
+type=edit
+section=general
+valname=Manufacturer
+valtype=string
+default=
+
+[url]
+type=edit
+section=general
+valname=SupportURL
+valtype=string
+default=
+
+[file]
+type=edit
+section=general
+valname=LocalFile
+valtype=string
+default=
+
+[info1]
+type=edit
+section=Support Information
+valname=line2
+valtype=string
+default=
+
+[info0]
+type=edit
+section=Support Information
+valname=line1
+valtype=string
+default=
+
+[oemimage]
+type=image
+path={sysdir}\oemlogo.bmp
+height=114
+width=180
+left=8
+stretch=0
+
+[button]
+type=button
+run=control.exe SYSDM.CPL

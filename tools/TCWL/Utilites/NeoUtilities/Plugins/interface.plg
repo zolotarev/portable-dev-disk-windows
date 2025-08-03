@@ -1,0 +1,70 @@
+[main]
+version=2.1
+date=21.05.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=minanimate,SmoothScroll,dragfull
+Languages=english,russian 
+
+[English]
+name=Interface speedup
+minanimate_title=Enable Windows Animation
+minanimate_info=Although the animation function can make animated Windows look good, it can also slow down your PC if you have a slower graphics card. This setting allows you to control whether the function is enabled or disabled. 
+SmoothScroll_title=Disable smooth scrolling function
+SmoothScroll_info=This setting allow you to disable the Windows smooth scrolling function, which on an low-powered system can cause performance degradation.
+dragfull_title=Full Window Drag Option
+dragfull_info=This setting enables the Full Windows Drag function, which allow you to view the contents of window while dragging it across the screen, instead of just the standard outline. 
+Restrictions=Restart or log off Windows for the change to take effect. 
+
+[English_subjects]
+0=System\Interface
+1=System SpeedUp
+
+[Russian]
+name=Ускорение работы интерфейса
+minanimate_title=Включить анимацию окон Windows
+minanimate_info= По умолчанию у Windows включены функции анимации окон, хоть это и может выглядеть красиво, но они могут замедлить ваш PC, если Вы имеете медленную графическую плату. Эти параметры настройки позволяют Вам управлять функцией анимации Windows.
+SmoothScroll_title=Запретить функцию гладкой прокрутки в Windows
+SmoothScroll_info=Этот параметр позволяет Вам отключать функцию гладкой прокрутки в Windows, которая на маломощной системе может уменьшить ее эффективность.
+dragfull_title=Разрешить Перемещение всего окна
+dragfull_info=Эта установка включает функции перемещения всего окна, которые позволяют Вам видеть содержание окна при перемещении его по экрану, вместо одного контура.
+Restrictions=Установки вступят в силу после перезагрузки системы или оболочки.
+
+[Russian_subjects]
+0=Система\Интерфейс
+1=Ускорение работы системы
+
+[minanimate]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop\WindowMetrics
+ValName=MinAnimate
+valtype=REG_SZ
+valtrue=1
+valfalse=0
+recommended=0
+default=1
+
+[SmoothScroll]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=SmoothScroll
+.valtype=REG_DWORD
+valtype=reg_binary
+binsize=4
+valtrue=0
+valfalse=1
+recommended=1
+default=0
+
+[dragfull]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=DragFullWindows
+valtype=REG_SZ
+valtrue=1
+valfalse=0
+recommended=0
+default=0

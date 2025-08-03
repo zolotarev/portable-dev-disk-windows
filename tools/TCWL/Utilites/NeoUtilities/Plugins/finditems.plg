@@ -1,0 +1,57 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=ME,2000,XP,2003
+objects=findcomp,findman,findinet
+languages=english,russian 
+flags=
+
+[english]
+name=Titles of items "Find" submenu
+findcomp_title=Find Files and Folders
+findcomp_info=
+findman_title=Find People
+findman_info=
+findinet_title=Find in Internet
+findinet_info=
+
+[english_subjects]
+0=System\Start Menu
+1=Names, titles, descriptions
+
+[russian]
+name="Найти" - Названия Подпунктов
+info=В пункте Найти могут присутствовать различные подпункты. Например, у меня там затесались Файлы и папки..., В Интернете..., Людей..., For MP3 files..., For Files on Internet... Названия всех этих пунктов можно изменить. Например вместо "Людей" будет красоваться надпись "Ламеров"
+findcomp_title=Найти Файлы и Папки
+findcomp_info=
+findman_title=Найти Людей
+findman_info=
+findinet_title=Найти в Интернете
+findinet_info=
+
+[russian_subjects]
+0=Система\Меню "Пуск"
+1=Названия, надписи, описания
+
+
+[findcomp]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FindExtensions\Static\ShellSearch\0
+valtype=reg_sz
+ValName=
+
+[findman]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FindExtensions\Static\WabFind\0
+valtype=reg_sz
+ValName=
+
+[findinet]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FindExtensions\Static\WebSearch\0
+valtype=reg_sz
+ValName=

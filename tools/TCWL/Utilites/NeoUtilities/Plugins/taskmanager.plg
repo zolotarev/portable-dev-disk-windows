@@ -1,0 +1,45 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=distm,runtm
+flags=
+Languages=english,russian 
+
+[english]
+name=Task manager
+distm_title=Disable Task Manager
+distm_info=This setting controls the ability for users to start Task Manager and view processes, running applications and make changes to the priority or state of the individual processes.
+runtm_title=Run Task manager
+Restrictions=You may need to log off for the changes to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Security
+2=Restrictions
+
+[Russian]
+name=Диспетчер задач
+distm_title=Запретить Диспетчер задач
+distm_info=Включает или отключает способность пользователя запускать Администратор задач, для наблюдения за  процессами, выполнением программ, а так же созданием изменений в приоритете или в состоянии индивидуальных процессов. (Этот параметр была добавлен в Сервисном пакете 2.)
+runtm_title=Запустить Диспетчер задач
+Restrictions=Возможна потребуется перезагрузка Explorer'а.
+
+[Russian_subjects]
+0=Система\Проводник
+1=Безопасность
+2=Запреты
+
+[distm]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=DisableTaskMgr
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[RunTM]
+Type=button
+run=taskmgr.exe

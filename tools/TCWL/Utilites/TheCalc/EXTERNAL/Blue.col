@@ -1,0 +1,17 @@
+[Main]
+Name=Синяя
+[Form]
+Form=$00986a41
+TopBorderEnd=$00986844
+TopBorderStart=$004d331b
+BottomBorderStart=$00986844
+BottomBorderEnd=$004d331b
+Picture=$004d331b
+Display=$00ffffa4
+DisplayFont=$00000000
+Menus=$00ffffa4
+[AllButtons]
+Start=$00ffe9b9
+End=$00c0b8b4
+NonActive=$00ffffa4
+NonActiveBorder=$00ffffa4

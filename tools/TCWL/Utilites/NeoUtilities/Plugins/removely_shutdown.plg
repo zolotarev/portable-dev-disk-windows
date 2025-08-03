@@ -1,0 +1,40 @@
+[main]
+version=1.0
+date=03.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=RefuseReset
+Languages=english,russian 
+
+[English]
+name=Remotely Shutdown the Computer Browser Service
+RefuseReset_title=Disable the Ability to Remotely Shutdown the Computer Browser Service
+RefuseReset_info=By default, any user can send commands to all machines in the current subnet to shutdown their Computer Browser Service (ResetBrowser request). If this option is deactivated, this computer will IGNORE any requests to shutdown the Computer Browser service. This might be a good idea for a high-security site. IMPORTANT: To enable this setting, you must either have NT 4.0 SP 6a Security Rollup Package (SRP) or Windows 2000 SP2. Windows XP (and upwards) do not need a special patch to make this setting work.
+restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\Network
+1=Security
+2=Restrictions
+
+[russian_subjects]
+0=Система\Сеть
+1=Безопасность
+2=Запреты
+
+[Russian]
+name=Удаленное выключение Computer Browser Service
+RefuseReset_title=Запретить удаленное выключение Computer Browser Service
+RefuseReset_info=По умолчанию любой пользователь может послать команду всем машинам в текущей подсети завершить Computer Browser Service (ResetBrowser request). Если включить данный параметр то, ваш компьютер будет игнорировать все попытки послать запрос на завершение службы. ВАЖНО: для корректной работы этого параметра в NT 4.0 требуется наличие установленного SP6a Security Rollup Package (SRP), в Windows 2000 требуется SP2.
+restrictions=Требуется перезагрузка Windows.
+
+[RefuseReset]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Services\MrxSmb\Parameters
+ValName=RefuseReset
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+recommended=1

@@ -1,0 +1,40 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=discmd
+Languages=english,russian 
+
+[English]
+name=Disable Command Prompt and Batch Files
+discmd_title=Command Prompt restrictions
+discmd_items=Enable command prompt and batch files (default),Disable command prompt and batch files,Disable command prompt but allow batch files
+discmd_info=This restriction allows you to selectively disable the Command Prompt (CMD) and the ability to execute DOS batch files.
+Restrictions=The change should take effect immediately.
+
+[Russian]
+name=Запрет запуска командной строки и *.bat файлов 
+discmd_title=Запреты для командной строки
+discmd_items=Разрешить запуск командной строки и bat-файлов,Запретить запуск командной строки и bat-файлов,Разрешить только запуск bat-файлов
+discmd_info=Этот параметр позволяет Вам запретить использование командной строки (т.е. запуск утилиты cmd.exe), а также запуск командных файлов DOS *.bat.
+Restrictions=Изменения вступают в силу немедленно!
+
+[discmd]
+type=combobox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Policies\Microsoft\Windows\System
+ValName=DisableCMD
+valtype=REG_DWORD
+valcase=0,1,2
+default=0
+titletype=top
+
+[russian_subjects]
+0=Система\Файловая система
+1=Запреты
+2=DOS, Консоль
+[english_subjects]
+0=System\File system
+1=Restrictions
+2=Console and DOS apps

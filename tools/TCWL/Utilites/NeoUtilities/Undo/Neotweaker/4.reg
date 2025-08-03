@@ -1,0 +1,11 @@
+REGEDIT4
+
+;--------------- Windows registry file -----------;
+;  File created by Neo Utilities - Tweak Manager  ;
+;---------- Copyright 2005 Kostenjuk K.V. --------;
+;--------------- http://www.neo.twi.ru -----------;
+
+;Показывать выполняемые команды при запуске и выходе из системы
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System]
+"verbosestatus"=-
+

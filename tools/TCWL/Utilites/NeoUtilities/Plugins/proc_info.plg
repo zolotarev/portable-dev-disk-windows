@@ -1,0 +1,48 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=proctype,procmodel,procmhz
+languages=english,russian 
+flags=18.10.2003
+
+[english]
+name=System Processor Information
+info=These values contain information about the system processor, including speed, brand and model.
+proctype_title=Processor type
+procmodel_title=Model
+procmhz_title=Speed,Mhz
+
+[english_subjects]
+0=System\Information
+
+[russian]
+name=Информация о системном процессоре
+proctype_title=Тип процессора
+procmodel_title=Модель
+procmhz_title=Скорость,Mhz
+
+[russian_subjects]
+0=Система\Информация
+
+[proctype]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\HARDWARE\DESCRIPTION\System\CentralProcessor\0
+ValName=VendorIdentifier
+readonly=1
+
+[procmodel]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\HARDWARE\DESCRIPTION\System\CentralProcessor\0
+ValName=Identifier
+readonly=1
+
+[procmhz]
+Type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\HARDWARE\DESCRIPTION\System\CentralProcessor\0
+ValName=~MHz
+readonly=1

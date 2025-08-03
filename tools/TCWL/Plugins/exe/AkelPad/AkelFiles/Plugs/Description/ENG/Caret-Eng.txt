@@ -1,0 +1,21 @@
+*****************************************************************
+***                Caret AkelPad plugin v2.0                  ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Changes edit window caret width.
+
+
+*** Functions ***
+
+Caret::Main
+Main function for start and stop plugin.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

@@ -1,0 +1,196 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=recycled_name,recycled_attr,mycomp_name,mycomp_attr,cp_name,net_name,net2_name,print_name,InBox_name,dialup_name,inet_name,sheduler_name,fonts_name
+flags=
+languages=english,russian 
+
+
+[english]
+name=Rename system folders and icons
+info=
+recycled_name_title=Recycle Bin Name
+mycomp_name_title=My Computer Name
+cp_name_title=Control Panel name
+net_name_title=Network Neighborhood
+net2_name_title=The Microsoft Network
+print_name_title=Printers
+InBox_name_title=Inbox
+dialup_name_title=Dial-Up Networking
+inet_name_title=Internet
+sheduler_name_title=Scheduled Tasks
+fonts_name_title=Fonts
+
+recycled_attr_title=Add rename and delete items in Recycle Bin context menu
+recycled_attr_info=This setting allows you to rename and delete Recycle Bin as if it was a normal folder by right-clicking the icon.
+mycomp_attr_title=Add rename and delete items in My computer context menu
+mycomp_attr_info=
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\Desktop
+1=Explorer
+2=Icons
+3=Paths
+4=Names, titles, descriptions
+
+[russian]
+name=Переименование системных папок и иконок
+recycled_name_title=Корзина
+mycomp_name_title=Мой компьютер
+cp_name_title=Панель управления
+net_name_title=Сетевое окружение
+net2_name_title=Сеть Microsoft
+print_name_title=Принтеры
+InBox_name_title=Портфель
+dialup_name_title=Удаленный доступ к сети
+inet_name_title=Интернет
+sheduler_name_title=Назначенные задания
+fonts_name_title=Шрифты
+
+recycled_attr_title=Добавить в контекстное меню "Корзины" Пункты Переименовать и Удалить
+recycled_attr_info=Можно включить пункты Переименовать и Удалить в контекстное меню, что позволит Вам переименовать и/или удалить Корзину, как будто это была обычная папка.
+mycomp_attr_title=Добавить в контекстное меню "Мой компьютер" Пункты Переименовать и Удалить
+mycomp_attr_info=
+restrictions=Для появления изменений перезагрузите систему или Explorer.
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Проводник
+2=Иконки
+3=Пути, каталоги, папки
+4=Названия, надписи, описания
+
+[recycled_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}
+ValName=
+default=
+
+[recycled_attr]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\ShellFolder
+ValName=Attributes
+valtype=reg_binary
+binsize=4
+valtrue=536871280
+valfalse=536871232
+Default=0
+
+[mycomp_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}
+ValName=
+default=
+
+[mycomp_attr]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}\ShellFolder
+ValName=Attributes
+valtype=reg_binary
+binsize=4
+valtrue=536871280
+valfalse=536871232
+Default=0
+
+[cp_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{21EC2020-3AEA-1069-A2DD-08002B30309D}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{21EC2020-3AEA-1069-A2DD-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{21EC2020-3AEA-1069-A2DD-08002B30309D}
+ValName=
+default=
+
+[net_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{208D2C60-3AEA-1069-A2D7-08002B30309D}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{208D2C60-3AEA-1069-A2D7-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{208D2C60-3AEA-1069-A2D7-08002B30309D}
+ValName=
+default=
+
+[net2_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{00028B00-0000-0000-C000-000000000046}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{00028B00-0000-0000-C000-000000000046}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{00028B00-0000-0000-C000-000000000046}
+ValName=
+default=
+
+[print_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{2227A280-3AEA-1069-A2DE-08002B30309D}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{2227A280-3AEA-1069-A2DE-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{2227A280-3AEA-1069-A2DE-08002B30309D}
+ValName=
+default=
+
+[inbox_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{85BBD920-42A0-1069-A2E4-08002B30309D}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{85BBD920-42A0-1069-A2E4-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{85BBD920-42A0-1069-A2E4-08002B30309D}
+ValName=
+default=
+
+[dialup_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{992CFFA0-F557-101A-88EC-00DD010CCC48}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{992CFFA0-F557-101A-88EC-00DD010CCC48}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{992CFFA0-F557-101A-88EC-00DD010CCC48}
+ValName=
+default=
+
+[inet_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{FBF23B42-E3F0-101B-8488-00AA003E56F8}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{FBF23B42-E3F0-101B-8488-00AA003E56F8}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{FBF23B42-E3F0-101B-8488-00AA003E56F8}
+ValName=
+default=
+
+[sheduler_name]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+rootkey95=HKEY_LOCAL_MACHINE
+keypath=\Software\Classes\CLSID\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}
+ValName=
+default=
+
+[fonts_name]
+Type=edit
+rootkey95=HKEY_LOCAL_MACHINE
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Classes\CLSID\{BD84B380-8CA2-1069-AB1D-08000948F534}
+keypath2000=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{BD84B380-8CA2-1069-AB1D-08000948F534}
+keypathXP=\Software\Microsoft\Windows\CurrentVersion\Explorer\CLSID\{BD84B380-8CA2-1069-AB1D-08000948F534}
+ValName=
+default=

@@ -1,0 +1,25 @@
+*****************************************************************
+***                      Exit AkelPad plugin v2.3             ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Features ***
+
+1. Prompt message box on exit.
+2. Change ESC key action.
+
+
+*** Functions ***
+
+Exit::Main
+Main function for start and stop plugin.
+
+Exit::Settings
+Settings dialog.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

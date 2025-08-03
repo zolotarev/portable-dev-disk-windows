@@ -1,0 +1,51 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=deffont,deffontoem,deffont2
+Languages=english,russian 
+
+[English]
+name=Changing fixed system Font
+deffont_title=Fixed system Font
+deffont2_title=Main system Font
+deffontoem_title=OEM system Font
+Restrictions=Restart Windows for the change to take effect. 
+
+[English_subjects]
+0=System\Interface
+2=Fonts
+
+[Russian]
+name=Изменение стандартных шрифтов Windows
+info=Чтобы поменять стандартный фиксированный шрифт Windows (он используется, например, в Блокноте), просто замените шрифт, указанный в этом параметре, на другой. Лучше использовать .fon шрифты.
+deffont_title=Фиксированный шрифт Windows
+deffont2_title=Главный системный шрифт Windows
+deffontoem_title=OEM Шрифт Windows (шрифт для DOS кодировки)
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Интерфейс
+2=Шрифты
+
+[deffont]
+type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Config\0001\Display\Settings
+ValName=fixedfon.fon
+default=VGAFIX.FON
+
+[deffontoem]
+type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Config\0001\Display\Settings
+ValName=oemfonts.fon
+default=VGAOEM.FON
+
+[deffont2]
+type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Config\0001\Display\Settings
+ValName=fonts.fon
+default=VGASYS.FON

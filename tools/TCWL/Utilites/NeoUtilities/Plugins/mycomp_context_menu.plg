@@ -1,0 +1,42 @@
+[main]
+version=1.0
+date=08.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=addservices
+Languages=english,russian 
+
+[english]
+name=My computer context menu 2
+addservices_title=Show "Services..." command in context menu
+services=Services...
+Restrictions=You may need to log off for the changes to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Restrictions
+
+[Russian]
+name=Контекстное меню "Мой компьютер"
+addservices_title=Показывать пункт "Сервисы..." в контекстном меню.
+addservices_info=Этот параметр позволит вам добавить в конекстное меню "Мой компьютер" пункт "Services" (Сервисы, Службы).
+services=Сервисы...
+Restrictions=Возможна потребуется перезагрузка Explorer'а.
+
+
+[Russian_subjects]
+0=Система\Проводник
+1=Запреты
+
+[addservices]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}\shell\[services]\command
+ValName=
+valtype=REG_EXPAND_SZ
+ValTrue=%windir%\system32\mmc.exe %SystemRoot%\system32\services.msc /s
+valfalse=
+delete_key=0
+delete_key_path=\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}\shell\[services]
+Default=0
+recommended=1

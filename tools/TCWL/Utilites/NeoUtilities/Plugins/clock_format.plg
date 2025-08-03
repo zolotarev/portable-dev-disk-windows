@@ -1,0 +1,45 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=time4,button
+languages=english,russian 
+flags=
+
+[english]
+name=Time format
+time4_title=Time format
+time4_info=
+button_title=Language
+
+[english_subjects]
+0=System\Date and Time
+1=Clock and Time
+
+[russian]
+name=Формат показа времени
+time4_title=Формат показа времени
+time4_info=В указанный параметр пишите "HH:mm Рыжик". В этом случае будет показываться и время и имя вашего любимого кота. Кстати, вместо стандартного разделителся -двоеточия (:) можете использовать и другие символы, например звездочку(*) или вообще обойтись без разделителя. Заодно можете поменять и формат - сначала минуты, потом часы - mm*HH. 
+restrictions=Чтобы данные изменения в ступили в силу перезагрузите Windows
+button_title=Язык и стандарты
+info=Примечание: Данные изменения могут проявится и в других местах. Например, в Outlook Express при получении и отправке писем 
+
+[russian_subjects]
+0=Система\Дата и Время
+1=Часы и Время
+
+[execute]
+refreshwindow=time
+
+[time4]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\International
+valtype=reg_sz
+ValName=sTimeFormat
+Default=HH:mm:ss
+
+[button]
+type=button
+run=control.exe INTL.CPL

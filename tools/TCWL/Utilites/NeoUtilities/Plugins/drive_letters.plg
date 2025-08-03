@@ -1,0 +1,38 @@
+[main]
+version=1.0
+date=09.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=drivestyle
+Languages=english,russian 
+
+[english]
+name=Drive Label Display
+drivestyle_title=Drive Label Display
+drivestyle_items=(Use Explorer Default),Always show drive letters first,Show drive letters first on network drives only,Never ever display drive letters
+drivestyle_info=By default, the Windows Explorer will show drive labels in the form "<Volume Name> (DRIVE:)", for example "Data  (D:)". If you are using shared drives from other computers, it will even append the server name "my-shared-data on CORP-SERVER-1 (F:)" so the drive letter is nearly not visible anymore. With this setting you can control that the drive letter should come first, or that it should behave differently for local drives and network drives.
+Restrictions=You may need to restart Explorer.
+
+[english_subjects]
+0=System\Explorer
+
+[Russian]
+name=Показ букв дисков
+drivestyle_title=Показ букв дисков
+drivestyle_items=По умолчанию,Всегда показывать букву впереди,Показывать букву впереди только на сетевых дисках,Никогда не показывать букву
+drivestyle_info=По умолчанию Проводник показывает диски в виде "<Метка Диска> (буква:)", например "System (C:)". Если вы используете сетевые диски с другого компьютера, в их название добавляется сетевое имя например "Mp3 на God (F:)", что приводит к тому что буква диска видна не везде. С помощью данного параметра вы можете настроить отображение буквы диска в проводнике.
+Restrictions=Возможна потребуется перезапуск Проводника.
+
+[Russian_subjects]
+0=Система\Проводник
+
+[drivestyle]
+Type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer
+ValName=ShowDriveLettersFirst
+valtype=REG_DWORD
+Valcase=0,4,1,2
+Default=0
+recommended=1
+titletype=top

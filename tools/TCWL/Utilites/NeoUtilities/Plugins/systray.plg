@@ -1,0 +1,62 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=time,time2,time3
+flags=
+languages=english,russian 
+
+[english]
+name=System Tray Text
+time_title=Text Location in SysTray
+time_items=No text(default),Right text,Left text
+time2_title=Техт in SysTray befor 12:00
+time3_title=Техт in SysTray after 12:00
+restrictions=Restart Windows for the changes to take effect.
+
+[english_subjects]
+0=System\TaskBar
+1=Clock and Time
+
+[russian]
+name=Надпись рядом с Часами
+time_title=Расположение надписи в SysTray
+time_items=Нет надписи(по умолчанию),Надпись справа,Надпись слева
+time2_title=Техт надписи возле часов до 12:00
+time3_title=Техт надписи возле часов после 12:00
+restrictions=Чтобы изменения вступили в силу перезагрузите Windows.
+info=Примечание: Данные изменения могут проявится и в других местах. Например, в Outlook Express при получении и отправке писем
+[russian_subjects]
+0=Система\Панель задач
+1=Часы и Время
+
+[execute]
+refreshwindow=time
+
+[time]
+Type=Combobox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\International
+ValName=sTimeFormat
+valtype=REG_SZ
+valcase=HH:mm:ss,HH:mm:ss tt,tt HH:mm:ss,
+dbllist=time2,time3
+dblvalue=0
+Default=0
+
+[time3]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\International
+valtype=reg_sz
+ValName=s2359
+default=
+
+[time2]
+Type=Edit
+RootKey=HKEY_CURRENT_USER
+KeyPath=\Control Panel\International
+ValName=s1159
+ValType=REG_SZ
+default=

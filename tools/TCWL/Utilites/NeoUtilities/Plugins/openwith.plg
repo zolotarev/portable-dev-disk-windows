@@ -1,0 +1,48 @@
+[main]
+version=1.0
+date=22.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=openwith,butt
+Languages=english,russian 
+
+[English]
+name="Open With" dialog
+openwith_title=Show "Open With" Program Checkbox
+openwith_info=This setting allows you to control whether the checkbox to save the "Open With" program is available when an unknown file type is opened.
+butt_title="Open with..." dialog
+Restrictions=Return to the desktop and press F5 for the change to take effect.
+
+[English_subjects]
+0=System\Interface
+1=Dialogs
+2=Explorer
+
+
+[Russian]
+name=Диалог "Открыть с помощью..."
+openwith_title=Запретить флажок "Использовать для всех файлов такого типа"
+openwith_info=Когда вы щелкаете на файле с незарегистрированным в системе расширением, то появляется окно "Выбор программы" (или "Открыть с помощью..."), в котором вам предлагается выбрать из предложенного списка программу, способную обработать неизвестный тип файла. Но в данном окне всегда доступен флажок "Всегда использовать эту программу...", что порой приводит к нежелательным проблемам. Как правило, данный флажок лучше не использовать, чтобы не повредить реестр. После включения данного параметра этот флажок станет недоступен.
+butt_title=Диалог "Открыть с помощью..."
+Restrictions=Перейдите на рабочий стол и нажмите F5 для того чтобы изменения вступили в силу.
+
+[Russian_subjects]
+0=Система\Интерфейс
+1=Диалоги
+2=Проводник
+
+[openwith]
+type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\Unknown\shell\openas\command
+ValName=
+valtype=REG_SZ
+valtrue=rundll32.exe shell32.dll,OpenAs_RunDLL %1 %2
+valfalse=rundll32.exe shell32.dll,OpenAs_RunDLL %1
+valfalseXP=%SystemRoot%\system32\rundll32.exe %SystemRoot%\system32\shell32.dll,OpenAs_RunDLL %1
+Default=0
+recommended=1
+
+[butt]
+type=button
+run=rundll32 shell32,OpenAs_RunDLL

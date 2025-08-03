@@ -1,0 +1,90 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=theme1,theme2,theme3,theme5,disp
+flags=
+Languages=english,russian 
+
+[english]
+name=Display XP
+info=These restrictions control access to the desktop theme settings including the Windows styles, buttons, schemes and fonts.
+theme1_title=Disable the "Windows and buttons" style control
+theme1_info=
+theme2_title=Disable the "Color scheme" control
+theme2_info=
+theme3_title=Disable the "Font size" control
+theme3_info=
+theme5_title=Hide the Themes Settings Page
+theme5_info=This option hides the Themes tag which prevents the user from selecting an alternate theme. Themes normally include a background plus sounds, icons and other elements.
+disp_title=Display: Themes
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+2=Desktop
+
+[Russian]
+name=Дисплей XP
+info=Запреты на изменение настроек Темы
+theme1_title=Запретить изменение стиля "Окон и кнопок"
+theme1_info=
+theme2_title=Запретить изменение Цветов
+theme2_info=
+theme3_title=Запретить изменение Размера шрифта
+theme3_info=
+theme5_title=Спрятать вкладку "Экран:Темы"
+theme5_info=Этот параметр прячет вкладку "Темы" в диалоговом окне свойств экрана.
+disp_title=Вкладка "Темы"
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+2=Рабочий Стол
+
+[theme1]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoVisualStyleChoice
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[theme2]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoColorChoice
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[theme3]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoSizeChoice
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[theme5]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoThemesTab
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[disp]
+Type=button
+run=control.exe desk.cpl,,0
+runXP=control.exe desk.cpl,,-1

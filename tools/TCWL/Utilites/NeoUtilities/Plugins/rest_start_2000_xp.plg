@@ -1,0 +1,57 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=hideamd,forcelogoff
+flags=
+Languages=english,russian 
+
+[english]
+name=Start Menu Restrictions 2000,XP
+info=Start Menu Restrictions 2000,XP
+hideamd_title=Hide Administrative Tools Menu
+hideamd_info=As with Windows NT, Windows 2000 has an 'Administrative Tools' folder on the Start Menu. This folder contains powerful administration utilities and therefore can be hidden to avoid accidental use.
+forcelogoff_title=Force Logoff on the Start Menu
+forcelogoff_info=This setting forces the Logoff button to appear on the Start menu and prevents users from removing or hiding it.
+restrictions=You may need to restart or log out of Windows for the change to take effect. 
+
+[english_subjects]
+0=System\Start Menu
+1=Restrictions
+
+[Russian]
+name=Запреты Меню "Пуск" 2000,XP
+info=Запреты Меню "Пуск" 2000,XP
+hideamd_title=Убрать из меню "Пуск" группу "Административные утилиты"
+hideamd_info=Убирает пункт "Программы"->"Администрирование".
+forcelogoff_title=Запретить удаление и скрытие пункта "Завершение сеанса..."
+forcelogoff_info=Этот параметр принудительно отображает в стартовом меню пункт "Завершение сеанса..." и запрещает его скрытие или удаление.
+restrictions=Возможно потребуется перезагрузка Explorer или Windows для вступления изменений в силу.
+
+[Russian_subjects]
+0=Система\Меню "Пуск"
+1=Запреты
+
+[hideamd]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=StartMenuAdminTools
+valtype=REG_SZ
+ValTrue=No
+ValFalse=Yes
+ValTrueXP=NO
+ValFalseXP=YES
+CaseSensitivity=0
+Default=0
+
+[forcelogoff]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=ForceStartMenuLogoff
+valtype=REG_DWORD
+ValTrue=1
+Default=0

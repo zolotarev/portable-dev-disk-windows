@@ -1,0 +1,46 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=ShutdownReasonUI
+flags=
+Languages=english,russian 
+
+[English]
+name=Enable Shutdown Event Tracker
+ShutdownReasonUI_title=Enable Shutdown Event Tracker
+ShutdownReasonUI_info=The Shutdown Event Tracker provides a simple and standard mechanism you can use to consistently document the reasons for shutting down or restarting your computer. The information provided is recorded in the system log in Event Viewer. When enabled an additional drop-down option box will be displayed with various planned and unplanned shutdown reasons.
+restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\login
+1=Security
+2=Restrictions
+3=Login
+4=Dialogs
+
+[Russian]
+name=Вывод окна для ввода причины завершения работы
+ShutdownReasonUI_title=Выводить окно для ввода причины завершения работы
+ShutdownReasonUI_info=Windows Server 2003 не дает завершить работу компьютера без ввода причины завершения. С помощью данной опции можно отключить этот запрос. В Windows XP этот режим по умолчанию выключен.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[Russian_subjects]
+0=Система\Логин
+1=Безопасность
+2=Запреты
+3=Логин
+4=Диалоги
+
+[ShutdownReasonUI]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Reliability
+.\Software\Policies\Microsoft\Windows NT\Reliability
+ValName=ShutdownReasonUI
+ValType=Reg_dword
+valtrue=1
+valfalse=0
+default=0
+default2003=1

@@ -1,0 +1,47 @@
+[main]
+version=1.0
+date=28.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=dismmc,disrun
+Languages=english,russian 
+
+[english]
+name=Management Console (MMC) 
+dismmc_title=Restrict Author Mode in Management Console (MMC)
+dismmc_info=This restriction stops users from opening the Microsoft Management Console and relevant .mmc console files in author mode.
+disrun_title=Restrict use of Management Console (MMC) Snap-ins
+disrun_info=Enable this setting, to restrict access to all snap-ins, except those that you explicitly permit via the Group Policy Restricted/Permitted snap-ins setting folder.
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions
+
+[Russian]
+name= онсоль управлени€ Windows (MMC)
+dismmc_title=«апретить запуск консоли управлени€ в авторском режиме
+dismmc_info=„тобы запретить пользователю возможность запуска  онсоль управлени€ Windows (MMC) в авторском режиме включите данный параметр. ¬ этом случае будет выводитьс€ сообщение о невозможности открыть консоль управлени€ в авторском режиме.
+disrun_title=«апрет запуск любой оснастки консоли управлени€
+disrun_info=¬ключите данный параметр чтобы запретить пользователю возможность запуска любой оснастки. ¬ этом случае будет выводитьс€ сообщение о невозможности открыть оснастку.
+
+[Russian_subjects]
+0=—истема\ѕанель ”правлени€
+1=«апреты
+
+[dismmc]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Policies\Microsoft\MMC
+ValName=RestrictAuthorMode
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[disrun]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Policies\Microsoft\MMC
+ValName=RestrictToPermittedSnapins
+valtype=REG_DWORD
+ValTrue=1
+Default=0

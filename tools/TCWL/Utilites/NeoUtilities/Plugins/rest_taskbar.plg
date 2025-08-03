@@ -1,0 +1,94 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=TbGroupSize,notrayitems,notoolbars,LockTaskbar,hideclock
+Languages=english,russian 
+
+[english]
+name=Taskbar XP
+info=
+TbGroupSize_title=Taskbar Group Size
+TbGroupSize_info=This setting defines the number of open windows of the same application before they are grouped together on the taskbar.
+notrayitems_title=Remove Tray Items from Taskbar
+notrayitems_info=This setting removes and restricts access to the tray icons normally found next to the clock on the taskbar.
+notoolbars_title=Remove the Toolbars on the Taskbar
+notoolbars_info=This restriction is used to remove all the toolbars, including Quick Launch, from the taskbar. It also restricts the ability to re-enable them.
+LockTaskbar_title=Lock the Taskbar
+LockTaskbar_info=This restriction is used to force the locking of the taskbar and restrict users from making any changes to its position.
+hideclock_title=Hide the Taskbar Clock
+hideclock_info=This setting allows you to remove the clock from the system tray on the taskbar.
+Restrictions=Restart Windows for the change to take effect. 
+
+[english_subjects]
+0=System\TaskBar
+1=Restrictions
+
+[Russian]
+name=Панель задач XP
+info=
+TbGroupSize_title=Кол-во кнопок для группировки
+TbGroupSize_info=Если у вас в свойствах панели задач установлено Группировать сходные кнопки панели задач, то Windows начинает группировать кнопки, если их число достигает 3 (по умолчанию). Вы можете изменить это число, используя этот параметр. 0 - сходные кнопки группируются, начиная с старых окон, когда на Панели задач мало места; 1 - сходные кнопки группируются, начиная с новых окон, когда на Панели задач мало места; Если значение больше 1 то кнопки группируются в любом случае.
+notrayitems_title=Скрыть область уведомлений
+notrayitems_info=Порой в области уведомлений (рядом с часиками) накапливается слишком много значков. Конечно, есть возможность выборочного скрытия отдельных значков. Но есть более радикальный способ - скрытие самой области уведомления. Для этого включите этот параметр.После перезагрузки изменения вступят в силу. При этом на вкладке Панель задач в Панель задач и меню "Пуск" рамка Область уведомлений будет недоступной.
+notoolbars_title=Удалить все панели инструментов с Панели задач
+notoolbars_info=Этот параметр удаляет все панели инструментов с Панели задач.
+LockTaskbar_title=Заблокировать Панель задач
+LockTaskbar_info=
+hideclock_title=Скрыть часы на Панели задач
+hideclock_info=Этот параметр скрывает часы на Панели задач.
+Restrictions=Для появления изменений перезагрузите Windows.
+
+[Russian_subjects]
+0=Система\Панель задач
+1=Запреты
+
+[TbGroupSize]
+Type=Spinedit
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=TaskbarGroupSize
+valtype=REG_DWORD
+Default=3
+
+[notrayitems]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer
+ValName=NoTrayItemsDisplay
+valtype=REG_DWORD
+valtrue=1
+Default=0
+
+[notoolbars]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer
+ValName=NoToolbarsOnTaskbar
+valtype=REG_DWORD
+valtrue=1
+Default=0
+
+[LockTaskbar]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer
+ValName=LockTaskbar
+valtype=REG_DWORD
+valtrue=1
+Default=0
+
+[hideclock]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explоrer
+ValName=HideClock
+valtype=REG_DWORD
+valtrue=1
+Default=0

@@ -1,0 +1,36 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=sspass
+flags=
+languages=english,russian 
+
+[english]
+name=Disable ScreenSaver password protect
+sspass_title=Disable ScreenSaver password protect
+sspass_info=
+
+[english_subjects]
+0=System\ScreenSaver
+1=Security
+
+[russian]
+name=Снятие пароля на Экранную заставку
+sspass_title=Отключить оценку пароля ScreenSaver'а
+sspass_info=
+
+[russian_subjects]
+0=Система\Экранная заставка
+1=Безопасность
+
+[sspass]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=ScreenSaveUsePassword
+valtype=reg_dword
+valtrue=0
+valfalse=1
+default=0

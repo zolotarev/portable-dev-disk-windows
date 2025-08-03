@@ -1,0 +1,163 @@
+
+<HTML>
+
+<HEAD>
+<TITLE>SpaceMonger - Command-Line Parameters</TITLE>
+<LINK REL="up" HREF="index.html">
+</HEAD>
+
+<NO-SPACEMONGER>
+	<BODY BGCOLOR="#FFFFFF" TEXT="#000000" LINK="#0000FF" ALINK="#FF0000" VLINK="#0000FF"
+		MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0 BOTTOMMARGIN=0 TOPMARGIN=0>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#7F7F7F" WIDTH=100% ALIGN=CENTER><FONT SIZE=-2>&nbsp;</FONT><BR><FONT SIZE=+2 COLOR="#FFFFFF"><B>
+	SpaceMonger - Command-Line Parameters
+	</B></FONT><BR><FONT SIZE=-2>&nbsp;</FONT></TD></TR>
+	</TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F3F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+	<P>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0><TR>
+	<TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD><TD>
+</NO-SPACEMONGER>
+
+<P>SpaceMonger can be used as a powerful command-line tool as
+well as merely a friendly point-and-click application.  Below
+is a list of the command-line parameters that you can give to
+SpaceMonger and what each command-line parameter does.</P>
+
+<!--************************************************************************-->
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+Basic usage
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<P><B><TT>&nbsp;&nbsp;spacemonger.exe [<I>options</I>] [<I>path</I>|<I>actions...</I>]</TT></B></P>
+
+<!--************************************************************************-->
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+Command-line options
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<P><TABLE BORDER=0 CELLSPACING=0 WIDTH=400><TR>
+    <TD VALIGN=TOP><B><TT>-h</TT></B><BR><TT>&nbsp;&nbsp;-H</TT><BR><TT>&nbsp;&nbsp;-?</TT><BR><TT>&nbsp;&nbsp;--help</TT></TD>
+    <TD VALIGN=TOP>Display this help information</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>-e</TT></B><BR><TT>&nbsp;&nbsp;--emergency</TD>
+    <TD VALIGN=TOP>Emergency mode: Use built-in English language and config files at all times; do NOT
+    save any settings; and make no changes to the Registry</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>-c</TT>&nbsp;<I>config.xml</I></B><BR><TT>&nbsp;&nbsp;--config</TT>&nbsp;<I>config.xml</I></TD>
+    <TD VALIGN=TOP>Use <I>config.xml</I> instead of current user's configuration file</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>-r</TT></B><BR><TT>&nbsp;&nbsp;--reset-config</TD>
+    <TD VALIGN=TOP>Reset current user's configuration file to default settings</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>-l</TT>&nbsp;<I>lang.xml</I></B><BR><TT>&nbsp;&nbsp;--lang</TT>&nbsp;<I>lang.xml</I><BR>
+        <TT>&nbsp;&nbsp;-l</TT>&nbsp;<I>xx</I><BR><TT>&nbsp;&nbsp;--lang</TT>&nbsp;<I>xx</I></TD>
+    <TD VALIGN=TOP>Use <I>lang.xml</I> or <I>xx</I> instead of current user's preferred language</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>-n</TT></B><BR><TT>&nbsp;&nbsp;--no-save-config</TT></TD>
+    <TD VALIGN=TOP>Do not change any configuration files under any circumstances.</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>-wh</TT></B><BR><TT>&nbsp;&nbsp;--window-hide</TT></TD>
+    <TD VALIGN=TOP>Do not display SpaceMonger's main window.</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>-wm</TT></B><BR><TT>&nbsp;&nbsp;--window-min</TT></TD>
+    <TD VALIGN=TOP>Display SpaceMonger's main window minimized.</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>-wx</TT></B><BR><TT>&nbsp;&nbsp;--window-max</TT></TD>
+    <TD VALIGN=TOP>Display SpaceMonger's main window maximized.</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>-ds</TT></B><BR><TT>&nbsp;&nbsp;--debug-scanner</TT></TD>
+    <TD VALIGN=TOP>This is an experts-only debugging option that can help you to
+		determine the performance of the scanner on a given computer.  It
+		may be useful in determining whether a disk is physically dying, which
+		is why the option has been left in.  If this is enabled, then during a
+		scan, SpaceMonger will display a colored square in the upper corner
+		of the screen.  The color can be used to determine exactly what SpaceMonger's
+		scanner is doing at any given point:
+		<TABLE BORDER=1 CELLSPACING=0>
+		<TR><TD>Black</TD><TD>SpaceMonger is processing the results of a scan.<BR />
+			(in SpaceMonger)</TD></TR>
+		<TR><TD>Yellow</TD><TD>SpaceMonger is waiting for FindFirstFile to return
+			the first file in a directory.<BR />
+			(in Windows: FindFirstFile)</TD></TR>
+		<TR><TD>Orange</TD><TD>SpaceMonger is waiting for FindNextFile to return
+			another file in a directory.<BR />
+			(in Windows: FindNextFile)</TD></TR>
+		<TR><TD>Green</TD><TD>SpaceMonger is processing file information returned by
+			FindFirstFile/FindNextFile.<BR />
+			(in SpaceMonger)</TD></TR>
+		<TR><TD>Aqua</TD><TD>SpaceMonger is waiting for Windows clean up after a
+			single directory scan.<BR />
+			(in Windows: FindClose)</TD></TR>
+		<TR><TD>Blue</TD><TD>SpaceMonger is waiting for Windows to return information
+			about a reparse point (mount point or symbolic link).<BR />
+			(in Windows: CreateFile, DeviceIoControl, or CloseHandle)</TD></TR>
+		<TR><TD>Violet</TD><TD>SpaceMonger is waiting for Windows to describe how a
+			file is compressed or sparse.<BR />
+			(in Windows: GetCompressedFileSize)</TD></TR>
+		</TABLE>
+		In general, you should see a lot of flickering, but mostly orange and green,
+		with an occasional spurt of blue or violet.  If you see a lot of yellow and
+		orange with very few other colors, and the scan seems to be a little slow,
+		then you may have a dying disk.</TD></TR>
+	<TR><TD COLSPAN=2><HR></TD></TR>
+<TR><TD VALIGN=TOP><B><TT>--</TT></B></TD>
+    <TD VALIGN=TOP>Process all successive arguments as paths / actions</TD></TR>
+</TABLE></P>
+
+<!--************************************************************************-->
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+About SpaceMonger actions
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<P>If a path or actions are given, SpaceMonger will immediately scan the path or process the actions
+when the program opens.  You may specify only a path or actions but not both.  Paths are identified by
+having / or \ in their name somewhere.  A list of valid actions can be found <A HREF="custom-6.html">here</A>.</P>
+
+<P>Note that SpaceMonger can recognize Unicode command-line arguments, if your command-line processor
+supports Unicode.</P>
+
+<CENTER><IMG SRC="65t.tlz" WIDTH=10 HEIGHT=10 BORDER=0></CENTER>
+
+<!--************************************************************************-->
+
+<NO-SPACEMONGER>
+	</TD><TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD></TR></TABLE>
+
+	<BR>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#7F7F7F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#BFBFBF" WIDTH=100% ALIGN=CENTER>
+	Copyright &copy; 2006 by <A HREF="http://www.werkema.com/software">Sixty-Five,
+		Inc.</A>  All Rights Reserved.
+	<BR></TD></TR>
+	</TABLE>
+</NO-SPACEMONGER>
+
+</BODY>
+
+</HTML>

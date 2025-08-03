@@ -1,0 +1,110 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=NoDisplay,NoAppPage,NoBackPage,NoSSPage,NoSettPage,cp,disp
+flags=
+Languages=english,russian 
+
+[english]
+name=Display
+info=In this plugin you may stopping users from changing any display settings.
+NoAppPage_title=Hide the Display Appearance Page
+NoAppPage_info=This setting, once enabled, hides the display settings appearance page.
+NobackPage_title=Hide the Display Background Page
+NobackPage_info=This option hides the background page, stopping users from changing any background display settings.
+NoSSPage_title=Hide the Screen Saver Settings Page
+NoSSPage_info=This option hides the screen saver page from the display settings control, which stops users having access to change screen saver settings.
+NoSettPage_title=Hide the Display Settings Page
+NosettPage_info=This option hides the Settings page from the display properties control.
+NoDisplay_title=Deny Access to the Display Settings
+NoDisplay_info=This option disables the display settings control panel icon, and stops users from accessing any display settings.
+disp_title=Display Settings
+cp_title=Control Panel
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+2=Desktop
+
+[Russian]
+name=Дисплей
+info=Здесь вы можете запретить пользователям изменять какие либо настройки экрана.
+NoAppPage_title=Скрыть вкладку "Оформление"
+NoAppPage_info=Этот параметр скрывает вкладку "Оформление" в диалоговом окне свойств экрана. А в Windows XP еще и вкладку "Темы"
+NobackPage_title=Скрыть вкладку "Фон"
+NobackPage_info=Этот параметр скрывает вкладку "Фон" в диалоговом окне свойств экрана, не давая пользователям изменять параметры фона.
+NoSSPage_title=Скрыть вкладку "Заставка"
+NoSSPage_info=Этот параметр скрывает вкладку "Заставка" в диалоговом окне свойств экрана, не давая пользователям изменять параметры хранителя экрана.
+NoSettPage_title=Скрыть вкладки "Настройка","Эффекты","Интернет"
+NosettPage_info=Этот параметр в Windows 98 скрывает сразу 3 вкладки "Настройка","Эффекты","Интернет" в диалоговом окне свойств экрана (Windows 2000 только вкладку "Нстаройка").
+NoDisplay_title=Запретить настройку Дисплея
+NoDisplay_info=Этот параметр отключает доступ к значку "Дисплей" в панели управления, и не позволяет пользователям изменять параметры дисплея.
+disp_title=Свойства экрана
+cp_title=Панель Управления
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+2=Рабочий Стол
+
+[NoAppPage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoDispAppearancePage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoBackPage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoDispBackgroundPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoSSPage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoDispScrSavPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoSettPage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoDispSettingsPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoDisplay]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=NoDispCPL
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+dbllist=NoSettPage,NoSSPage,NoBackPage,NoAppPage
+dblvalue=1
+
+[disp]
+Type=button
+run=control.exe desk.cpl
+
+[cp]
+Type=button
+run=control.exe

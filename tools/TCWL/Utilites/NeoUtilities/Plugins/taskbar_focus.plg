@@ -1,0 +1,52 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=getfocustime,FlashCount
+flags=
+Languages=english,russian 
+
+[english]
+name=Control Application Focus Settings
+info=When Windows applications require user input or focus, they will either pop-up over the existing window, or their icon will flash on the taskbar waiting for user action. This tweak controls that behavior. This tweak requires the modification of two values, depending on the way you would like applications to take the focus.
+getfocustime_title=Time to get focus (in seconds)
+getfocustime_info=Controls whether applications simply steal the focus, that is pop-up over the existing in focus window, or if instead they wait in the background and flash the taskbar icon. The second setting controls the flashing of the icon. Change the value to either the timeout required, or to '0' which causes the application to take the focus instantly. The default value is 200 sec.
+FlashCount_title=Number of times the icon flashes
+FlashCount_info=Affects the number of times the icon flashes if above value was not set to zero. Set the value (in decimal) to the number times to flash the taskbar icon, setting the value to '0' cases the icon to flash infinitely. The default value is '3'.
+Restrictions=Restart Windows for the change to take effect. 
+
+
+[Russian]
+name=Мигание кнопки на панели задач
+getfocustime_title=Время, отведенное на мигание (в секундах)
+getfocustime_info=Когда программа требует ввода данных, она может либо выскочить на передний план, либо начать мигать кнопкой на панели задач. Здесь Вы можете установить время,в течении которого программа будет сигнализиоровать перед этим выходом. Установите значение на время задержки до "перехвата" фокуса в миллисекундах: 0 — окно сразу выскакивает вперед, 200 — значение по умолчанию.
+FlashCount_title=Количество миганий
+FlashCount_info=Также вы можете установить число миганий кнопки. Установите значение на нужное число миганий для привлечения внимания пользователя. Значения устанавливаются в десятичной системе: 0 заставит кнопку мигать бесконечно, по умолчанию значение равно 3.
+Restrictions=Для появления изменений перезагрузите Windows.
+
+
+[getfocustime]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=ForegroundLockTimeout
+valtype=REG_DWORD
+scale=0.001
+Default=200
+
+[FlashCount]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=ForegroundFlashCount
+valtype=REG_DWORD
+Default=3
+recommended=5
+
+[russian_subjects]
+0=Система\Панель задач
+1=Часы и Время
+[english_subjects]
+0=System\TaskBar
+1=Clock and Time

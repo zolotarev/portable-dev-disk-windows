@@ -1,0 +1,27 @@
+REGEDIT4
+
+;--------------- Windows registry file -----------;
+;  File created by Neo Utilities - Tweak Manager  ;
+;---------- Copyright 2005 Kostenjuk K.V. --------;
+;--------------- http://www.neo.twi.ru -----------;
+
+;Подчеркнутый шрифт по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"lfUnderline"=dword:0
+
+;Зачеркнутый шрифт по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"lfStrikeOut"=dword:0
+
+;Наклонный шрифт по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"lfItalic"=dword:0
+
+;Перенос по словам по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"fWrap"=dword:1
+
+;Показывать строку состояния по умолчанию
+[HKEY_CURRENT_USER\SOFTWARE\Microsoft\Notepad]
+"StatusBar"=dword:0
+

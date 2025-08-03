@@ -1,0 +1,43 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=dblclickh,dblclickw
+languages=english,russian 
+
+[english]
+name=Adjust the Mouse Double-Click Sensitivity Area
+info=This setting controls the amount of mouse movement allowed between clicks, for two consecutive clicks to be registered as a double-click. 
+dblclickh_title=Area Height in pixels
+dblclickw_title=Area Width in pixels
+Restrictions=Logoff, or restart Windows for the changes to take effect.
+
+[english_subjects]
+0=Hardware\Mouse
+
+[russian]
+name=Размеры площадки при двойном нажатии мыши
+info=Этот параметр устанавливает размеры площадки при двойном щелчке мыши. По умолчанию они равны 4x4 пиксела.
+dblclickh_title=Высота площадки в пикселах
+dblclickw_title=Ширина площадки в пикселах
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Железо\Мышь
+
+[dblclickh]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Mouse
+ValName=DoubleClickHeight
+valtype=REG_SZ
+Default=4
+
+[dblclickw]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Mouse
+ValName=DoubleClickWidth
+valtype=REG_SZ
+Default=4

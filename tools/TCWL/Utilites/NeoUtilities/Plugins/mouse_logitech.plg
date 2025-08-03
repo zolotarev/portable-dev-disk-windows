@@ -1,0 +1,37 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=dblclick
+languages=english,russian 
+
+[english]
+name=Logitech mouse - Control Double click fuction
+dblclick_title=Control Double click fuction
+dblclick_info=if you mouse driver is Logitech then you may Control Double click fuction.
+dblclick_items=Default (Middle button don't work),Middle button - DblClick,Left+Right buttons - DblClick
+Restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=Hardware\Mouse
+
+[russian]
+name=Мышь Logitech - Назначение функции Double click
+dblclick_title=Назначение функции Double click
+dblclick_info=Если у вас стоит драйвер мыши Logitech (для подавляющего большинства мышей винда ставит именно этот драйвер), то на среднюю клавишу мыши (которая по умолчанию не используется) можно назначить, например, функцию Double click.
+dblclick_items=По умолчанию (Средняя кнопка не работает),Средняя кнопка - Double click,Левая+Правая кнопки - Double click
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Железо\Мышь
+
+[dblclick]
+Type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Logitech\MouseWare\CurrentVersion\SerialV\DoubleClick
+ValName=
+valtype=REG_SZ
+valcase=000,001,110
+Default=0
+recommended=1

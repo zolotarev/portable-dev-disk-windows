@@ -1,0 +1,36 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=hidedfs
+Languages=english,russian 
+
+[English]
+name=Remove the Distributed File System Tab
+hidedfs_title=Remove the Distributed File System Tab
+hidedfs_info=This restriction removes the Distributed File System (DFS) tab from Windows explorer. This prevents users from viewing or changing the properties of local DFS shares.
+
+[English_subjects]
+0=System\Network
+1=Restrictions
+2=Security
+
+[Russian]
+name=Удаление вкладки DFS
+hidedfs_title=Удалить вкладку DFS 
+hidedfs_info=Включите данный параметр чтобы удалить вкладку DFS из проводника, что позволит предотвратить изменение свойств локальных сетевых ресурсов DFS пользователями.
+
+[Russian_subjects]
+0=Система\Сеть
+1=Запреты
+2=Безопасность
+
+[hidedfs]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoDFSTab
+valtype=REG_DWORD
+valtrue=1
+default=0

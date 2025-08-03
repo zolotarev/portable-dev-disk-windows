@@ -1,0 +1,68 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=codepage,codepage2
+languages=english,russian 
+flags=
+
+[english]
+name=Codepage
+codepage_title=Codepage 1252->1251
+codepage2_title=Codepage 1250->1251
+
+[english_subjects]
+0=Programs\Russian Fonts viewing
+1=Fonts
+2=Troubleshooting
+
+[russian]
+name=Замена кодовой страницы
+info=Некоторые программы некорректно отображают русские шрифты. Чтобы избавиться от этой проблемы включите все параметры этого плагина. Помогает в программах Winamp, HalfLife, Photoshop, WinPGP, Database Desktop из комплекта Delphi и др.
+codepage_title=Заменить кодовую страницу 1252 на 1251
+codepage2_title=Заменить кодовую страницу 1250 на 1251
+restrictions=
+
+[russian_subjects]
+0=Программы\Отображение русских шрифтов
+1=Шрифты
+2=Решение проблем
+
+[codepage]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\control\Nls\Codepage
+ValName=1252
+ValType=Reg_sz
+valtrue=cp_1251.nls
+valtrueNT=c_1251.nls
+valtrue2000=c_1251.nls
+valtrueXP=c_1251.nls
+valtrue2003=c_1251.nls
+valfalse=cp_1252.nls
+valfalseNT=c_1252.nls
+valfalse2000=c_1252.nls
+valfalseXP=c_1252.nls
+valfalse2003=c_1252.nls
+default=0
+Recommended=1
+
+[codepage2]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\control\Nls\Codepage
+ValName=1250
+ValType=Reg_sz
+valtrue=cp_1251.nls
+valtrueNT=c_1251.nls
+valtrue2000=c_1251.nls
+valtrueXP=c_1251.nls
+valtrue2003=c_1251.nls
+valfalse=cp_1250.nls
+valfalseNT=c_1250.nls
+valfalse2000=c_1250.nls
+valfalseXP=c_1250.nls
+valfalse2003=c_1250.nls
+default=0
+Recommended=1

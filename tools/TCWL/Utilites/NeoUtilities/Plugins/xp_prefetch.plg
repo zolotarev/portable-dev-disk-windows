@@ -1,0 +1,43 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=EnablePrefetcher
+languages=english,russian 
+flags=
+
+[english]
+name=Manage the Windows Prefetcher Service
+EnablePrefetcher_title=Windows Prefetcher Service
+EnablePrefetcher_items=Disabled,Application launch prefetching,Boot prefetching,Both prefetching
+EnablePrefetcher_info=The Windows XP Prefetcher component helps to shorten the amount of time it takes to start programs by fetching and storing commonly used files. This tweak allows you to manage the service and cache. To clear the Prefetcher cache, delete all the files in the Prefetch sub-directory (e.g. "C:\Windows\Prefetch").
+restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Run
+1=System start faster
+2=File System
+
+[russian]
+name=Windows Prefetcher сервис
+EnablePrefetcher_title=Windows Prefetcher сервис
+EnablePrefetcher_items=Отключить сервис,Упреждающая выборка приложений,Упрежд. выб. прилож-й запускаемых во время загрузки системы,Включены обе упреждающие выборки
+EnablePrefetcher_info=В Windows XP есть специальный Prefetcher Service, его задача уменьшить время запуска приложений и время загрузки системы. Файлы, используемые этим сервисом, находятся в папке %systemroot%\prefetch. C помощью данной опции Вы можете управлять данным сервисом.
+restrictions=Перезагрузите компьютер, чтобы изменения вступили в силу.
+
+[russian_subjects]
+0=Система\Загрузка
+1=Ускорение загрузки системы
+2=Файловая Система
+
+[EnablePrefetcher]
+Type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters
+valtype=reg_dword
+ValName=EnablePrefetcher
+valcase=0,1,2,3
+defaultXP=3
+default2003=2
+titletype=top

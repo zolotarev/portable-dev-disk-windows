@@ -1,0 +1,18 @@
+The License for use and distribution Neo Utilities
+
+1. All copyrights to Neo Utilities are exclusively owned by the author Kostenjuk Konstantin Vjacheslavovich.
+
+2. The Author of the Neo Utilities leaves for itself right to cancel the action given licenses for any one of the following program version.
+
+3. This version of the program is created for russian-language users specially and distributed without what any restrictions.
+
+4. NEO UTILITIES IS DISTRIBUTED "AS IS". NO WARRANTY OF ANY KIND IS EXPRESSED OR IMPLIED. YOU USE AT YOUR OWN RISK. THE AUTHOR WILL NOT BE LIABLE  FOR DATA LOSS, DAMAGES, LOSS OF PROFITS OR ANY  OTHER  KIND  OF  LOSS  WHILE USING OR MISUSING THIS SOFTWARE.
+
+5. You may not use, copy, emulate, clone, rent, lease, sell, modify, decompile, disassemble, otherwise reverse engineer,  or  transfer the licensed program, or any subset of the licensed  program, except as provided for in this agreement. Any such unauthorized use shall result in immediate and automatic termination of this license and may result in criminal and/or civil prosecution.
+
+6. Installing and using Neo Utilities signifies acceptance of these terms and conditions of the license.
+
+7. If you do not agree with the terms of this license you must remove Neo Utilities files from your storage devices and cease to use the product.
+
+Thank you for use Neo Utilities!
+2002-2006 ONIT

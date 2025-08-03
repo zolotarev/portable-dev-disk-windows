@@ -1,0 +1,54 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ CraftWarrior hs vs. Kostenjuk K. V. 
+support=2000,XP,2003
+objects=Efs,show_efs_command
+flags=
+languages=english,russian 
+
+[english]
+name=Manage the Encrypting File System
+Efs_title=Disable Encrypting File System (EFS)
+Efs_info=When you use Encrypting File System (EFS), you can store data securely because selected NTFS file system files and folders can be encrypted. This setting allows you to enable or disable EFS.
+show_efs_command_title=Show Encryption Commands on the Shortcut Menu
+show_efs_command_info=You may find it easier to use the Encrypting File System (EFS) by placing "Encrypt" and "Decrypt" commands on the Windows Explorer context menu when a file is right-clicked with the mouse.
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\File system
+1=Security
+
+[russian]
+name=Шифрование файловой системы EFS
+Efs_title=Запретить шифрование файловой системы EFS  
+Efs_info=
+show_efs_command_title=Показать пункты "Зашифровать", "Расшифровать" в контекстном меню 
+show_efs_command_info=
+restrictions=перезагрузите Windows
+
+[russian_subjects]
+0=Система\Файловая система
+1=Безопасность
+
+[Efs]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\EFS
+ValName=EfsConfiguration
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+dbllist=show_efs_command
+dblvalue=1
+
+[show_efs_command]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=EncryptionContextMenu
+valtype=REG_DWORD
+valtrue=1
+Default=0
+recommended=1

@@ -1,0 +1,36 @@
+[main]
+version=1.0
+date=28.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=NameNumericTail
+Languages=english,russian 
+
+[English]
+name=Short Filenames
+NameNumericTail_title=Remove the Tildes ~ in Short Filenames
+NameNumericTail_info=When long filenames are shown in an application that only supports short filenames a tilde "~" is used to convert the long name into a compatible short name. This setting removes the use of tildes.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+
+[Russian]
+name=Короткие имена файлов
+NameNumericTail_title=Удалять символ ~ в коротких именах файлов
+NameNumericTail_info=Обычно от имени остаются первые шесть символов, затем идет тильда (~) и после нее число. Т.е. вы видите только первые 6 символов имени (например, regist~1.txt). Это не очень удобно. Можно заставить Windows генерировать 8-символьные имена, когда не происходит дублирования (если первые 8 символов у двух файлов одинаковые, будет генерироваться 6-символьное имя).
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+
+[NameNumericTail]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\FileSystem
+ValName=NameNumericTail
+valtype=REG_DWORD
+valtrue=0
+valfalse=1
+Default=0
+recommended=1

@@ -1,0 +1,5 @@
+[PluginInstall]
+Description=xBaseView Database Explorer (DLL version)
+Type=wlx
+File=xBaseView.wlx
+DefaultDir=xBaseViewDLL

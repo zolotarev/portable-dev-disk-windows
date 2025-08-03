@@ -1,0 +1,57 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=add,delete,print
+Languages=english,russian 
+
+[english]
+name=Printers
+info=Printer Properties Restrictions
+add_title=Disable the Addition of Printers
+add_info=Any user can add a new printer their system, this option once enabled disables the addition of new printers to the computer.
+delete_title=Disable the Deletion of Printers
+delete_info=Printers can be deleted simply by any user pressing the delete key, enabling this setting stops users from being able to delete printers.
+print_title=Printers
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+
+[Russian]
+name=Принтеры
+info=Ограничение свойств принтеров
+add_title=Отключение добавления принтеров
+add_info=Любой пользователь может добавить новый принтер в систему, включение этого параметра отключает возможность добавления новых принтеров для компьютера.
+delete_title=Отключение удаления принтеров
+delete_info=Принтеры могут быть удалены любым пользователем, простым нажатием удаляющей клавиши, установка этого параметра не позволит пользователям удалять принтеры.
+Print_title=Принтеры
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+
+[add]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoAddPrinter
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[delete]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoDeletePrinter
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[Print]
+Type=button
+run=rundll32 SHELL32,SHHelpShortcuts_RunDLL PrintersFolder

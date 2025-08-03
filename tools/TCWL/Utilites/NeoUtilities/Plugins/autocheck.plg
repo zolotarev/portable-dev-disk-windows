@@ -1,0 +1,53 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=autocheck,autoscan
+languages=english,russian 
+flags=
+
+[english]
+name=Modifying the Autocheck Time-out Value
+autocheck_title=Time in Seconds
+autocheck_info=When Windows is not shutdown correctly it will perform an AutoCheck using CHKDSK on the next restart. This setting controls the time delay before running Autochk or whether it is run at all. Time in Seconds or 0 to disable.
+autoscan_title=Disable automatic scan disk drives
+autoscan_info=When Windows is not shutdown correctly it will perform an AutoCheck using CHKDSK on the next restart. This setting restrict Automatic run AutoCheck.
+
+[russian]
+name=Изменение времени ожидания перед проверкой диска
+autocheck_title=Время ожидания в секундах
+autocheck_info=При загрузке Windows после неправильного выключения запускается проверка дисков. При этом пишется что-то вроде "Через 10 секунд начну проверять...". Чтобы уменьшить время ожидания воспользуйтесь данным параметром. По умолчанию установлена пауза в 10 секунд. Если вы присвоите ему значение больше чем 259200 секунд (около 3 дней), то будет использоваться значение по умолчанию. Для запрещения сканирования дисков введите - 0.
+autoscan_title=Запретить автоматическую проверку дисков после сбоя системы
+autoscan_info=
+
+[autocheck]
+Type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Session Manager
+valtype=reg_dword
+ValName=AutoChkTimeOut
+recommended=1
+Default=10
+
+[autoscan]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Session Manager
+valtype=reg_sz
+ValName=BootExecute
+valtrue=autocheck
+valfalse=autocheck autochk *
+Default=0
+
+[russian_subjects]
+0=Система\Загрузка
+1=Ускорение загрузки системы
+2=Файловая Система
+3=Часы и Время
+
+[english_subjects]
+0=System\Run
+1=System start faster
+2=File System
+3=Clock and Time

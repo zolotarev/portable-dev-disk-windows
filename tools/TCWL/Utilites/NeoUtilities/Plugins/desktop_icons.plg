@@ -1,0 +1,196 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=recycled,Admin,Briefcase,Cp,Fonts,History,inbox,Network,MyComputer,MyDocs,NetComp,NetConn,Printers,Programs,Scanners,Scheduled,StartMenu,TempIE,Web
+languages=english,russian 
+
+[english]
+name=Change Desktop Icon Visibility
+info=This tweak allows you to control which icons are visible on your desktop. By modifying the desktop namespace you can add and remove special icons including My Computer, Inbox and Recycle Bin. Note: Not all icons can be successfully placed on your desktop. Right-click on the icon to display the options available.
+recycled_title=Show Recycled on Desktop
+Briefcase_title=Show Briefcase on Desktop
+Cp_title=Show Control Panel on Desktop
+Fonts_title=Show Fonts on Desktop
+History_title=Show History on Desktop
+inbox_title=Show Inbox on Desktop
+Network_title=Show History on Desktop
+MyComputer_title=Show My Computer on Desktop
+MyDocs_title=Show My Documents on Desktop
+NetComp_title=Show Network Computers on Desktop
+NetConn_title=Show Network Connections on Desktop
+Printers_title=Show Printers and Faxes on Desktop
+Programs_title=Show Programs Folder on Desktop
+Scanners_title=Show Scanners and Cameras on Desktop
+Scheduled_title=Show Scheduled Tasks on Desktop
+StartMenu_title=Show Start Menu Folder on Desktop
+TempIE_title=Show Temporary Internet Files on Desktop
+Web_title=Show Web Folders on Desktop
+admin_title=Show Administrative Tools on Desktop
+
+[english_subjects]
+0=System\Desktop
+1=Paths
+2=Icons
+
+[russian]
+name=Видимость иконок на рабочем столе
+info=Этот плагин поможет восстановить утерянные и добавить новые стандартные иконки на рабочий стол.
+recycled_title=Показывать иконку Корзина на рабочем столе
+Briefcase_title=Показывать иконку Портфель на рабочем столе
+Cp_title=Показывать иконку Панель Управления на рабочем столе
+Fonts_title=Показывать иконку Шрифты на рабочем столе
+History_title=Показывать иконку Журнал на рабочем столе
+inbox_title=Показывать иконку Входящие на рабочем столе
+Network_title=Показывать иконку Сеть Microsoft на рабочем столе
+MyComputer_title=Показывать иконку Мой компьютер на рабочем столе
+MyDocs_title=Показывать иконку Мои документы на рабочем столе
+NetComp_title=Показывать иконку Сеть на рабочем столе
+NetConn_title=Показывать иконку Сетевые подключения на рабочем столе
+Printers_title=Показывать иконку Принтеры и Факсы на рабочем столе
+Programs_title=Показывать иконку Программы на рабочем столе
+Scanners_title=Показывать иконку Сканеры и камеры на рабочем столе
+Scheduled_title=Показывать иконку Назначенные задания на рабочем столе
+StartMenu_title=Показывать иконку Меню пуск на рабочем столе
+TempIE_title=Показывать иконку Временные файлы интернет на рабочем столе
+Web_title=Показывать иконку Web на рабочем столе
+admin_title=Показывать иконку Административные утилиты на рабочем столе
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Пути, каталоги, папки
+2=Иконки
+
+[recycled]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{645FF040-5081-101B-9F08-00AA002F954E}
+delete_key=0
+default=1
+
+[admin]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524153}
+delete_key=0
+default=0
+
+[Briefcase]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{85BBD92O-42A0-1O69-A2E4-08002B30309D}
+delete_key=0
+default=0
+
+[Cp]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{21EC2O2O-3AEA-1O69-A2DD-08002b30309d}
+delete_key=0
+default=0
+
+[Fonts]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524152}
+delete_key=0
+default=0
+
+[History]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{FF393560-C2A7-11CF-BFF4-444553540000}
+delete_key=0
+default=0
+
+[inbox]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{00020D75-0000-0000-C000-000000000046}
+delete_key=0
+default=0
+
+[Network]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{00028B00-0000-0000-C000-000000000046}
+delete_key=0
+default=0
+
+[MyComputer]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{20D04FE0-3AEA-1069-A2D8-08002B30309D}
+delete_key=0
+default=1
+
+[MyDocs]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{450D8FBA-AD25-11D0-98A8-0800361B1103}
+delete_key=0
+default=1
+
+[NetComp]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{1f4de370-d627-11d1-ba4f-00a0c91eedba}
+delete_key=0
+default=1
+
+[NetConn]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{7007ACC7-3202-11D1-AAD2-00805FC1270E}
+delete_key=0
+default=0
+
+[Printers]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{2227A280-3AEA-1069-A2DE-08002B30309D}
+delete_key=0
+default=0
+
+[Programs]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{7be9d83c-a729-4d97-b5a7-1b7313c39e0a}
+delete_key=0
+default=0
+
+[Scanners]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{E211B736-43FD-11D1-9EFB-0000F8757FCD}
+delete_key=0
+default=0
+
+[Scheduled]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}
+delete_key=0
+default=0
+
+[StartMenu]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{48e7caab-b918-4e58-a94d-505519c795dc}
+delete_key=0
+default=0
+
+[TempIE]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{7BD29E00-76C1-11CF-9DD0-00A0C9034933}
+delete_key=0
+default=0
+
+[Web]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Desktop\NameSpace\{BDEADF00-C265-11d0-BCED-00A0C90AB50F}
+delete_key=0
+default=0

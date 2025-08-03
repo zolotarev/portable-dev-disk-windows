@@ -1,0 +1,134 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=98,ME,NT,2000,XP,2003
+objects=showtips,recycled_tip,mycomp_tip,mydoc_tip,mynetwork_tip,cp_tip,brief_tip,ie4_tip,ie5_tip
+flags=
+languages=english,russian 
+
+[english]
+name=Pop-up Descriptions for Explorer and Desktop Items
+info=A small yellow window (aka Tool Tip) for these items will appear on the desktop if you pass them with your mouse. You can change these tips to anything you want.
+showtips_title=Show Pop-up Descriptions for Explorer and Desktop Items
+showtips_info=This setting controls whether pop-up tool tip information and descriptions are shown when the mouse is hovered over desktop and explorer items.
+recycled_tip_title=Recycled
+mycomp_tip_title=My Computer
+mydoc_tip_title=My Documents
+mynetwork_tip_title=My Network
+cp_tip_title=Control Panel
+brief_tip_title=Briefcase
+ie4_tip_title=Internet Explorer 4.x
+ie5_tip_title=Internet Explorer 5.x
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\Desktop
+1=Explorer
+2=Icons
+3=Names, titles, descriptions
+
+[russian]
+name=Всплывающие подсказки в Проводнике и на Рабочем столе 
+info=Здесь вы можете поменять текст всплывающих подсказок для различных системных элементов Рабочего стола и Панели Управления.
+showtips_title=Показывать подсказки на эл-тах Проводника и Рабочего стола
+showtips_info=Если подвести указатель какому-нибудь элементу рабочего стола или оболочки, то открывается небольшое окно, содержащее текст описания этого элемента. Чтобы запретить появление этих окон снимите галочку с данного параметра.
+recycled_tip_title=Корзина
+mycomp_tip_title=Мой компьютер
+mydoc_tip_title=Мои документы
+mynetwork_tip_title=Сеть
+cp_tip_title=Панель Управления
+brief_tip_title=Портфель
+ie4_tip_title=Internet Explorer 4.x
+ie5_tip_title=Internet Explorer 5.x
+restrictions=Для появления изменений перезагрузите систему или Explorer.
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Проводник
+2=Иконки
+3=Названия, надписи, описания
+
+[showtips]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=ShowInfoTip
+valtype=reg_dword
+valtrue=1
+valfalse=0
+Default=1
+recommended=1
+
+[recycled_tip]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+rootkeyXP=HKEY_CURRENT_USER
+keypath=\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}
+keypathXP=\Software\Microsoft\Windows\ShellNoRoam\MUICache
+ValName=InfoTip
+valnameXP=@C:\WINDOWS\system32\SHELL32.dll,-22915
+
+[mycomp_tip]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+rootkeyXP=HKEY_CURRENT_USER
+keypath=\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\ShellNoRoam\MUICache
+ValName=InfoTip
+valnameXP=@%SystemRoot%\system32\SHELL32.dll,-22913
+
+[mydoc_tip]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+rootkeyXP=HKEY_CURRENT_USER
+keypath=\CLSID\{450D8FBA-AD25-11D0-98A8-0800361B1103}
+keypathXP=\Software\Microsoft\Windows\ShellNoRoam\MUICache
+ValName=InfoTip
+valnameXP=@C:\WINDOWS\system32\SHELL32.dll,-22914
+
+[mynetwork_tip]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+rootkeyXP=HKEY_CURRENT_USER
+keypath=\CLSID\{208D2C60-3AEA-1069-A2D7-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\ShellNoRoam\MUICache
+ValName=InfoTip
+valnameXP=@C:\WINDOWS\system32\SHELL32.dll,-22912
+
+[cp_tip]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+rootkeyXP=HKEY_CURRENT_USER
+keypath=\CLSID\{21EC2020-3AEA-1069-A2DD-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\ShellNoRoam\MUICache
+ValName=InfoTip
+valnameXP=@C:\WINDOWS\system32\SHELL32.dll,-31361
+
+[brief_tip]
+Type=edit
+rootkeyXP=HKEY_CURRENT_USER
+rootkey=HKEY_CLASSES_ROOT
+keypath=\CLSID\{85BBD920-42A0-1069-A2E4-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\ShellNoRoam\MUICache
+ValName=InfoTip
+valnameXP=@C:\WINDOWS\system32\SHELL32.dll,-22978
+
+[ie4_tip]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+rootkeyXP=HKEY_CURRENT_USER
+keypath=\CLSID\{3DC7A020-0ACD-11CF-A9BB-00AA004AE837}
+keypathXP=\Software\Microsoft\Windows\ShellNoRoam\MUICache
+ValName=InfoTip
+valnameXP=@shdoclc.dll,-880
+
+[ie5_tip]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+rootkeyXP=HKEY_CURRENT_USER
+keypath=\CLSID\{871C5380-42A0-1069-A2EA-08002B30309D}
+keypathXP=\Software\Microsoft\Windows\ShellNoRoam\MUICache
+ValName=InfoTip
+valnameXP=@shdoclc.dll,-881
+

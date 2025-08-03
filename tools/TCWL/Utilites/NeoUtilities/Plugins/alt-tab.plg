@@ -1,0 +1,69 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=disalttab,alttabcol,alttabrows
+languages=english,russian 
+flags=
+
+[english]
+name=Control CoolSwitch Application Swapping
+info=CoolSwitch is a feature available within Windows to quickly switch between tasks and programs by using the Alt + TAB keys. Note: If you don't want to switch applications you can cancel a CoolSwitch at any time by pressing Escape.
+disalttab_title=Enable task switching ALT+TAB
+disalttab_info=
+alttabcol_title=Number of columns
+alttabcol_info=
+alttabrows_title=Number of rows
+alttabrows_info=
+restrictions=Logoff or restart Windows for the changes to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=TaskBar
+
+[russian]
+name=Панель переключателя задач ALT+TAB
+disalttab_title=Разрешить использование панели ALT+TAB
+disalttab_info=Чтобы отключить панель переключателя задач (который выводится по Alt+Tab) отключите этот параметр.
+alttabcol_title=Кол-во колонок в окне 
+alttabcol_info=По умолчанию число колонок равно 7
+alttabrows_title=Кол-во строк в окне 
+alttabrows_info=По умолчанию число строк равно 3
+restrictions=Перезагрузите Explorer для получения эффекта.
+
+[russian_subjects]
+0=Система\Проводник
+1=Панель задач
+
+[disalttab]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=CoolSwitch
+valtype=reg_sz
+valtrue=1
+valfalse=0
+Default=1
+recommended=1
+dbllist=alttabcol,alttabrows
+dblvalue=0
+
+[alttabcol]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=CoolSwitchColumns
+valtype=reg_sz
+Default=7
+Recommended=7
+
+[alttabrows]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=CoolSwitchRows
+valtype=reg_sz
+Default=3
+Recommended=3
+

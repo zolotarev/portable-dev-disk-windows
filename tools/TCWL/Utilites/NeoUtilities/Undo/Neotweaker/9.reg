@@ -1,0 +1,19 @@
+REGEDIT4
+
+;--------------- Windows registry file -----------;
+;  File created by Neo Utilities - Tweak Manager  ;
+;---------- Copyright 2005 Kostenjuk K.V. --------;
+;--------------- http://www.neo.twi.ru -----------;
+
+;Включить анимацию окон Windows
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"MinAnimate"="0"
+
+;Запретить функцию гладкой прокрутки в Windows
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"SmoothScroll"=dword:0
+
+;Разрешить Перемещение всего окна
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"DragFullWindows"="1"
+

@@ -1,0 +1,63 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=Avtolog,Name,password
+flags=
+Languages=english,russian 
+
+[English]
+name=Automatic Logon to a Windows Machine from Novell Netware
+info=Enable auto login ONLY if you have set the correct values before with the "Settings" plug-in. Be advised, your password and user name information will be kept in the system registry in a non-encrypted form and could be revealed if anyone were to logon locally to your machine and open the Registry Editor.  We suggest only using this if you have non-critical data on your computer or if the machine is located in a secure physical environment.
+Avtolog_title=Enable Automatic Logon from Novell Netware
+Name_title=User Name
+name_info=Set it to the username you wish to automatically logon as.
+Password_title=User Password
+Password_info=Set this to the password for the user entered above.
+Restriction=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\Login
+1=Security
+2=Dialogs
+
+[Russian]
+name=Автоматический вход в систему Novell Netware
+info= Если вы используете клиента сетей Novell Netware, то процедура автологона 
+Avtolog_title=Автоматически логиниться при загрузке Novell Netware
+Name_title=Имя пользователя
+name_info=Установите значение равным имени пользователя, которое Вы желаете использовать для автоматического входа в систему.
+Password_title=Пароль пользователя
+Password_info=Установите значение равным паролю пользователя указанного выше.
+restrictions=Перезагрузитесь, теперь Windows не должена запрашивать пароль, а автоматически покажет Рабочий стол пользователя.
+
+[Russian_subjects]
+0=Система\Логин
+1=Безопасность
+2=Диалоги
+
+[Avtolog]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\NOVELL\NWGINA\Login
+.keypath=\SOFTWARE\Novell\NWGINA\Logon Screen
+ValName=NetWareAutoAdminLogon
+ValType=Reg_sz
+valtrue=1
+dbllist=name,password,domainname
+dblvalue=1
+Default=0
+
+[Name]
+Type=Edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\NOVELL\NWGINA\Login
+ValName=DefaultNetWareUserName
+
+[Password]
+Type=Edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\NOVELL\NWGINA\Login
+ValName=DefaultNetWarePassword
+password=1

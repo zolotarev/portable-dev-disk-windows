@@ -1,0 +1,47 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=hidden,button,button2
+flags=
+Languages=english,russian 
+
+[English]
+name=Hide Computer from the Browser List
+hidden_title=Hide Computer from the Browser List
+hidden_info=If you have a secure server or workstation you wish to hide from the general browser list, then enable this setting. Reboot the computer. It may take up to an hour for the server to disappear from the browse list. Hint: The same result can be achieved by executing NET CONFIG SERVER /HIDDEN:YES on the workstation.
+button_title=Hide workstation - standart metod
+button2_title=UnHide workstation - standart metod
+
+[Russian]
+name=Скрытие Сервера или Рабочей станции
+hidden_title=Скрыть Сервер или Рабочую станцию в общем списке
+hidden_info=Если у Вас безопасный сервер, или Рабочая станция, и Вы не хотите, что бы они отображались в общем, списке Окна просмотра, то включите этот параметр. Перезагрузите сервер. ( Тот же самый результат может быть получен выполнением команды "NET CONFIG SERVER /HIDDEN:YES" на Рабочей станции.)
+button_title=Скрыть раб. станцию стандартным способом
+button2_title=Открыть раб. станцию стандартным способом
+
+[hidden]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters
+ValName=Hidden
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+
+[button]
+type=button
+run=NET CONFIG SERVER /HIDDEN:YES
+
+[button2]
+type=button
+run=NET CONFIG SERVER /HIDDEN:NO
+
+[russian_subjects]
+0=Система\Сеть
+1=Запреты
+[english_subjects]
+0=System\Network
+1=Restrictions

@@ -1,0 +1,69 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=autorun,audioautorun,cdrautorun
+languages=english,russian 
+
+[english]
+name=Control the CD-ROM Autorun Function
+autorun_title=Disable CD-ROM Autorun Function
+autorun_info=Normally when you insert a disc into your CD-ROM drive, the contents are automatically launched. This tweak allows you to disable this behavior.
+audioautorun_title=Disable Audio CD Autorun Function
+audioautorun_info=Normally when you insert a Audio disc into your CD-ROM drive, it automatically plays. This tweak allows you to disable this behavior.
+cdrautorun_title=Automatically Start CD-R and DVD-R Disks
+cdrautorun_info=This settings controls whether CD-R(W) and DVD-R(W) disks are automatically started when loaded into the computer.
+Restrictions=Restart your computer for the changes to take effect.
+
+[english_subjects]
+0=Hardware\CD-ROM
+2=Autorun
+3=Dialogs
+
+[russian]
+name=Включение или отключение автозапуска CD-ROM
+autorun_title=Отключить автозапуск CD-ROM
+autorun_info=Вы можете изменить функцию автозапуска CD-ROM,  изменяя этот параметр реестра, данная функция остановит автозапускаемые программы, когда Вы вставляете диск CD-ROM.
+audioautorun_title=Отключить автозапуск Audio CD
+audioautorun_info=По умолчанию Windows автоматически начинает проигрывать Audio CD, как только вы вставляете его в CD-ROM. Если вам это надоело просто включите эту опцию.
+cdrautorun_title=Включить автоматический запуск CD-R и DVD-R дисков
+cdrautorun_info=Если параметр включен то при вставке в CD-ROM CD-R и DVD-R дисков они автоматически будут воспроизводиться. 
+Restrictions=Перезагрузите Компьютер для получения эффекта.
+
+[russian_subjects]
+0=Железо\CD-ROM
+2=Автозагрузка
+3=Диалоги
+
+[autorun]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Services\CDRom
+ValName=Autorun
+valtype=REG_DWORD
+ValTrue=0
+valfalse=1
+Default=0
+recommended=1
+
+[cdrautorun]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=CDRAutoRun
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[audioautorun]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Classes\AudioCD\shell
+ValName=
+valtype=REG_SZ
+ValTrue=
+Valfalse=play
+Default=0
+recommended=1

@@ -1,0 +1,10 @@
+# Persisted data
+/_data/UserProfile
+/_data/Temp
+
+#  Changed settings
+/tools/TCWL/Utilites/Viewer/ViewerHistory.ini
+tools/TCWL/Wincmd.ini
+
+# Own projects
+/projects

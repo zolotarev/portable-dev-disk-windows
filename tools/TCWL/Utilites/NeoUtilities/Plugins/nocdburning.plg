@@ -1,0 +1,42 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=nocdburning
+languages=english,russian 
+flags=
+
+[english]
+name=Inbuilt CD recording functions
+nocdburning_title=Disable CD Burning
+nocdburning_info=This restriction is used to disable the use of the inbuilt CD recording functions of Windows XP. 
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=Hardware\CD-ROM
+1=CD-ROM
+2=Multimedia
+
+[russian]
+name=Встроенные функции записи CD
+nocdburning_title=Запретить встроенные функции записи CD
+nocdburning_info=Этот параметр запрещает использование встроенных функций записи CD в Windows XP.
+Restrictions=Вам может потребоваться перезагрузка Windows для вступления изменений в силу.
+
+[russian_subjects]
+0=Железо\CD-ROM
+1=CD-ROM
+2=Мультимедиа
+
+[nocdburning]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoCDBurning
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+Default2003=1

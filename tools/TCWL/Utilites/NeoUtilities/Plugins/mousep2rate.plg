@@ -1,0 +1,35 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT
+objects=samplerate
+languages=english,russian 
+
+[english]
+name=PS/2 Mouse Port Rate Adjustment  
+samplerate_title=Mouse refresh rate
+samplerate_info=Ever noticed how your mouse cursor flickers sometimes or doesn't run as smoothly as you would like? That's because the refresh rate is set too low, modify this key to speed things up and make your mouse cursor move smoothly. Set it to equal 60 - 200 (decimal), where a higher number means a smoother cursor.
+Restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=Hardware\Mouse
+1=Troubleshooting
+
+[russian]
+name=Корректировка нормы регенерации порта мыши PS/2
+samplerate_title=Регенерации порта мыши PS/2
+samplerate_info=Вы когда-либо замечали, как курсор Вашей мыши иногда мерцает, или не работает так гладко как курсор мыши на Macintosh? Дело в том, что норма регенерации для порта установлена слишком низкая. Измените этот параметр, чтобы сделать перемещение Вашего курсора мыши более гладким. Введите значение от 60 до 200, где большее число соответствует более гладкому курсору.
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Железо\Мышь
+1=Решение проблем
+
+[samplerate]
+Type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Services\i8042prt\Parameters
+ValName=SampleRate
+valtype=REG_DWORD
+Default=60

@@ -1,0 +1,52 @@
+[main]
+version=2.2
+date=30.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=NoEntireNetwork,NoWorkgroupContents
+Languages=english,russian 
+
+[English]
+name=Network Neighborhood
+NoEntireNetwork_title=Hide Entire Network in Network Neighborhood
+NoEntireNetwork_info=Entire Network is an option under Network Neighborhood that allows users to see all the Workgroups and Domains on the network. Entire Network can be disabled, so users are confined to their own Workgroup or Domain.
+NoWorkgroupContents_title=Hide Workgroup Content from Network Neighborhood
+NoWorkgroupContents_info=Enabling this option hides all Workgroup contents from being displayed in Network Neighborhood.
+
+[Russian]
+name=Сетевое окружение
+NoEntireNetwork_title=Скрыть значок "Вся сеть" из Сетевого окружения
+NoEntireNetwork_info=Эта политика удаляет из списков сетевых ресурсов в «проводнике» Windows и окне «Мое сетевое окружение» все компьютеры, не входящие в рабочую группу текущего пользователя или в локальный домен. 
+Когда эта политика в активном состоянии, то система удаляет значок «Вся сеть» и другие значки, представляющие сетевые компьютеры из окна «Мое сетевое окружение» и диалогового окна подключения сетевого диска. 
+Эта политика не налагает запрет для текущего пользователя на просмотр или подключение к компьютерам из его рабочей группы или домена. Пользователь может подключиться к удаленным компьютерам с указанием в формате UNC полного сетевого имени разделенного ресурса в диалоговых окнах: как команде «Выполнить», так и в команде «Подключить сетевой диск».
+NoWorkgroupContents_title=Запретить перечисление содержимого рабочей группы
+NoWorkgroupContents_info=Этот параметр начелен на удаление из списка сетевых ресурсов в «проводнике» Windows и в окне «Мое сетевое окружение» компьютеров, входящих в рабочую группу. В Windows XP пункт меню под названием «Отобразить компьютеры рабочей группы» в диалоговом окне «Мое сетевое окружение» не убирается и при попытке его активизации никакого сообщения не выдается, просто компьютеры рабочей группы не отображаются.
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[NoEntireNetwork]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoEntireNetwork
+valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoWorkgroupContents]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Network
+ValName=NoWorkgroupContents
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=0
+
+[russian_subjects]
+0=Система\Сеть
+1=Пути, каталоги, папки
+[english_subjects]
+0=System\Network
+1=Paths

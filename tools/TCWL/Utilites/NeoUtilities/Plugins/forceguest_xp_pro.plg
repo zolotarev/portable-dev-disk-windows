@@ -1,0 +1,38 @@
+[main]
+version=1.0
+date=02.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP
+objects=ForceGuest
+Languages=english,russian 
+
+[English]
+name=Enable Advanced File System and Sharing Security
+ForceGuest_title=Enable Advanced File System and Sharing Security
+ForceGuest_info=This setting is used to enable the ability to control advanced NTFS permissions on local and shared files. Note: This tweak is only available for Windows XP Professional Edition, due to restrictions users of the XP Home Edition are not able to access NFTS permissions through the GUI.
+Restrictions=Restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\Network
+1=Restrictions
+
+[Russian]
+name=Разрешить расширенные настройки доступа к расшареным ресурсам
+ForceGuest_title=Разрешить расширенные настройки доступа к расшареным ресурсам
+ForceGuest_info=Включив этот параметр вам станут доступны дополнительные возможности по настройке разрешений доступа к локальным ресурсам и ресурсам с открытым доступом. Этот параметр действует только в Windows XP Professional Edition!.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Сеть
+1=Запреты
+
+[ForceGuest]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Lsa
+ValName=ForceGuest
+valtype=REG_dword
+valtrue=0
+valfalse=1
+default=0
+recommended=1

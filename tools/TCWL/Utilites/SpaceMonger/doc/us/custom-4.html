@@ -1,0 +1,319 @@
+
+<HTML>
+
+<HEAD>
+<TITLE>SpaceMonger Customization / Menus</TITLE>
+<LINK REL="top" HREF="index.html" TITLE="User's Manual">
+<LINK REL="up" HREF="custom.html" TITLE="Languages and Customization">
+<LINK REL="first" HREF="custom.html#introduction" TITLE="1. Introduction">
+<LINK REL="prev" HREF="custom-3.html" TITLE="3. Strings">
+<LINK REL="next" HREF="custom-5.html" TITLE="5. Key Bindings">
+<LINK REL="last" HREF="custom-6.html" TITLE="6. Actions">
+</HEAD>
+
+<NO-SPACEMONGER>
+	<BODY BGCOLOR="#FFFFFF" TEXT="#000000" LINK="#0000FF" ALINK="#FF0000" VLINK="#0000FF"
+		MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0 BOTTOMMARGIN=0 TOPMARGIN=0>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#7F7F7F" WIDTH=100% ALIGN=CENTER><FONT SIZE=-2>&nbsp;</FONT><BR><FONT SIZE=+2 COLOR="#FFFFFF"><B>
+	SpaceMonger Customization
+	</B></FONT><BR><FONT SIZE=-2>&nbsp;</FONT></TD></TR>
+	</TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F3F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+	<P ALIGN=RIGHT><NOBR>[ Prev: <A HREF="custom-3.html">3. Strings</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom-5.html">5. Key Bindings</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0><TR>
+	<TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD><TD>
+	&nbsp;<BR>
+</NO-SPACEMONGER>
+
+<A NAME="menus"></A>
+<!--************************************************************************-->
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+4. Menus
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>You can change every menu and toolbar in SpaceMonger to anything you
+want.  If you're just doing a translation, you should not change the
+layout of the menus.  If you're customizing the program, you can change
+them as much as you want.</P>
+
+</BLOCKQUOTE>
+
+<A NAME="menu-tags"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+4a. Menu Tags
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>Menus are defined by <I>menu tags</I>.  Menu tags generally
+follow this structure:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<menu name="my-menu" icons="icon-file.bmp" iconheight="16" iconwidth="16">     
+	...
+	items and separators
+	...
+</menu>
+</XMP>
+</TD></TR></TABLE>
+
+<P>Every menu has a name that is used to identify it; for example, the
+menu named "main" is displayed at the top of the screen as a
+menu-bar/button-bar, and the menu named "context" appears when the user
+right-clicks on an object in the maps.</P>
+
+<P>Menu items can have icons displayed beside them.  The icons are taken
+from a given image file in the same folder as the language files.  The
+image file must be an uncompressed Windows BMP or TrueVision Targa file.
+All items in a menu get their icons from one image, but you may have a
+different image for each menu.  The icons in a menu are all the same size,
+taken from consecutive portions of the image (as described below).</P>
+
+<P>You may create your own menus and reference them as popup menus from
+other menus.  You may have as many sub-popups as you want.</P>
+
+<P>Menu tags may also have the special <TT>reset</TT> attribute, which
+looks like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<menu name="my-menu" reset="reset" ...>                                        
+</XMP>
+</TD></TR></TABLE>
+
+<P>The <TT>reset</TT> attribute is useful when importing between databases;
+it causes the contents of any previous menu with the same name to be removed
+so that you're starting with an empty menu (without it, you would simply be
+appending to the existing menu).</P>
+
+</BLOCKQUOTE>
+
+<A NAME="separators"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+4b. Menu Separators
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>Menu items can be separated by <I>separator bars</I>, which are the little
+horizontal (and vertical) lines you sometimes see in menus.  You add a
+separator with one of the following three tags:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<sep/>                                                                         
+<sep style="horz"/>
+<sep style="vert"/>
+</XMP>
+</TD></TR></TABLE>
+
+<P>The first two of these tags add a horizontal separator between menu items.
+The last tag adds a vertical separator and begins a new column of menu items.</P>
+
+</BLOCKQUOTE>
+
+<A NAME="menu-items"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+4c. Menu Items
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>Each line of text on a menu is a "<I>menu item</I>".  In general, each
+one is defined with a single <KBD>&lt;item&gt;</KBD> tag, more-or-less like
+one of these two lines:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<item action="action">Action</item>                                            
+
+<item submenu="menu">Sub-menu</item>
+</XMP>
+</TD></TR></TABLE>
+
+<P>The text in the quotation marks labeled here as <KBD>"action"</KBD>
+specifies what to do when the menu item or button is clicked by the user.
+It is an <I>Action</I>, which is a special kind of text string that you can learn
+more about in <A HREF="custom-6.html">Section 6</A>.
+The text in the submenu line names which menu to drop-down or pop-up when the menu
+item is clicked on or rolled over, depending on what kind of menu this
+item is contained within.</P>
+
+<P>Menu items may have one letter underlined, which will activate
+the menu item when the letter's associated key is pressed.  To make a
+letter underlined, add <KBD>&amp;amp;</KBD> before it.  To include an
+actual ampersand, use <KBD>&amp;amp;&amp;amp;</KBD>.</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<item>&amp;Open</item>                                                         
+
+<item>Black &amp;&amp; White</item>
+</XMP>
+</TD></TR></TABLE>
+
+<P>Menu items may have associated "alternate" information.  In drop-down
+and popup menus, the "alternate" information is displayed next to the
+item's text, right-justified.  In menu bars and toolbars, the "alternate"
+information is displayed as a little yellow popup tooltip when the mouse
+rolls over the item.  To add "alternate" information, separate it with
+a tab character:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<item action="open">Open&tab;Ctrl+O</item>                                     
+
+<item action="zoom-in">Zoom In&tab;Zoom in on the map</item>
+</XMP>
+</TD></TR></TABLE>
+
+<P>You can also add icons to menu items.  To add an icon, add an attribute
+index to the item:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<item action="open" icon="1">Open</item>                                       
+</XMP>
+</TD></TR></TABLE>
+
+<P>The index determines which part of the menu's image is used for the icon
+for this menu item.  The image is assumed to be a set of horizontal
+strips of icons, each being the size given in the menu's tag.  Thus if you
+use a 80&times;64-pixel image, and the icons are 16&times;16, then the icons
+in the image have these indices:</P>
+
+<CENTER><TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#9F9FBF"><TR><TD>
+
+<TABLE BORDER=0 CELLPADDING=4 CELLSPACING=2><TR ALIGN=CENTER>
+	<TD BGCOLOR="BFCFFF">0</TD>
+	<TD BGCOLOR="CFCFFF">1</TD>
+	<TD BGCOLOR="DFCFFF">2</TD>
+	<TD BGCOLOR="EFCFFF">3</TD>
+	<TD BGCOLOR="FFCFFF">4</TD>
+</TR><TR ALIGN=CENTER>
+	<TD BGCOLOR="BFDFFF">5</TD>
+	<TD BGCOLOR="CFDFFF">6</TD>
+	<TD BGCOLOR="DFDFFF">7</TD>
+	<TD BGCOLOR="EFDFFF">8</TD>
+	<TD BGCOLOR="FFDFFF">9</TD>
+</TR><TR ALIGN=CENTER>
+	<TD BGCOLOR="BFEFFF">10</TD>
+	<TD BGCOLOR="CFEFFF">11</TD>
+	<TD BGCOLOR="DFEFFF">12</TD>
+	<TD BGCOLOR="EFEFFF">13</TD>
+	<TD BGCOLOR="FFEFFF">14</TD>
+</TR><TR ALIGN=CENTER>
+	<TD BGCOLOR="BFFFFF">15</TD>
+	<TD BGCOLOR="CFFFFF">16</TD>
+	<TD BGCOLOR="DFFFFF">17</TD>
+	<TD BGCOLOR="EFFFFF">18</TD>
+	<TD BGCOLOR="FFFFFF">19</TD>
+</TR></TABLE>
+
+</TD></TR></TABLE></CENTER>
+
+<P>Thus for this image, an icon index of "1" means to use the sub-image
+whose rectangle's upper-left corner is at (16,0) and whose size is (16,16).</P>
+
+<P>You can have transparent pixels in the icons by simply using a file format
+that supports a full alpha channel (or mask channel).  BMP does not support
+this, but Targa does.  SpaceMonger can draw paletted images and truecolor
+images, with or without alpha, in up to 24-bit color.  (Note: as of this
+writing, not many programs seem to support creating Targa files with an
+alpha channel; in particular, Adobe Photoshop 5.5 and lower do not appear
+to correctly handle Targa's alpha channel.  For what it's worth, all of the
+images used in SpaceMonger 2.1 were created with Corel Photo-Paint 11.)
+
+<P>Menu items also frequently have a <TT>comment</TT> attached.  A comment
+is displayed in a pop-up tooltip beside the menu item when it is highlighted
+or when the mouse moves over it.  It provides more detailed information
+about the menu item, like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<item comment="Open the currently-selected file or folder">Open</item>         
+</XMP>
+</TD></TR></TABLE>
+
+<P>When importing menus from another database, you may want to replace
+menu items in the imported menus.  You can do this by using the <TT>mode</TT>
+attribute on a menu item:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<item action="open" mode="replace">Open</item>                                 
+</XMP>
+</TD></TR></TABLE>
+
+<P>There are two allowed modes: <I>replace</I>, and <I>append</I> (the default).
+In append mode, new items are added at the end of the menu.  In replace mode,
+the language parser searches for any existing menu item with the same action
+or submenu and replaces that existing item with this new one.</P>
+
+</BLOCKQUOTE>
+
+<!--************************************************************************-->
+
+<NO-SPACEMONGER>
+	</TD><TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD></TR></TABLE>
+
+	<NOBR>[ Prev: <A HREF="custom-3.html">3. Strings</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom-5.html">5. Key Bindings</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<BR>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#7F7F7F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#BFBFBF" WIDTH=100% ALIGN=CENTER>
+	Copyright &copy; 2006 by <A HREF="http://www.werkema.com/software">Sixty-Five,
+		Inc.</A>  All Rights Reserved.
+	<BR></TD></TR>
+	</TABLE>
+
+	</BODY>
+</NO-SPACEMONGER>
+
+</HTML>

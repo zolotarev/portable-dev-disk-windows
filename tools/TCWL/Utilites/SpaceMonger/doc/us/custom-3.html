@@ -1,0 +1,287 @@
+
+<HTML>
+
+<HEAD>
+<TITLE>SpaceMonger Customization / Strings</TITLE>
+<LINK REL="top" HREF="index.html" TITLE="User's Manual">
+<LINK REL="up" HREF="custom.html" TITLE="Languages and Customization">
+<LINK REL="first" HREF="custom.html#introduction" TITLE="1. Introduction">
+<LINK REL="prev" HREF="custom-2.html" TITLE="2. The Basics">
+<LINK REL="next" HREF="custom-4.html" TITLE="4. Menus">
+<LINK REL="last" HREF="custom-6.html" TITLE="6. Actions"></HEAD>
+
+<NO-SPACEMONGER>
+	<BODY BGCOLOR="#FFFFFF" TEXT="#000000" LINK="#0000FF" ALINK="#FF0000" VLINK="#0000FF"
+		MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0 BOTTOMMARGIN=0 TOPMARGIN=0>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#7F7F7F" WIDTH=100% ALIGN=CENTER><FONT SIZE=-2>&nbsp;</FONT><BR><FONT SIZE=+2 COLOR="#FFFFFF"><B>
+	SpaceMonger Customization
+	</B></FONT><BR><FONT SIZE=-2>&nbsp;</FONT></TD></TR>
+	</TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F3F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+	<P ALIGN=RIGHT><NOBR>[ Prev: <A HREF="custom-2.html">2. The Basics</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom-4.html">4. Menus</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0><TR>
+	<TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD><TD>
+	&nbsp;<BR>
+</NO-SPACEMONGER>
+
+<A NAME="strings"></A>
+<!--************************************************************************-->
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+3. Strings
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>Over half of a language file consists of translated, unstructured
+strings.  Thus this section describes these very important facilities.</P>
+
+</BLOCKQUOTE>
+
+<A NAME="string-tags"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+3a. String Tags
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>Each string tag contains exactly one text string in a given language.
+Here are some examples from the U.S. English file:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<string name="OK">OK</string>                                                  
+<string name="Cancel">Cancel</string>
+<string name="Apply">Apply</string>
+<string name="Cluster-Map">Cluster Map</string>
+
+<string name="help">
+	[B]Have questions?  Found a bug?  Want a feature?[/B]  Send
+	your e-mail to &lt;spacemonger@sixty-five.cc&gt; and we will
+	be happy to hear what you have to say.[BR]
+</string>
+</XMP>
+</TD></TR></TABLE>
+
+<P>Here are the same examples from the French language file:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<string name="OK">OK</string>                                                  
+<string name="Cancel">Annuler</string>
+<string name="Apply">Appliquer</string>
+<string name="Cluster-Map">Plan des cluster</string>
+
+<string name="help">
+	[B]Des questions?  Trouv&eacute; un bug?  Besoin d'une
+	nouvelle fonctionnalit&eacute;?[/B]  Envoyez vos email
+	&agrave; &lt;spacemonger@sixty-five.cc&gt; et nous seront
+	heureux de vous &eacute;couter.[BR]
+</string>
+</XMP>
+</TD></TR></TABLE>
+
+<P>When SpaceMonger wants to display a string of text, such as "Cancel",
+it searches the database to find the appropriate string to display.  Thus
+to display the correct string for a "Cancel" button in French, SpaceMonger
+searches for <NOBR><KBD>commmon/buttons/Cancel</KBD></NOBR>, thus finding
+the "Cancel" string inside the "buttons" group which is inside the "common"
+group:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<string name="Cancel">Annuler</string>                                         
+</XMP>
+</TD></TR></TABLE>
+
+<P>When it finds that string, it then knows to display "Annuler" every
+time it wants to display "Cancel".</P>
+
+<P>The text for "help" above is obviously a fake example,
+but it serves to demonstrate several important principles.  First, in
+several places where long text strings can be displayed, SpaceMonger will
+automatically wrap the text to additional lines as necessary.  Second,
+you can use HTML entities (things like <NOBR><KBD>&amp;...;</KBD></NOBR>)
+instead of the literal characters.  (You should use entities like <NOBR><KBD>&amp;eacute;</KBD></NOBR>
+instead of <KBD>&eacute;</KBD> wherever possible, because it helps to
+maintain portability.)  Third, long strings
+can often be formatted using HTML-like tags; for example, <KBD>[BR]</KBD> for
+"line-break" and <KBD>[I]</KBD> for italics.</P>
+
+<P>If you're not interested in foreign languages and you're only intrested
+in customization, you can replace the strings for a variety of different
+effects.  For example, here's the same set of strings in California Surfer:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<string name="OK">Duuude</string>                                              
+<string name="Cancel">Weak</string>
+<string name="Apply">Sweet</string>
+<string name="Cluster-Map">Cluster Me</string>
+
+<string name="help">
+	[B]Like got questions?  Somethin' lame?  Awesome concept?[/B]
+	Dude, whip your e-mail over to &lt;spacemonger@sixty-five.cc&gt;
+	and we'll like totally read it and shoot one back.[BR]
+</string>
+</XMP>
+</TD></TR></TABLE>
+
+<P>In general, you should be sure to match capitalization if your language
+uses capitalization.  So if you see a string named "<KBD>Cancel</KBD>",
+you should replace it with "<KBD>Annuler</KBD>" and <I>not</I> "<KBD>annuler</KBD>"
+or "<KBD>ANNULER</KBD>".
+
+<P>By the way, if you're preparing a configuration file for a new language,
+be sure to test in several different fonts to make sure that all of your
+text fits without any getting chopped off.  In particular, if your language
+uses Roman or Cyrillic characters, be sure to test with both of Microsoft's
+Arial and Verdana fonts, because Arial is SpaceMonger's default, and Verdana
+is very wide.</P>
+
+</BLOCKQUOTE>
+
+<A NAME="special-strings"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+3b. Special Strings
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>If you're doing a complete translation, there are some strings to
+which you should pay special attention:</P>
+
+<BR>
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<string name="and">$text and $text</string>                                    
+<string name="from">from $text</string>
+</XMP>
+</TD></TR></TABLE>
+
+<P>SpaceMonger will use the "and" string in places where it needs to join two
+strings together with the conjunction "and".  The two <KBD>$text</KBD>s will be replaced
+with the actual strings being joined.  Thus if SpaceMonger wants to display
+"<NOBR><KBD>1 folder and 2 files</KBD></NOBR>" it will insert
+"<NOBR><KBD>1 folder</KBD></NOBR>" and "<NOBR><KBD>2 files</KBD></NOBR>"
+in place of both <KBD>$text</KBD>s in "<NOBR><KBD>$text and $text</KBD></NOBR>".</P>
+
+<BR>
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<string name="percent">$text%</string>                                         
+</XMP>
+</TD></TR></TABLE>
+
+<P>This string describes how to display percentages.  It says that
+the number (<KBD>$text</KBD>) will go before a <KBD>%</KBD> symbol.
+If this is not appropriate in your language (for example, if you prefer
+to have the <KBD>%</KBD> before the number) you should change this
+string accordingly.</P>
+
+<BR>
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<string name="decimal">.</string>                                              
+<string name="thousands">,</string>
+</XMP>
+</TD></TR></TABLE>
+
+<P>These two strings describe what symbols to use to format numbers.  If
+you don't use <KBD>.</KBD> to separate whole numbers from fractions or
+<KBD>,</KBD> to separate thousands-digits, you should change these strings
+to whatever your language uses.</P>
+
+<BR>
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<!-- How dates should be formatted (short and long forms).                     
+	$m - The short month from the list above
+	$M - The long month from the list above
+	$n - The month, as a number
+	$N - The month, always a two-digit number
+	$d - The day of month
+	$D - The day of month, always two digits
+	$y - The two-digit year
+	$Y - The four-digit year
+	$w - The short weekday from the list above
+	$W - The long weekday from the list above -->
+<string name="short-date">$m $d, $Y</string>
+<string name="long-date">$W, $M $d, $Y</string>
+</XMP>
+</TD></TR></TABLE>
+
+<P>The <KBD>short-date</KBD> and <KBD>long-date</KBD> strings describe how
+to format dates for display.  Every language does this differently, so
+you should adjust these strings accordingly.</P>
+
+<BR>
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<!-- Newbie info and contact info -->
+<string name="contact">                                                        
+	...
+	English translation by Sean Werkema &lt;seanw@sixty-five.cc&gt;[BR]
+</string>
+</XMP>
+</TD></TR></TABLE>
+
+<P>If you're doing a foreign-language translation, you should be sure to
+put <I>your</I> name and e-mail address in the contact information so that
+people who find errors in the text know who to contact to get them fixed.</P>
+
+</BLOCKQUOTE>
+
+<!--************************************************************************-->
+
+<NO-SPACEMONGER>
+	</TD><TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD></TR></TABLE>
+
+	<NOBR>[ Prev: <A HREF="custom-2.html">2. The Basics</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom-4.html">4. Menus</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<BR>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#7F7F7F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#BFBFBF" WIDTH=100% ALIGN=CENTER>
+	Copyright &copy; 2006 by <A HREF="http://www.werkema.com/software">Sixty-Five,
+		Inc.</A>  All Rights Reserved.
+	<BR></TD></TR>
+	</TABLE>
+
+	</BODY>
+</NO-SPACEMONGER>
+
+</HTML>

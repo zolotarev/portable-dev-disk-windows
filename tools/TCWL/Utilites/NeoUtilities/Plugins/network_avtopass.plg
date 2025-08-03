@@ -1,0 +1,37 @@
+[main]
+version=2.2
+date=03.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=Avtolog
+Languages=english,russian 
+
+[English]
+name=Dial-Up Networking Password Box Greyed Out
+Avtolog_title=Dial-Up Networking Password Box Greyed Out
+Avtolog_info=If you are having problems trying to get DUN to remember your password and you find the option grayed out then there are a few things you can try. 1. Make sure you have Client for Microsoft Networks installed on your system. Control Panel / Networking / Add / Client / Microsoft / Microsoft Networking. 2. Your Windows startup is configured to ask for a password and you are hitting the esc key when the logon box is displayed. 3. You have a corrupted password file. Do a search for *.pwl in the Windows folder and rename all the files you find. Note - this will force you to rebuild your password files from scratch. 4.Check parametr "Dial-Up Networking Password Box Greyed Out". 
+Restriction=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\Login
+1=Security
+
+[Russian]
+name=Недоступность паролей Dial-Up
+Avtolog_title=Недоступность паролей Dial-Up
+Avtolog_info=Если у вас появились проблемы с сохранением паролей Dial-Up и вы обнаружили что опция сохранятьпароль недоступна при любых действиях: 1. Удостоверьтесь что установлен клиент Microsoft Networks. Панель Упраления->Сеть->Установить->Слиент->Microsoft->Microsoft Networking. 2. Windows спросит пароль а вы нажмете Esc при появлении окна логина. 3. Файлы паролей повреждены. Найдите все *.pwl файлы в каталоге Windows и переименуйте все найденные файлы. Это позволит принудительно заново создать файлы паролей. 4. Ну и наконец включите этот параметр.
+restrictions=Перезагрузитесь, теперь Windows не должена запрашивать пароль, а автоматически покажет Рабочий стол пользователя.
+
+[Russian_subjects]
+0=Система\Логин
+1=Безопасность
+
+[Avtolog]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Network\Real Mode Net
+ValName=AutoLogon
+ValType=Reg_binary
+valtrue=1
+binsize=4
+Default=0

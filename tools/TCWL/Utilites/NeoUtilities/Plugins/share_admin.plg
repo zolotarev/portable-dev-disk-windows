@@ -1,0 +1,54 @@
+[main]
+version=2.2
+date=30.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=autoshareWks,autoshareserver
+Languages=english,russian 
+
+[English]
+name=Automatic Hidden Shares
+autoshareWks_title=Automatic show shares for NT Workstation
+autoshareWks_info=When networking has been installed on a Windows machine, it will automatically create hidden shares to the local disk drives. It is possible to disable the sharing at run-time, but this tweak will stop the automatic sharing altogether. Note: The shares are normally accessed via \\server\c$ and \\server\d$ depending on the drive letter. 
+autoshareserver_title=Automatic show shares for NT Server
+autoshareserver_info=When networking has been installed on a Windows machine, it will automatically create hidden shares to the local disk drives. It is possible to disable the sharing at run-time, but this tweak will stop the automatic sharing altogether. Note: The shares are normally accessed via \\server\c$ and \\server\d$ depending on the drive letter.
+restrictions=Restart Windows and the automatic shares should not be created.
+
+[English_subjects]
+0=System\Network
+1=Security
+
+[Russian]
+name=Автоматическое скрытие ресурсов С$ admin$ и т.д.
+autoshareWks_title=Показывать ресурсы С$ admin$ на Рабочей станции
+autoshareWks_info=
+autoshareserver_title=Показывать ресурсы С$ admin$ на Сервере
+autoshareserver_info=
+restrictions=
+
+[Russian_subjects]
+0=Система\Сеть
+1=Безопасность
+
+[autoshareWks]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\LanmanServer\Parameters
+ValName=AutoShareWks
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=1
+recommended=0
+
+
+[autoshareserver]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\LanmanServer\Parameters
+ValName=AutoShareServer
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=1
+recommended=0

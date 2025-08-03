@@ -1,0 +1,92 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=NotepadUnderline,NotepadStrikeOut,NotepadItalic,NotepadWrap,NotepadStatusBar,button
+flags=
+Languages=english,russian 
+
+[english]
+name=Notepad
+restrictions=Need restart Notepad.
+NotepadUnderline_title=Underline font default
+NotepadStrikeOut_title=StrikeOut font default
+NotepadItalic_title=Italic font default
+NotepadWrap_title=Wrap text default
+NotepadStatusBar_title=Show status bar default
+Button_title=Run Notepad
+Restrictions=Restart Notepad for the changes to take effect.
+
+[english_subjects]
+0=Programs
+1=Fonts
+
+[Russian]
+name=Блокнот (Notepad)
+restrictions=Для вступления изменений в силу необходимо перезапустить Блокнот.
+NotepadUnderline_title=Подчеркнутый шрифт по умолчанию
+NotepadStrikeOut_title=Зачеркнутый шрифт по умолчанию
+NotepadItalic_title=Наклонный шрифт по умолчанию
+NotepadWrap_title=Перенос по словам по умолчанию
+NotepadWrap_info=Опция перенос по словам по умолчанию отключена, здесь вы можете включить её.
+NotepadStatusBar_title=Показывать строку состояния по умолчанию
+NotepadStatusBar_Info=При включении этой опции при каждом запуске Блокнота строка состояния будет показываться автоматически.
+Button_title=Блокнот
+Restrictions=Перезапустите блокнок чтобы увидеть изменения.
+
+[Russian_subjects]
+0=Программы
+1=Шрифты
+
+
+[NotepadUnderline]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\SOFTWARE\Microsoft\Notepad
+ValName=lfUnderline
+valtype=REG_DWORD
+ValTrue=1
+default=0
+
+[NotepadStrikeOut]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\SOFTWARE\Microsoft\Notepad
+ValName=lfStrikeOut
+valtype=REG_DWORD
+ValTrue=1
+default=0
+
+[NotepadItalic]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\SOFTWARE\Microsoft\Notepad
+ValName=lfItalic
+valtype=REG_DWORD
+ValTrue=1
+default=0
+
+[NotepadWrap]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\SOFTWARE\Microsoft\Notepad
+ValName=fWrap
+valtype=REG_DWORD
+ValTrue=1
+default=0
+recommended=1
+
+[NotepadStatusBar]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\SOFTWARE\Microsoft\Notepad
+ValName=StatusBar
+valtype=REG_DWORD
+ValTrue=1
+default=0
+recommended=1
+
+[button]
+Type=button
+run=notepad.exe

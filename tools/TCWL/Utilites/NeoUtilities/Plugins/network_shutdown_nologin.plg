@@ -1,0 +1,41 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=shutdowninlogin
+flags=
+Languages=english,russian 
+
+[English]
+name=Shutdown from Authentication Dialog Box
+shutdowninlogin_title=Enable Shutdown from Authentication Dialog Box
+shutdowninlogin_info=When this setting is enabled a [Shutdown] button is displayed in authentication dialog box when the system first starts. This allows you to shutdown a system without logging in. The button is shown by default on a workstation and removed on a server installation.
+Restriction=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\Login
+1=Security
+2=Dialogs
+
+[Russian]
+name=Выключение компьютера из диалогового окна опознавания
+shutdowninlogin_title=Разрешить кнопку [Завершить работу...] в диалоге аутентификации
+shutdowninlogin_info=Когда этот параметр включен, Вы можете использовать команду "Выключить компьютер" из диалогового окна опознавания, при запуске системы, если передумали начинать работу. Кнопка доступна по умолчанию на Рабочей станции и недоступна на Сервере.
+restrictions=Перезагрузите или войдите в систему под другим именем для получения эффекта.
+
+[Russian_subjects]
+0=Система\Логин
+1=Безопасность
+2=Диалоги
+
+[shutdowninlogin]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+ValName=ShutdownWithoutLogon
+ValType=Reg_sz
+valtrue=1
+valfalse=0
+Default=0
+Recommended=1

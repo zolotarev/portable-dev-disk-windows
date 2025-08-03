@@ -1,0 +1,43 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=showtips
+flags=
+languages=english,russian 
+
+[english]
+name=Balloon Tips Windows XP
+showtips_title=Disable Balloon Tips
+showtips_info=Windows sometimes offers tips and advice to new users by opening a balloon window from the taskbar. The feature can disabled using this tweak.
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\TaskBar
+1=Explorer
+2=Names, titles, descriptions
+3=Dialogs
+
+[russian]
+name=Всплывающие подсказки Windows XP
+showtips_title=Запретить всплывающие подсказки Windows XP
+showtips_info=Windows XP для начинающих пользователей показывает всплывающие подсказки в нижнем правом углу Панели задач. Этот параметр отключает показ этих всплывающих окон.
+restrictions=Для появления изменений перезагрузите систему или Explorer.
+
+[russian_subjects]
+0=Система\Панель задач
+1=Проводник
+3=Названия, надписи, описания
+4=Диалоги
+
+[showtips]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=EnableBalloonTips
+valtype=reg_dword
+valtrue=0
+valfalse=1
+Default=0
+recommended=1

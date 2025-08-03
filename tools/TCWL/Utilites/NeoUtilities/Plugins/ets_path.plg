@@ -1,0 +1,35 @@
+[main]
+version=1.0
+date=31.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=etspath
+languages=english,russian 
+flags=
+
+[english]
+name=Specify the WinSock Database Files Location
+etspath_title=WinSock Database Files Location
+etspath_info=This parameter specifies the path to the standard internet database files (HOSTS, LMHOSTS, NETWORKS, PROTOCOLS) used by the Windows Sockets interface. Note: This directory must be created and any files moved manually.
+
+[english_subjects]
+0=System\File system
+1=Paths
+
+[russian]
+name=Расположение файлов HOST, LMHOST
+etspath_title=Расположение файлов HOST, LMHOST
+etspath_info=Перемещение HOST, LMHOST и других файлов из %SystemRoot%\System32\drivers\etc в другое место. Если вы хотите указанные файлы в другое место (например, по соображениям безопасности) из папки %SystemRoot%\System32\drivers\etc, то: Скопируйте файлы в новое место, укажите здесь новый путь к папке, перезагрузитесь и удалите файлы из SystemRoot%\System32\drivers\etc.
+
+[russian_subjects]
+0=Система\Файловая система
+1=Пути, каталоги, папки
+
+[etspath]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\System\CurrentControlSet\Services\Tcpip\Parameters
+ValName=DatabasePath
+dialogbutton=open_folder
+default=%SystemRoot%\System32\drivers\etc
+valtype=reg_expand_sz

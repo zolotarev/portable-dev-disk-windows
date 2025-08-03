@@ -1,0 +1,49 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=LegalNoticeCaption,LegalNoticeText
+languages=english,russian 
+flags=
+
+[english]
+name=Legal Notice Dialog Box Before Logon
+info=Use these fields to create a dialog box that will be presented to any user before logging onto the system. This is useful where you are required by law to warn people that it is illegal to attempt to logon without being an authorized user.
+LegalNoticeCaption_title=Window title
+LegalNoticeText_title=Dialog text
+Restriction=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Login
+
+[russian]
+name=Диалоговое окно уведомления перед входом в систему
+info=Используйте этот плагин, чтобы создать диалоговое окно, которое будет отображено для любого пользователя перед входом в систему. Это полезно тогда, когда требуется предупредить людей, делающих попытку войти в систему, и не имеющих на то прав, об ответственности.
+LegalNoticeCaption_title=Заголовок окна
+LegalNoticeText_title=Текст в окне
+Restriction=Перезагрузите Windows.
+
+[russian_subjects]
+0=Система\Логин
+1=Диалоги
+
+[LegalNoticeText]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypathNT=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath2000=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypathXP=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+ValName=LegalNoticeText
+default=
+
+[LegalNoticeCaption]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypathNT=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath2000=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypathXP=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Winlogon
+ValName=LegalNoticeCaption
+default=

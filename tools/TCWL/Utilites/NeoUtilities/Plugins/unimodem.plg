@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ CraftWarrior hs vs. Kostenjuk K. V.
+support=NT,2000,XP,2003
+objects=Unimodem 
+flags=
+languages=english,russian 
+
+[english]
+name=Configuring Unimodem Support
+Unimodem_title=Enable Unimodem Support
+Unimodem_info=Windows NT 4.0 and greater support Unimodem modems, if your device is not supported though Windows can be configured to use the MODEM.INF file instead.
+restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=Hardware\Modem
+1=Troubleshooting
+
+[russian]
+name=Конфигурирование поддержки Unimodem
+Unimodem_title=Включить поддержку модемов Unimodem. 
+Unimodem_info=Windows NT 4.0 и старше поддерживает модемы Unimodem. Если ваше устройство не поддерживается, то Windows может быть сконфигурирована так, чтобы использовать файл MODEM.INF вместо этого устройства. Включите параметр для поддержки Unimodem.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Железо\Модем
+1=Решение проблем
+
+[Unimodem]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\RAS\PROTOCOLS
+ValName=EnableUnimodem
+valtype=REG_DWORD
+valtrue=1
+Default=0
+recommended=1

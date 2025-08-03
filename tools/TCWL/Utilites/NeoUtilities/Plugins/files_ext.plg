@@ -1,0 +1,162 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=allfiles2,allfiles,unknownfiles2,unknownfiles,batopen,mycomp,ocxreg,ocxunreg,dllreg,dllunreg
+languages=english,russian
+flags=
+
+[english]
+name=Files context menu
+allfiles_title=Name of menu item for all files
+allfiles_info=
+allfiles2_title=Command for all files
+allfiles2_info=
+unknownfiles_title=Name of menu item for unknown files
+unknownfiles_info=
+unknownfiles2_title=Command for unknown files
+unknownfiles2_info=
+batopen_title=Open Notepad on run *.bat files
+batopen_info=
+mycomp_title=Open Explorer with tree on click "My computer"
+mycomp_info=
+ocxreg_title=Add to ocx files command "Register"
+ocxunreg_title=Add to ocx files command "UnRegister"
+dllreg_title=Add to ocx files command "Register"
+dllunreg_title=Add to ocx files command "UnRegister"
+Register_title=Register...
+restrictions=Restart Explorer for the change to take effect.
+
+[english_subjects]
+0=System\Explorer
+
+[russian_subjects]
+0=Система\Проводник
+
+[russian]
+name=Контекстное меню файлов
+allfiles_title=Название  пункта меню для открытия всех типов файлов
+allfiles_info=Вы можете добавить в контекстное меню всех файлов свой пункт. При включенном параметре в контекстном меню проводника появляется новый пункт, который вы можете использовать для запуска любой программы. Здесь введите название программы(команды), которое будет отображаться в контекстном меню проводника.  Обязательно укажите название пункта меню. Для удаления пункта из меню просто оставьте строку ввода пустой и нажмите применить.
+allfiles2_title=Команда для открытия всех типов файлов
+allfiles2_info=Вы можете добавить в контекстное меню всех файлов свой пункт. При включенном параметре в контекстном меню проводника появляется новый пункт, который вы можете использовать для запуска любой программы. Здесь введите команду для запуска например: Notepad.exe %1. Теперь при активизации пункта меню с название набранным выше, файл будет открываться Блокнотом.
+unknownfiles_title=Название пункта меню для открытия неизвестных типов файлов
+unknownfiles_info=Этот параметр позволит Вам при нажатии в проводнике на файл не имеющий ассоциации запустить вашу программу. Здесь введите название пункта в контекстном меню файлов.  Обязательно укажите название пункта меню. Для удаления пункта из меню просто оставьте строку ввода пустой и нажмите применить.
+unknownfiles2_title=Команда для открытия неизвестных типов файлов
+unknownfiles2_info=Этот параметр позволит Вам при нажатии в проводнике на файл не имеющий ассоциации запустить вашу программу. Здесь введите команду которая будет использоваться для запуска незарегистрированных в системе файлов. Например: hiew %1 . Теперь при нажатии на незарегистрированном файле запуститься шестнадцатиричный редактор Hiew.exe. Или если хотите чтобы файл открывался блокнотом то введите команду: notepad.exe %1
+batopen_title=Запускать Блокнот по вводу на bat-файлах
+batopen_info=После включения этого параметра при нажатии на bat-файлах они не будут запускаться, а откроется их содержимое в Блокноте для дальнейшего редактирования.
+mycomp_title=Открывать Проводник при нажатии на "Мой компьютер"
+mycomp_info=При включении этого параметра при двойном щелчке мыши на иконке "Мой компьютер" будет запускаться проводник со стандартными параметрами (с панелью инструментов, деревом каталогов и т.д.).
+ocxreg_title=Для ocx-файлов добавить пункт "Регистрация..."
+ocxreg_info=Данная заметка будет полезна разработчикам. Если вам часто приходится работать с ocx-файлами, которые требуют регистрации в реестре с помощью REGSVR.EXE. После включения данного параметра при нажатии правой кнопкой мыши на файле, вы увидите команду Register, которая выполнит за вас необходимую работу.
+ocxunreg_title=Для ocx-файлов добавить пункт "Отмена регистрации..."
+dllreg_title=Для dll-файлов добавить пункт "Регистрация..."
+dllreg_info=Данная заметка будет полезна разработчикам. Если вам часто приходится работать с dll-файлами, которые требуют регистрации в реестре с помощью REGSVR.EXE. После включения данного параметра при нажатии правой кнопкой мыши на файле, вы увидите команду Register, которая выполнит за вас необходимую работу.
+dllunreg_title=Для dll-файлов добавить пункт "Отмена регистрации..."
+Register_title=Регистрация...
+UnRegister_title=Отмена регистрации...
+restrictions=Требуется перезагрузка Проводника.
+
+[allfiles]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+keypath=\*\shell\open
+titletype=Top
+ValName=
+Delete_key_if_empty=1
+default=
+
+[allfiles2]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+keypath=\*\shell\open\command
+titletype=Top
+ValName=
+Delete_key_if_empty=1
+default=
+
+[unknownfiles]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+keypath=\Unknown\shell\open
+titletype=Top
+ValName=
+Delete_key_if_empty=1
+default=
+
+[unknownfiles2]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+keypath=\Unknown\shell\open\command
+titletype=Top
+ValName=
+Delete_key_if_empty=1
+default=
+
+[batopen]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\batfile\shell
+ValName=
+valtype=reg_sz
+valtrue=edit
+valfalse=
+default=0
+
+[mycomp]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\CLSID\{20D04FE0-3AEA-1069-A2D8-08002B30309D}\shell\Open\Command
+ValName=
+valtype=reg_sz
+Valtrue=explorer.exe /e
+default=0
+
+[ocxreg]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\ocxfile\Shell\[Register_title]\command 
+ValName=
+valtype=reg_sz
+valtrue=regsvr32.exe \"%1\"
+delete_key=0
+delete_key_path=\ocxfile\Shell\[Register_title]
+default=0
+recommended=1
+
+[ocxunreg]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\ocxfile\Shell\[UnRegister_title]\command 
+ValName=
+valtype=reg_sz
+valtrue=regsvr32.exe /u \"%1\"
+delete_key=0
+delete_key_path=\ocxfile\Shell\[UnRegister_title]
+default=0
+recommended=1
+
+[dllreg]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\dllfile\Shell\[Register_title]\command 
+ValName=
+valtype=reg_sz
+valtrue=regsvr32.exe \"%1\"
+delete_key=0
+delete_key_path=\dllfile\Shell\[Register_title]
+default=0
+recommended=1
+
+[dllunreg]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\dllfile\Shell\[UnRegister_title]\command 
+ValName=
+valtype=reg_sz
+valtrue=regsvr32.exe /u \"%1\"
+delete_key=0
+delete_key_path=\dllfile\Shell\[UnRegister_title]
+default=0
+recommended=1

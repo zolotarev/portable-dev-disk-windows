@@ -1,0 +1,90 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=BackupPath,ChkDskPath,CleanupPath,DefragPath
+languages=english,russian 
+
+[english]
+name=Change the Default Disk Utilities
+info=These settings control the default tools used for Windows disk management including Backup, Defrag, Repair and Cleanup. Changing these values will alter the programs used when you right-click a disk in My Computer and select Properties > Tools. Changes take effect immediately and can be accessed by right-clicking a disk drive in My Computer and selecting Properties > Tools. Note: If you set the value to an invalid path or filename Windows will show an error when you attempt to launch the tool.
+BackupPath_title=file backup utility
+BackupPath_info=
+ChkDskPath_title=disk repair utility (chkdsk)
+ChkDskPath_info=
+CleanupPath_title=disk cleanup utility
+CleanupPath_info=
+DefragPath_title=the disk defragmenter
+DefragPath_info=
+restrictions=Changes take effect immediately
+
+[english_subjects]
+0=System\File system
+1=Paths
+
+[russian]
+name=Пути к системным утилитам
+info=Эти параметры позволяют заменить стандартные сервисные утилиты для дисков своими. Здесь вы можете поменять такие утилиты как Архивации данных, Очистка и Восстановление системы, Дефрагментация диска. Если путь указан неверно то Windows выдаст ошибку когда вы попытаетесь запустить утилиту.
+BackupPath_title=Утилита архивации данных
+BackupPath_info=По умолчанию Windows использует утилиту для архивации данных - BackUP, вы можете заменить её на свою. система использует следующую командную строку %SystemRoot%\system32\ntbackup.exe
+ChkDskPath_title=Утилита проверки дисков (chkdsk,scandisk)
+ChkDskPath_info=
+CleanupPath_title=Утилита очистки системы
+CleanupPath_info=По умолчанию Windows использует утилиту для очистки системы - CleanUP, вы можете заменить её на свою. система использует следующую командную строку %SystemRoot%\system32\cleanmgr.exe /D %c С помощью параметра %с передается имя диска. Для CleanUp если не задан параметр /D, то параметр %с игнорируется и система предлагает пользователю выбрать диск самостоятельно.
+DefragPath_title=Утилита дефрагментации диска
+DefragPath_info=Вы можете задать свою программу дефрагментации диска, она будет вызываться, если вы в свойствах диска, на вкладке Сервис нажмёте на кнопку "Выполнить дефрагментацию...". система использует следующую командную строку %systemroot%\system32\dfrg.msc %c: С помощью параметра %с передается имя диска.
+restrictions=
+
+
+[russian_subjects]
+0=Система\Файловая система
+1=Пути, каталоги, папки
+
+[BackupPath]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\BackupPath
+ValName=
+dialogbutton=open_file
+Delete_key_if_empty=1
+default=%SystemRoot%\system32\ntbackup.exe
+default95=Backup.exe
+default98=Backup.exe
+defaultME=Backup.exe
+
+[ChkDskPath]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\ChkDskPath
+ValName=
+dialogbutton=open_file
+Delete_key_if_empty=1
+default=%SystemRoot%\system32\chkdsk.exe %c: 
+default95=chkdsk.exe
+default98=chkdsk.exe
+defaultME=chkdsk.exe
+
+[CleanupPath]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\CleanupPath
+ValName=
+dialogbutton=open_file
+Delete_key_if_empty=1
+default=%SystemRoot%\system32\cleanmgr.exe /D %c
+default95=CleanMgr.exe
+default98=CleanMgr.exe
+defaultME=CleanMgr.exe
+
+[DefragPath]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\DefragPath
+ValName=
+dialogbutton=open_file
+Delete_key_if_empty=1
+default=%SystemRoot%\system32\dfrg.msc %c:
+default95=Defrag.exe
+default98=Defrag.exe
+defaultME=Defrag.exe

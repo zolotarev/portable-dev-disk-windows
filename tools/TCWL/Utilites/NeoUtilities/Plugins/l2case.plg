@@ -1,0 +1,36 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT
+objects=secondcase
+Languages=english,russian 
+
+[English]
+name=Optimizing L2 Caches Over 256K
+secondcase_title=L2 cache size in Kb's
+secondcase_info=Windows NT by default is optimized for a 256K size L2 cache. With most computers now having L2 caches larger than 256K it pays to take the time to change the SecondLevelDataCache setting to correspond to the size of the L2 cache installed. Set it to equal your L2 cache size in Kb's (decimal). Note: This tweak is only useful for older processors with the cache located external to the CPU.
+Restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=System SpeedUp
+
+[Russian]
+name=Оптимизация кэша второго уровня
+secondcase_title=Размер кэша второго уровня (Кб)
+secondcase_info=Windows NT по умолчанию оптимизирован до размера L2 кэша на 256КБ. Теперь у большинства компьютеров L2 кэши имеют размер более 256КБ. На самом деле изменением этого параметра вам не удастся добиться сколько-нибудь заметного изменения производительности Windows NT. Он был добавлен для экспериментов по настройке внутренних структур данных диспетчера памяти, чтобы попытаться оптимизировать работу системы в зависимости от размера кэш-памяти. Если он равен нулю, а процессор "умеет" сообщать размер кэша второго уровня (Пентиум Про, Пентиум II и т.д.), то используется величина, сообщённая процессором. Если параметр равен нулю, а процессор не сообщает размер кэша, то система использует некоторое заранее заданное значение. Если параметр не равен нулю, то система пытается использовать указанное значение. Но размер кэша должен быть указан в байтах. Однако изменения производительности, которые происходят в результате изменения размера внутренних структур данных, имеют второй или даже третий порядок малости по сравнению с другими причинами, и эффект оказывается практически неизмеряемым. Выводы. 1. Современные процессоры умеют сообщать размер вмонтированной в них кэш-памяти второго уровня, поэтому для них нет смысла менять ноль в этом параметре на другое значение, оно всё равно будет проигнорировано. 2. Для старых процессоров вполне удовлетворительно работают параметры, принимаемые по умолчанию. Незачем менять значение этого параметра. 3. После изменения этого параметра вы всё же заметили повышение производительности? Великолепно, эффект "плацебо" опять сработал.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+
+[secondcase]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+ValName=SecondLevelDataCache
+valtype=REG_DWORD
+recommended=512
+Default=256

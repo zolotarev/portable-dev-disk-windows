@@ -1,0 +1,210 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=disad,noch,force,nochangewall,nocomp,noaddcomp,nodelcomp,noeditcomp,nodrag,nomove,nohtml,display
+Languages=english,russian 
+
+[english]
+name=Active Desktop Restrictions
+info=Active Desktop Security and Restrictions
+nochangewall_title=No Changing Wallpaper
+nochangewall_info=Disable the ability to change wallpapers.
+nocomp_title=No Components
+nocomp_info=Disable components.
+noaddcomp_title=No Adding Components
+noaddcomp_info=Disable the ability to add components.
+nodelcomp_title=No Deleting Components
+nodelcomp_info=Disable the ability to delete components.
+noeditcomp_title=No Editing Components
+noeditcomp_info=Disable the ability to edit components.
+nodrag_title=No Close DragDrop Bands
+nodrag_info=
+nomove_title=No Moving Bands
+nomove_info=Retrict adjustments to desktop toolbars
+nohtml_title=No HTML WallPaper
+nohtml_info=Only allow bitmaps (BMP) as wallpaper
+disad_title=Disable Active Desktop
+disad_info=This tweak will disable the use of the Active Desktop feature.
+hideinstart_title=Remove Active Desktop Options from the Settings Menu
+hideinstart_info=The tweak will remove the Active Desktop options from Settings on the Start Menu.
+noch_title=Restrict Changes to Active Desktop Settings
+noch_info=This tweak allows you to have Active Desktop enabled, but to restrict any changes to the settings.
+force_title=Force the Use of Active Desktop
+force_info=The user is normally given the option of disabling Active Desktop through the display properties. This tweak removes the ability to disable Active Desktop.
+display_title=Active Desktop Settings
+
+[english_subjects]
+0=System\Desktop\Active Desktop
+1=Restrictions
+
+[Russian]
+name=Запреты Active Desktop
+info=Active Desktop позволяет вставлять в оформление рабочего стола HTML-файлы, ссылки из Интернета, файлы с картинками и анимацией и т.п. в качестве обоев. Чтобы исключить эту особенность, которая отнимает ресурсы у компьютера, используйте следующие параметры.
+nochangewall_title=Запретить изменение фонового рисунка
+nochangewall_info=Запретить изменять фоновый рисунок. Данный параметр работает в Windows 98/ME/2000/XP. В Windows 95 и NT данный способ будет применим при установленном вместе с "Активным Рабочим столом" Internet Explorer 4.0. 
+nocomp_title=Запретить компоненты
+nocomp_info=Запрещает использование компонентов в Active Desktop.
+noaddcomp_title=Запретить добавление компонентов.
+noaddcomp_info=Запрещает добавление компонентов на Active Desktop.
+nodelcomp_title=Запретить удаление компонентов
+nodelcomp_info=Запрещает удаление компонентов с Active Desktop.
+noeditcomp_title=Запретить редактирование компонентов
+noeditcomp_info=Запрещает редактирование компонентов Active Desktop.
+nodrag_title=Запретить закрытие панелей Active Desktop
+nodrag_info=
+nomove_title=Запретить перемещение панелей Active Desktop
+nomove_info=Запретить установку панелей Active Desktop
+nohtml_title=Запретить фоновые рисунки разных форматов
+nohtml_info=Запрещает использовать в качестве обоев картинки разных форматов, кроме растровых картинок (bmp).
+disad_title=Запретить Active Desktop
+disad_info=Этот параметр запрещает использование Active Desktop.
+hideinstart_title=Убрать настройки Active Desktop из меню "Пуск"
+hideinstart_info=Этот параметр убирает настройки Active Desktop из меню "Пуск"->"Настройка".
+noch_title=Запретить именение настроек Active Desktop
+noch_info=Этот параметр делает Active Desktop доступным, но непозволяет менять его настройки.
+force_title=Принудительно использовать Active Desktop
+force_info=Обычно пользователю дается возможность отключить работу Active Desktop через Свойства Дисплея. Этот параметр блокирует возможность отключения работы Active Desktop.
+
+display_title=Настройки Active Desktop
+
+[Russian_subjects]
+0=Система\Рабочий Стол\Активный Рабочий Стол
+1=Запреты
+
+[nochangewall]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop
+ValName=NoChangingWallpaper
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[nocomp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop
+ValName=NoComponents
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[noaddcomp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop
+ValName=NoAddingComponents
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[nodelcomp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop
+ValName=NoDeletingComponents
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[noeditcomp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop
+ValName=NoEditingComponents
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[nodrag]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop
+ValName=NoCloseDragDropBands
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[nomove]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop
+ValName=NoMovingBands
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[nohtml]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\ActiveDesktop
+ValName=NoHTMLWallPaper
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[disad]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoActiveDesktop
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[hideinstart]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoSetActiveDesktop
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[noch]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoActiveDesktopChanges
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[force]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=ForceActiveDesktopOn
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[Display]
+Type=button
+run=control.exe desk.cpl,,4

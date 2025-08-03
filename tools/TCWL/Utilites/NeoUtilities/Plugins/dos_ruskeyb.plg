@@ -1,0 +1,48 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=dos,editbat
+languages=english,russian
+
+[english]
+name=Russian keyboard in DOS applications
+dos_title=Enable Russian keyboard in DOS applications
+dos_info=
+editbat_title=Edit Autoexec.nt
+restrictions=Restart your computer.
+
+[english_subjects]
+0=Programs\Russian Fonts viewing
+1=Fonts
+2=Troubleshooting
+3=Console and DOS apps
+
+[russian]
+name=Переключение на русскую раскладку в DOS-приложениях
+dos_title=Включить переключ-е на русскую раскладку в DOS-приложениях
+dos_info=В некоторых DOS-программах невозможно переключить раскладку на русский язык, данная опция поможет вам решить эту проблему. Переключение на русскую раскладку происходит по нажатию Ctrl+Right Shift, на английскую - Ctrl+Left Shift. ля того чтобы эта опция заработала вам еще придеться в файл %SYSTEMROOT%\SYSTEM32\autoexec.nt добавить строку "lh %SystemRoot%\system32\kb16.com ru" без кавычек если ее там нет.
+editbat_title=Редактировать Autoexec.nt
+restrictions=Чтобы изменения вступили в силу необходимо перезагрузиться.
+
+[russian_subjects]
+0=Программы\Отображение русских шрифтов
+1=Шрифты
+2=Решение проблем
+3=DOS, Консоль
+
+[dos]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\Keyboard Layout\DosKeybCodes
+ValName=00000409
+ValType=Reg_sz
+valtrue=ru
+valfalse=us
+default=0
+recommended=1
+
+[editbat]
+type=button
+run=notepad.exe {sysdir}\autoexec.nt

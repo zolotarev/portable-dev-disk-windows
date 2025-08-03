@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=promptpass
+Languages=english,russian 
+
+[English]
+name=Resuming from hibernate or suspend mode
+promptpass_title=Prompt for Password on Resume
+promptpass_info=This setting allows you to configure the computer to always lock and require a password after resuming from hibernate or suspend mode. 
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[Russian]
+name=Пароль при выходе из ждущего режима
+promptpass_title=При выходе из ждущего режима запрашивать пароль
+promptpass_info=Можно настроить систему таким образом, чтобы при включении компьютера после Ждущего режима появлялось диалоговое окно с приглашением ввести пароль. Для этого включите данный параметр.
+Restrictions=Возможно потребуется перезагрузка Windows.
+
+[promptpass]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Windows\System\Power
+ValName=PromptPasswordOnResume
+valtype=REG_DWORD
+valtrue=1
+Default=0
+recommended=1
+
+[russian_subjects]
+0=Система\Логин
+1=Безопасность
+
+[english_subjects]
+0=System\Login
+1=Security

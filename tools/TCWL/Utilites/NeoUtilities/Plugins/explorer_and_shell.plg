@@ -1,0 +1,39 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=98,ME,2000,XP,2003
+objects=shellnotexp
+languages=english,russian 
+flags=
+
+[english]
+name=Create Separate Processes for the Desktop and Explorer
+shellnotexp_title=Create Separate Processes for the Desktop and Explorer
+shellnotexp_info=By default Windows creates one multi-threaded Explorer process which contains the Desktop, Taskbar and all other explorer instances. If one of these instances fails, all instances will fail. When enabled, this setting causes Windows to create separate processes insulating them from failures in other instances. Note: When this tweak is enabled with Internet Explorer 5.0 it may cause Explorer to open after startup. Note: On some IE 4.01 systems, launching folders results a message box saying "SHDOCVW.DLL can't be opened" or a Notepad window displaying the file SHDOCVW.DLL. On these systems it is recommened that you disable this tweak. Note: This may not work when Active Desktop is enabled.
+
+restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Troubleshooting
+
+[russian]
+name=Запускать Оболочку и Проводник как раздельные процессы
+shellnotexp_title=Запускать Оболочку и Проводник как раздельные процессы
+shellnotexp_info=По умолчанию Windows создает один общий процесс Explorer который содержит в себе и Рабочий стол, Панель задач, другие эл-ты оболочки и сам файловый менеджер Проводник. Если одна из этих ветвей зависнет то зависает и вся оболочка. Этот параметр позволит запускать Элементы оболочки и Проводник как разные процессы независимо работающие друг от друга. Этот параметр может не работать при включенном Active Desktop. Если у вас установлен Internet Explorer 5.0 то при включении этого параметра возможен запуск Проводника при старте системы.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Система\Проводник
+1=Решение проблем
+
+[shellnotexp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+ValName=DesktopProcess
+valtype=reg_dword
+valtrue=1
+Default=0
+recommended=1

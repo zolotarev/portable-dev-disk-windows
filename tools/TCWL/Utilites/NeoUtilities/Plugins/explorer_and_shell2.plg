@@ -1,0 +1,39 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=shellnotexp
+languages=english,russian 
+flags=
+
+[english]
+name=Launch Folder Windows in a Separate Process
+shellnotexp_title=Launch Folder Windows in a Separate Process
+shellnotexp_info=This setting controls whether each folder window is launched as a separate explorer task. The benefit of this method is that if one window has an error and crashes the others should be not be affected. The disadvantage is that it takes more system resources for each folder.
+restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Troubleshooting
+
+[russian]
+name=Запускать папки в Проводнике как раздельные процессы
+shellnotexp_title=Запускать папки в Проводнике как раздельные процессы
+shellnotexp_info=Как известно, Проводник выступает и в качестве оболочки Windows, и в качестве файл-менеджера. И хотя это повышает удобство, на использовании памяти это сказывается отнюдь не лучшим образом. При нормальных условиях Проводник отнимает целых 8 Мбайт памяти Windows. Из-за проблем с выделением памяти Windows использует двойную квоту памяти для Проводника, считая ее используемой разными программами. Чтобы избавиться от этой проблемы, "интегрированной" в систему, надо запустить Проводник как два отдельных процесса вместо одного.
+restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Система\Проводник
+1=Решение проблем
+
+[shellnotexp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+.keypathXP=\Software\Microsoft\Windows\CurrentVersion\Advanced
+ValName=SeparateProcess
+valtype=reg_dword
+valtrue=1
+default=0
+recommended=1

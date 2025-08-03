@@ -1,0 +1,83 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=AutoUpdate,notify,day,time
+Languages=english,russian 
+
+[English]
+name=Manage Automatic Windows Updates
+info=These settings can be used to configure how Automatic Updates are applied to the Windows system. It includes the ability to disable automatic updates and to set the installation schedule.
+AutoUpdate_title=Disable Automatic Updates
+notify_title=Automatic Updates options
+notify_items=Notify for download and notify for install,Auto download and notify for install,Auto download and schedule the install
+day_title=Scheduled Install Day
+day_items=Install every day,Install every Sunday,Install every Monday,Install every Thusday,Install every Thersday,Install every Sateday,Install every Friday,Install every Saturday
+time_title=Install time of day in 24-hour format
+time_items=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23 
+restrictions=Restart Windows for the changes to take effect.
+
+
+[Russian]
+name=Автоматическое обновление Windows
+info=
+AutoUpdate_title=Запретить Windows Update
+notify_title=Параметры автоматического обновления
+notify_items=Уведомлять при скачивании и инсталяции,Уведомлять только при инсталяции,Автоматически скачивать и устанавливать по расписанию
+day_title=День обновления по расписанию
+day_items=Обновление каждый день,каждое воскресенье,каждый понедельник,каждый вторник,каждую среду,каждый четверг,каждую пятницу,каждую субботу
+time_title=Время обновления в 24-часовом формате
+time_items=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23
+restrictions=Перезагрузите Windows для получения эффекта.
+
+
+[AutoUpdate]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Windows\WindowsUpdate\AU
+ValName=NoAutoUpdate
+valtype=REG_DWORD
+valtrue=1
+valfalse=0
+//dbllist=notify,day,time
+//dblvalue=1
+Default=0
+recommended=1
+
+[notify]
+type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Windows\WindowsUpdate\AU
+ValName=AUOptions
+valtype=REG_DWORD
+valcase=2,3,4
+titletype=top
+Default=0
+
+[day]
+type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Windows\WindowsUpdate\AU
+ValName=ScheduledInstallDay
+valtype=REG_DWORD
+valcase=0,1,2,3,4,5,6,7
+titletype=top
+Default=0
+
+[time]
+type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Windows\WindowsUpdate\AU
+ValName=ScheduledInstallTime
+valtype=REG_DWORD
+valcase=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23
+Default=18
+
+[russian_subjects]
+0=Система\Интернет
+1=Запреты
+
+[english_subjects]
+0=System\Internet
+1=Restrictions

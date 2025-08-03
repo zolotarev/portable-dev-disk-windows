@@ -1,0 +1,19 @@
+{
+   "roots": {
+      "bookmark_bar": {
+         "children": [  ],
+         "date_added": "0",
+         "date_modified": "0",
+         "name": "Lesezeichenleiste",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "0",
+         "date_modified": "0",
+         "name": "Weitere Lesezeichen",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

@@ -1,0 +1,117 @@
+[main]
+version=1.0
+date=30.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=Removable,Hard,Network,CDROM,RAM
+Languages=english,russian 
+
+[english]
+name=Select the Drive Types to Start Automatically
+info=When using AutoRun Windows can detect and automatically start programs when new media is inserted into a drive. By default, CD-ROM and hard drives will automatically launch, but removable and network drives will not.
+Removable_title=Disable autorun on Removable drives (Floppy, ZIP, Flashdrive)
+Hard_title=Disable autorun on Hard disk drives
+Network_title=Disable autorun on Network drives
+CDROM_title=Disable autorun on CD-ROM drives
+RAM_title=Disable autorun on RAM disk drives
+Restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Security
+2=Restrictions
+
+[Russian]
+name=Отключение автозапуска по типу дисков
+info=
+Removable_title=Запретить автозапуск на сменных носителях (Floppy, ZIP, Flashdrive)
+Hard_title=Запретить автозапуск на Жестких дисках 
+Network_title=Запретить автозапуск на Сетевых дисках
+CDROM_title=Запретить автозапуск на CD-ROM
+RAM_title=Запретить автозапуск на Виртуальных дисках (RAM)
+Restrictions=
+
+[Russian_subjects]
+0=Система\Проводник
+1=Безопасность
+2=Запреты
+
+[Removable]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoDriveTypeAutoRun
+valtype=REG_DWORD
+valtype95=REG_BINARY
+valtype98=REG_BINARY
+valtypeME=REG_BINARY
+binsize=4
+BitState=1
+bitnum=2
+valtrue=
+Default=0
+
+[Hard]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoDriveTypeAutoRun
+valtype=REG_DWORD
+valtype95=REG_BINARY
+valtype98=REG_BINARY
+valtypeME=REG_BINARY
+binsize=4
+BitState=1
+bitnum=3
+valtrue=
+Default=0
+
+[Network]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoDriveTypeAutoRun
+valtype=REG_DWORD
+valtype95=REG_BINARY
+valtype98=REG_BINARY
+valtypeME=REG_BINARY
+binsize=4
+BitState=1
+bitnum=4
+valtrue=
+Default=1
+
+[CDROM]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoDriveTypeAutoRun
+valtype=REG_DWORD
+valtype95=REG_BINARY
+valtype98=REG_BINARY
+valtypeME=REG_BINARY
+binsize=4
+BitState=1
+bitnum=5
+valtrue=
+Default=0
+
+[RAM]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoDriveTypeAutoRun
+valtype=REG_DWORD
+valtype95=REG_BINARY
+valtype98=REG_BINARY
+valtypeME=REG_BINARY
+binsize=4
+BitState=1
+bitnum=6
+valtrue=
+Default=0

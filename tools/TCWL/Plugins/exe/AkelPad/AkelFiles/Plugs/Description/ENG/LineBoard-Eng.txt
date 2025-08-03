@@ -1,0 +1,25 @@
+*****************************************************************
+***               LineBoard AkelPad plugin v3.3               ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+1. Shows line numbers.
+2. Adds bookmarks support.
+
+
+*** Functions ***
+
+LineBoard::Main
+Main function for start and stop plugin.
+
+LineBoard::Settings
+Settings dialog.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

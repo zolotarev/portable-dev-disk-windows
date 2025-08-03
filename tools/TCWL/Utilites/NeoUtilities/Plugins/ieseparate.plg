@@ -1,0 +1,40 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=ieseparate
+languages=english,russian 
+flags=
+
+[english]
+name=Launch Internet Explorer in a Separate Process
+ieseparate_title=Launch Internet Explorer in a Separate Process
+ieseparate_info=This setting specifies whether a new process is created for each instance of Internet Explorer that you start. This can prevent one instance of Explorer from affecting other instances if it stops responding. Note: Normally this is automatically enabled or disabled based on the amount of random access memory (RAM) that is installed in the computer. If the computer has less than 32 megabytes (MBs) of RAM installed, this setting is disabled. If there is 32 MBs of RAM or more installed on the computer, the setting is enabled.
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=Programs\Internet Explorer
+1=Internet
+
+[russian]
+name=Запуск окон Internet Explorer как раздельных процессов
+ieseparate_title=Запускать окна Internet Explorer отдельными процессами
+ieseparate_info=Этот параметр позволит запускать каждое открытое окно Internet Explorer как отдельный процесс. Это позволить при зависании одного окна спокойно работать с другими.
+restrictions=
+
+[russian_subjects]
+0=Программы\Internet Explorer
+1=Интернет
+
+[ieseparate]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\BrowseNewProcess
+ValName=BrowseNewProcess
+Valtype=reg_sz
+valtrue=Yes
+valfalse=No
+CaseSensitivity=0
+default=0
+recommended=1

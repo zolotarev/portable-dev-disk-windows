@@ -1,0 +1,45 @@
+[main]
+version=1.0
+date=02.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=BagMRUsize,BagMRUsize2
+languages=english,russian 
+
+[english]
+name=Folder Setting Cache Size
+BagMRUsize_title=Folder Setting Cache Size (step 1)
+BagMRUsize_info=When you customize a folder in Windows XP, these settings will be saved into the registry, not somewhere in the folder itself. This "cache" inside the registry is normally limited to 400 folders. This means, if you customize the 400 and one folder, the settings of the first folder you have customized will be lost (newest entries overwrite the oldest).
+BagMRUsize2_title=Folder Setting Cache Size (step 2)
+BagMRUsize2_info=
+restrictions=Restart Explorer for the change to take effect.
+
+[english_subjects]
+0=System\Explorer
+
+[russian]
+name=Размер кеша настроек отображения папок
+BagMRUsize_title=Размер кеша настроек отображения папок (шаг 1)
+BagMRUsize_info=Когда вы изменяете внешний вид и настройки отображения папок в проводнике, эти настройки записываются в реестре а не в данной папке. Размер кеша для хранения этих настроек по умолчанию ограничен значением 400 папок. Т.е если вы установили параметры для 401 папки то настройки для первой папки автоматически стираются. Чтобы этого не происходило с помощью данного параметра вы можете увеличить этот кеш. ВНИМАНИЕ! будьте осторожны не выставляйте слишком маленьких значений кеша, иначе у Вас потеряются настройки отображения папок сделанные до этого.
+BagMRUsize2_title=Размер кеша настроек отображения папок (шаг 2)
+BagMRUsize2_info=Внимание! Установите значение этого параметра таким же как и указанное выше.
+restrictions=Требуется перезагрузка Проводника.
+
+[russian_subjects]
+0=Система\Проводник
+
+[BagMRUsize]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\Shell
+ValName=BagMRU Size
+valtype=reg_dword
+default=400
+
+[BagMRUsize2]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\ShellNoRoam
+ValName=BagMRU Size
+valtype=reg_dword
+default=400

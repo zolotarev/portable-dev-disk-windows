@@ -1,0 +1,32 @@
+STANDARD INSTALLED MODE MARKER
+------------------------------
+
+This file exists only to tell SpaceMonger to operate in
+normal "installed mode" --- if SpaceMonger finds this file
+in its directory, it will behave as a normal installation.
+
+If you want to run SpaceMonger from removable or remote
+media, such as a network drive, USB drive, or CD, you may
+simply copy SpaceMonger's entire folder to the target and
+then delete this file.  When this file is deleted,
+SpaceMonger will switch to "roving mode", and will not
+alter the Windows Registry, or any system files or personal
+files invisibly, and will only use the config/config.xml
+file to store its configuration.
+
+------------------------------------------------------------
+
+By the way, if you want to copy your preferred configuration
+from a normal install to a roving install, simply copy your
+personal config file into SpaceMonger's config folder, like
+this:
+
+Copy from:
+    C:\Documents and Settings\Your Name\Application Data
+        \SpaceMonger\config.xml
+Copy to:
+    Roving Disk\SpaceMonger\config\config.xml
+
+------------------------------------------------------------
+
+Enjoy! :-)

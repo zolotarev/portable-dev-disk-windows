@@ -1,0 +1,27 @@
+*****************************************************************
+***                Macros AkelPad plugin v2.3                 ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Records user keyboard actions and then repeats them.
+
+Note:
+- Setting repeat count to zero, will be meant infinite actions
+repeat untill end of the edit window reached.
+- If find/replace dialog found nothing, then repeating stopped.
+- If last frame window closed (MDI), then repeating stopped.
+
+
+*** Functions ***
+
+Macros::Main
+Main dialog.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

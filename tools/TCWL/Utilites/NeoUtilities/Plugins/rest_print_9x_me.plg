@@ -1,0 +1,65 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=noprintcpl,hidedetals,print,cp
+Languages=english,russian 
+
+[english]
+name=Printers 9x,ME
+info=Printer Properties Restrictions
+noprintcpl_title=Disable Printers Control Panel Icon
+noprintcpl_info=This option disables access to the Printers icon in control panel, therefore stopping users from changing Printer settings.
+hidedetals_title=Hide the General and Details Printer Pages
+hidedetals_info=This option hides the printer details and general printer information pages. Once enabled this option stops users from changing specific printer settings.
+print_title=Printers
+cp_title=Control Panel
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+
+[Russian]
+name=Принтеры 9x,ME
+info=Ограничение свойств принтеров
+hidedetals_title=Скрыть вкладки "Общие" и "Сведения" в свойствах принтера
+hidedetals_info=Этот параметр скрывает вкладки "Общие" и "Сведения" в свойствах принтера. После того, как параметр включен пользователи не смогут изменить параметры принтеров.
+noprintcpl_title=Отключение доступа к принтерам в Панели управления
+noprintcpl_info=Этот параметр отключает доступ к значку "Принтеры" в Панели управления, и не позволяет пользователям изменять параметры принтеров.
+Print_title=Принтеры
+cp_title=Панель Управления
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+
+[hidedetals]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoPrinterTabs
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[noprintcpl]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoPrinters
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+dbllist=hidedetals
+dblvalue=1
+
+[Print]
+Type=button
+run=rundll32 SHELL32,SHHelpShortcuts_RunDLL PrintersFolder
+
+[cp]
+Type=button
+run=control.exe

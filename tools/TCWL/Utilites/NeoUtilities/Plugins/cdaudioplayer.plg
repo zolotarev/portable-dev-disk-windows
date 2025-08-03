@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=audioplay
+languages=english,russian 
+flags=
+
+[english]
+name=Specify the Program to Play Inserted Audio CDs
+audioplay_title=Command-line to Execute
+audioplay_info=This value is used to specify which program should be used to play an audio CD when it is inserted and the autostart feature is enabled.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=Hardware\CD-ROM
+1=CD-ROM
+2=Programs
+
+[russian]
+name=Программа для проигрывания Audio CD
+audioplay_title=Команда для запуска
+audioplay_info=С помощью данного параметра вы можете изменить программу которая по умолчанию запускается при вставке в CD-ROM аудио диска. 
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Железо\CD-ROM
+1=CD-ROM
+2=Программы
+
+[audioplay]
+Type=Edit
+rootkey=HKEY_CLASSES_ROOT
+keypath=\AudioCD\Shell\Play\Command
+ValName=
+valtype=REG_SZ
+dialogbutton=open_file

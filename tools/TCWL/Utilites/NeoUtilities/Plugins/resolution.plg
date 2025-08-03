@@ -1,0 +1,32 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=resolution
+Languages=english,russian 
+
+[English]
+name=Set the Crazy Display Resolutions
+resolution_title=Display Resolution (x,y)
+resolution_info=You may enter crazy unstandart resolutions. Sample: 400,300
+Restrictions=Restart Windows for the change to take effect. If you have a problem then reboot you computer in Save Mode.
+
+[English_subjects]
+0=System\Interface
+
+[Russian]
+name=Установка бешенных разрешений экрана
+resolution_title=Разрешение экрана (x,y)
+resolution_info=Этот параметр позволяет выставить нестандартные разрешения экрана. Ставим сюда, например, "320,200" (без кавычек), перезагружаемся и наслаждаемся полученным эффектом :) Если глюки возникнут, то перезагружайтесь в Safe Mode и выставляйте своё любимое разрешение.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Интерфейс
+
+[resolution]
+type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Config\0001\Display\Settings
+ValName=Resolution
+width=80

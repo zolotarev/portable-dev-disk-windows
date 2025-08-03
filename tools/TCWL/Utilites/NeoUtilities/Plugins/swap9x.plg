@@ -1,0 +1,39 @@
+[main]
+plugintype=ini
+version=1.0
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=98,ME
+inifilename=system.ini
+objects=ConservativeSwap
+flags=danger
+Languages=english,russian 
+
+[English]
+name=Swap file used
+ConservativeSwap_title=Optimize Swap File Performance
+ConservativeSwap_info=On systems with larger amounts of memory, more than 128Mb, the hard disk based swap file is not needed as much. This tweak optimizes the use of the swap file on such systems.
+Restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=System\File system
+1=System SpeedUp
+
+[Russian]
+name=Файл подкачки (swap)
+ConservativeSwap_title=Оптимизировать файл подкачки
+ConservativeSwap_info=Это параметр позволит системе не создавать файл подкачки без необходимости. Например, со 128 MB оперативной памяти можно будет открыть до трёх офисных приложений, таких, как Word, Excel и Internet Explorer, притом, что размер файла подкачки останется равным нулю. То же самое произойдёт при запуске Quake 3. ВНИМАНИЕ! этот параметр выставляется только для компьютеров, оснащённых более чем 64 MB оперативной памяти.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+
+[ConservativeSwap]
+type=checkbox
+section=386Enh
+valname=ConservativeSwapfileUsage
+valtype=string
+valtrue=1
+valfalse=0
+default=0

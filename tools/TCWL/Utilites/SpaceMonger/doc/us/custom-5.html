@@ -1,0 +1,197 @@
+
+<HTML>
+
+<HEAD>
+<TITLE>SpaceMonger Customization / Key Bindings</TITLE>
+<LINK REL="top" HREF="index.html" TITLE="User's Manual">
+<LINK REL="up" HREF="custom.html" TITLE="Languages and Customization">
+<LINK REL="first" HREF="custom.html#introduction" TITLE="1. Introduction">
+<LINK REL="prev" HREF="custom-4.html" TITLE="4. Menus">
+<LINK REL="next" HREF="custom-6.html" TITLE="6. Actions">
+<LINK REL="last" HREF="custom-6.html" TITLE="6. Actions">
+</HEAD>
+
+<NO-SPACEMONGER>
+	<BODY BGCOLOR="#FFFFFF" TEXT="#000000" LINK="#0000FF" ALINK="#FF0000" VLINK="#0000FF"
+		MARGINWIDTH=0 MARGINHEIGHT=0 LEFTMARGIN=0 RIGHTMARGIN=0 BOTTOMMARGIN=0 TOPMARGIN=0>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#7F7F7F" WIDTH=100% ALIGN=CENTER><FONT SIZE=-2>&nbsp;</FONT><BR><FONT SIZE=+2 COLOR="#FFFFFF"><B>
+	SpaceMonger Customization
+	</B></FONT><BR><FONT SIZE=-2>&nbsp;</FONT></TD></TR>
+	</TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F3F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+	<P ALIGN=RIGHT><NOBR>[ Prev: <A HREF="custom-4.html">4. Menus</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom-6.html">6. Actions</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0><TR>
+	<TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD><TD>
+	&nbsp;<BR>
+</NO-SPACEMONGER>
+
+<A NAME="key-bindings"></A>
+<!--************************************************************************-->
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+5. Key-Bindings
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>You can make certain keystrokes perform actions in SpaceMonger.
+For example, you can make SpaceMonger always Refresh its display when the
+"F5" key is pressed.  Or if "F5" sounds strange to you, you can bind the
+action to something more comprehensible, like "Ctrl+R".  Or "Ctrl+Shift+R".
+Or "Ctrl+Alt+Shift+F11".  You can pick any keys you want for any action
+you want by naming the keys in the <I>key-binding table</I>.</P>
+
+<P>(The key-binding table is part of the language file because different
+keys may make sense for different languages.  For example, in English,
+Print would probably be bound to "Ctrl+P" because "Ctrl+P" is easy to
+remember.  However, in French, the word "print" is translated as "imprimer",
+so in French, "Ctrl+I" might make more sense.  It's up to you to decide
+what makes the most sense for you.)</P>
+
+</BLOCKQUOTE>
+
+<A NAME="keytable"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+5a. The Key-Binding Table
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>The key-binding table is a tag that looks like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<key-bindings>                                                                 
+	...
+	one key binding per line
+	...
+</key-bindings>
+</XMP>
+</TD></TR></TABLE>
+
+<P>Unlike the menus, the key-binding table must not be contained within any
+<NOBR><KBD>&lt;group&gt;</KBD></NOBR> tag.  You may have multiple
+<NOBR><KBD>&lt;key-bindings&gt;</KBD></NOBR> tags in one file.  If the
+same key is defined more than once, the <I>last</I> definition will be
+the one that is used.</P>
+
+</BLOCKQUOTE>
+
+<A NAME="keyentry"></A>
+<!--************************************************************************-->
+&nbsp;<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2><TR>
+<TD BGCOLOR="#3F3F7F"><FONT SIZE=+1 COLOR="#FFFFFF"><B><NOBR>
+&nbsp;&nbsp;
+5b. Individual Key-Bindings
+&nbsp;&nbsp;
+</NOBR></B></FONT></TD><TD>&nbsp;</TD>
+</TR></TABLE>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#3F3F7F" WIDTH=100%>
+<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+
+<BLOCKQUOTE>
+
+<P>Each key binding consists of a named key and an action to perform, and
+looks like this:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+<key name="F5" action="refresh"/>                                              
+</XMP>
+</TD></TR></TABLE>
+
+<P>The action can be any Action that SpaceMonger recognizes (see
+<A HREF="custom-6.html">Section 6</A>).  The key's name is case-<I>in</I>sensitive and can be any
+name in the following list:</P>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#DFDFEF"><TR><TD WIDTH=100%>
+<XMP>
+ A   B   C   D   E   F   G   H   I   J   K   L   M                             
+ N   O   P   Q   R   S   T   U   V   W   X   Y   Z
+ 0   1   2   3   4   5   6   7   8   9
+ F1  F2  F3  F4  F5  F6  F7  F8  F9 F10 F11 F12
+
+Tab Enter Escape Backspace Up Down Left Right
+Insert Delete Home End PageUp PageDown
+Tilde Comma Period Slash Colon Quote Space
+LeftBracket RightBracket Hyphen Equals Backslash
+
+Num0 Num1 Num2 Num3 Num4 Num5 Num6 Num7 Num8 Num9
+NumDiv NumMul NumSub NumAdd NumEnter NumPeriod
+</XMP>
+</TD></TR></TABLE>
+
+<P>Note that keys are considered to be the same whether shifted or unshifted;
+so on an English keyboard, the apostrophe key is the same as the "Quote" key
+whether the shift key is held down or not.  This is why many shifted
+keystrokes are not listed.  If your keyboard contains keys that are not
+on this list, they cannot be used for key-binding.</P>
+
+<P>You may also prepend modifiers to the key name to define a composite
+keystroke:</P>
+
+<UL>
+<LI><KBD>Shift-</KBD> or <KBD>Shift+</KBD> &nbsp; --- &nbsp; User must hold
+	down either shift key.</LI>
+<LI><KBD>Ctrl-</KBD> or <KBD>Ctrl+</KBD> &nbsp; --- &nbsp; User must hold
+	down either control key.</LI>
+<LI><KBD>Alt-</KBD> or <KBD>Alt+</KBD> &nbsp; --- &nbsp; User must hold
+	down either alt key.</LI>
+</UL>
+
+<P>You should probably not bind plain keys like "<KBD>C</KBD>", or even "<KBD>Shift+C</KBD>",
+because bindings take precedence over all other keystrokes.  This means
+that if you did bind "<KBD>C</KBD>" to do something (like <I>close</I> the program, for example), you would be
+unable to type "<KBD>C:\</KBD>" into the Location bar, because when you press the
+"<KBD>C</KBD>" key, SpaceMonger will perform its action rather than entering it into the
+Location bar.  Thus if you want to bind common keys like "<KBD>C</KBD>", you should use a
+modifier like "<KBD>Alt+</KBD>" or "<KBD>Ctrl+</KBD>" also.</P>
+
+</BLOCKQUOTE>
+
+<!--************************************************************************-->
+
+<NO-SPACEMONGER>
+	</TD><TD>&nbsp;&nbsp;&nbsp;&nbsp;</TD></TR></TABLE>
+
+	<NOBR>[ Prev: <A HREF="custom-4.html">4. Menus</A>
+	| Up: <A HREF="custom.html">Contents</A>
+	| Next: <A HREF="custom-6.html">6. Actions</A>
+	]&nbsp;&nbsp;&nbsp;&nbsp;</NOBR><BR>
+
+	<BR>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 BGCOLOR="#7F7F7F" WIDTH=100%>
+	<TR><TD WIDTH=100% HEIGHT=3><SPACER WIDTH=3 HEIGHT=3 SIZE=3></TD></TR></TABLE>
+	<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=2 WIDTH=100%>
+	<TR><TD BGCOLOR="#BFBFBF" WIDTH=100% ALIGN=CENTER>
+	Copyright &copy; 2006 by <A HREF="http://www.werkema.com/software">Sixty-Five,
+		Inc.</A>  All Rights Reserved.
+	<BR></TD></TR>
+	</TABLE>
+</NO-SPACEMONGER>
+
+</BODY>
+
+</HTML>

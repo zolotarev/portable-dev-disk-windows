@@ -1,0 +1,257 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=Accessibility,GeneralTab,SecurityTab,ContentTab,ConnectionsTab,ProgramsTab,PrivacyTab,AdvancedTab,CertifPers,CertifSite,CertifPub,SecChangeSettings,SecAddSites,PrivacySettings,FormSuggest,FormSuggestPasswords,ConnwizAdminLock,Settings,ResetWebSettings
+languages=english,russian 
+flags=
+
+[english]
+name=Internet Explorer Control Panel Restrictions - Part 1
+info=These tweaks allows you to control access to the Internet Explorer setup and control panel functions (found under Tools -> Internet Options).
+Accessibility_title=Disables all options under Accessibility 
+GeneralTab_title=Remove General tab
+SecurityTab_title=Remove Security tab
+ContentTab_title=Remove Content tab
+ConnectionsTab_title=Remove Connections tab
+ProgramsTab_title=Remove Programs tab
+PrivacyTab_title=Remove Privacy tab
+AdvancedTab_title=Remove Advanced tab
+CertifPers_title=Prevents changing Personal Certificate options
+CertifSite_title=Prevents changing Site Certificate options
+CertifPub_title=Prevents changing Publisher Certificate options
+SecChangeSettings_title=Prevents changing Security Levels for the Internet Zone
+SecAddSites_title=Prevents adding Sites to any zone
+PrivacySettings_title=Prevents changs to privacy settings
+FormSuggest_title=Disable AutoComplete for forms
+FormSuggestPasswords_title=Prevents Prompt me to save password from being displayed
+ConnwizAdminLock_title=Disable the Internet Connection Wizard
+Settings_title=Prevents any changes to Temporary Internet Files
+ResetWebSettings_title=Disable the Reset web Setting button
+
+[english_subjects]
+0=Programs\Internet Explorer
+1=Internet
+2=Security
+3=Restrictions
+
+[russian]
+name=Запреты окна Свойства обозревателя - Часть 1
+info=При выборе пункта меню Свойства обозревателя (Сервис-Свойства обозревателя или Пуск-Настройка-Панель управления-Свойства обозревателя) появляется диалоговое окно, содержащее несколько вкладок. Следующие параметры позволяют настраивать эти вкладки.
+Accessibility_title=Запретить изменение параметров Оформления
+GeneralTab_title=Cкрыть вкладку "Общие"
+SecurityTab_title=Cкрыть вкладку "Безопасность"
+ContentTab_title=Cкрыть вкладку "Содержание"
+ConnectionsTab_title=Cкрыть вкладку "Подключения"
+ProgramsTab_title=Cкрыть вкладку "Программы"
+PrivacyTab_title=Cкрыть вкладку "Конфиденциальность"
+AdvancedTab_title=Cкрыть вкладку "Дополнительно"
+CertifPers_title=Заблокировать только одну кнопку "Сертификаты"
+CertifSite_title=Заблокировать только одну кнопку "Сертификаты2"
+CertifPub_title=Заблокировать только одну кнопку "Издатели"
+SecChangeSettings_title=Заблокировать настроеку уровней безопасности для Зон Интернета
+SecAddSites_title=Запретить добавлять сайты для Безопасности
+PrivacySettings_title=Заблокировать доступ к изменению настроек Параметров безопасности
+FormSuggest_title=Запретить сохранение паролей для Автозаполнения
+FormSuggest_info=Если вы выберите на вкладке Содержание кнопку Автозаполнение, то увидите окно Настройка автозаполнения. Можно отключить возможность автозаполнения для пунктов Имен пользователей и паролей в формах и Запрос на сохранение пароля, блокируя автоматическое заполнение имен пользователей и паролей в формах web-страниц и предотвращая появление диалоговых окон с запросом о сохранении нового введенного пароля. Если эта настройка будет задействована, то названные выше пункты становятся затемненными, показывая тем самым, что заблокированы не только эти функции, но и сама возможность их включения. Установка новой политики для "запрета сохранения паролей для автозаполнения" не приводит к очистке уже занесенной информации в журнале, хранящем имена и соответствующие им пароли.
+FormSuggestPasswords_title=Отключить Запрос на сохранение пароля
+ConnwizAdminLock_title=Запретить Мастер подключения к интернету
+Settings_title=Запретить "Временнные файлы интернета" на вкладке "Общие"
+ResetWebSettings_title=Отключить кнопку "Сброс веб-параметров" на вкладке Программы
+
+[russian_subjects]
+0=Программы\Internet Explorer
+1=Интернет
+2=Безопасность
+3=Запреты
+
+[Accessibility]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Accessibility
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[GeneralTab]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=GeneralTab
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[SecurityTab]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=SecurityTab
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[ContentTab]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=ContentTab
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[ConnectionsTab]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=ConnectionsTab
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[ProgramsTab]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=ProgramsTab
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[PrivacyTab]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=PrivacyTab
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[AdvancedTab]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=AdvancedTab
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[CertifPers]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=CertifPers
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[CertifSite]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=CertifSite
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[CertifPub]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=CertifPub
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[SecChangeSettings]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=SecChangeSettings
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[SecAddSites]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=SecAddSites
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[PrivacySettings]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=PrivacySettings
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[FormSuggest]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=FormSuggest
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[FormSuggestPasswords]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=FormSuggest Passwords
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[ConnwizAdminLock]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Connwiz Admin Lock
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Settings]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Settings
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[ResetWebSettings]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=ResetWebSettings
+Valtype=REG_DWORD
+valtrue=1
+default=0

@@ -1,0 +1,105 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=deskwall,tile,wallstyle,x,y
+flags=
+languages=english,russian 
+
+[execute]
+refreshwindow=icon_names
+
+
+[english]
+name=Desktop Wallpaper
+deskwall_title=Desktop Wallpaper file
+deskwall_info=This file may be a image-file or html-file.
+tile_title=Enable Tile Wallpaper
+tile_info=
+wallstyle_title=Wallpaper Showing style
+wallstyle_items=Center,Tile,Resize
+wallstyle_info=
+x_title=Horizontal offset
+x_info=Unfortunately Windows only gives you the limited options of center or tile for the placement of the desktop wallpaper. With this setting you can move the image anyway on your desktop. The image is offset from the center of your desktop, so you can use positive and negative values.
+y_title=Vertical offset
+y_info=Unfortunately Windows only gives you the limited options of center or tile for the placement of the desktop wallpaper. With this setting you can move the image anyway on your desktop. The image is offset from the center of your desktop, so you can use positive and negative values.
+
+[english_subjects]
+0=System\Desktop
+1=Wallpaper
+
+[russian]
+name=Фоновый рисунок Рабочего стола
+deskwall_title=Файл Фонового рисунка
+deskwall_info=Здесь вы можете указать файл картинку или html-файл.
+tile_title=Разрешить Tile Wallpaper
+tile_info=
+wallstyle_title=Способ вывода фонового рисунка
+wallstyle_items=Выводить картинку в центре Рабочего Стола,Размножить картинку,Увеличить картинку в размер рабочего стола
+wallstyle_info=
+x_title=Горизонтальная координата
+x_info=
+y_title=Вертикальная координата
+y_info=
+restrictions=
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Фоновый рисунок
+
+[deskwall]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=Wallpaper
+dialogbutton=open_picture
+recommended=
+dbllist=tile,wallstyle,x,y
+dblvalue=
+
+[tile]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=TileWallpaper
+valtype=REG_SZ
+ValTrue=1
+valfalse=0
+Default=0
+recommended=0
+
+[wallstyle]
+type=combobox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=WallpaperStyle
+valtype=REG_SZ
+valcase=0,1,2
+Default=2
+recommended=2
+
+[x]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=Wallpaperoriginx
+valtype=reg_sz
+Default=0
+
+[y]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=Wallpaperoriginy
+valtype=reg_sz
+Default=0
+
+
+
+
+
+
+
+
+

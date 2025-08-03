@@ -1,0 +1,16 @@
+[Main]
+Name=Коричневая
+[Form]
+Form=$003f6783
+TopBorderEnd=$003c627d
+TopBorderStart=$00273f53  
+BottomBorderStart=$003c627d
+BottomBorderEnd=$00273f53
+Picture=$00273f53
+Display=$00c1D8e8
+DisplayFont=$00000000
+Menus=$00c1D8e8
+[AllButtons]
+Start=clWhite
+End=$00a8c9e3
+NonActive=$00a8c9e3

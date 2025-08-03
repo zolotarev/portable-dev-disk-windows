@@ -1,0 +1,37 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=98,ME,2000,XP,2003
+objects=savemodewall
+flags=
+languages=english,russian 
+
+[english]
+name=Change the Active Desktop Safe Mode Background
+savemodewall_title=Wallpaper Filename
+savemodewall_info=This setting is used to change the image or web page that is shown when the active desktop is disabled due to a system error.
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\Desktop\Active Desktop
+1=Wallpaper
+
+[russian]
+name=Фоновый рисунок Активного Рабочего Стола в Защищеном режиме (Savemode)
+savemodewall_title=Файл Фонового рисунка
+savemodewall_info=
+restrictions=Требуется перезагрузка компьютера.
+
+[russian_subjects]
+0=Система\Рабочий Стол\Активный Рабочий Стол
+1=Фоновый рисунок
+
+[savemodewall]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Internet Explorer\Desktop\SafeMode\General
+ValName=Wallpaper
+dialogbutton=open_file
+default=%SystemRoot%\Web\SafeMode.htt
+recommended=

@@ -1,0 +1,34 @@
+[main]
+version=1.0
+date=01.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=disautocreating,eblautocreating
+languages=english,russian 
+
+[english]
+name=Automatic creating subfolders in My documents
+disautocreating_title=Disable creating subfolders in folder My documents
+eblautocreating_title=Enable creating subfolders in folder My documents
+
+[english_subjects]
+0=System\File system
+1=Paths
+
+[russian]
+name=Автоматическое создание вложенных папок в "Мои документы"
+info=Windows XP сама создает свои подпапки в папке Мои документы (My Pictures, My Video и др.). При удалении этих папок они создаются заново! Если вам не нравится подобное поведение то воспользуйтесь этими кнопками.
+disautocreating_title=Отключить автосоздание вложенных папок в папке "Мои документы"
+eblautocreating_title=Включить автосоздание вложенных папок в папке "Мои документы"
+
+[russian_subjects]
+0=Система\Файловая система
+1=Пути, каталоги, папки
+
+[disautocreating]
+type=button
+run=regsvr32 /u mydocs.dll
+
+[eblautocreating]
+type=button
+run=regsvr32 mydocs.dll

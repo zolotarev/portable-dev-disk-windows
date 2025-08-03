@@ -1,0 +1,39 @@
+*****************************************************************
+***                  Lines AkelPad plugin v2.4                ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Different operations with text lines.
+
+
+*** Functions ***
+
+Lines::SortStrAsc
+Sorts lines by string ascending.
+
+Lines::SortStrDesc
+Sorts lines by string descending.
+
+Lines::SortIntAsc
+Sorts lines by integer ascending.
+
+Lines::SortIntDesc
+Sorts lines by integer descending.
+
+Lines::FixWrap
+Inserts end-of-line characters in wrap places.
+
+Lines::Reverse
+Reverses line order.
+
+Lines::RemoveDuplicates
+Removes duplicate lines.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

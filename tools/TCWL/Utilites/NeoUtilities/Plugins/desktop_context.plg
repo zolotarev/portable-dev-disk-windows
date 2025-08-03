@@ -1,0 +1,33 @@
+[main]
+version=1.0
+date=18.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,2000,XP,2003
+objects=disnew
+languages=english,russian 
+
+[english]
+name=Desktop context menu
+disnew_title=Disable "New" Context Menu
+disnew_info=When you right-click an empty space in Windows Explorer or on the Desktop, you'll see a sub-menu called 'New' which lets you create a new document in that folder. If you wish to disable this menu, check the box. To re-enable it, uncheck the box. Disabling the New menu requires Windows 98/2000/Me/XP or Windows 95 with the Windows Desktop Update installed.
+
+[english_subjects]
+0=System\Desktop
+
+[russian]
+name=Контекстное меню Рабочего стола
+disnew_title=Спрятать пункт "Создать"
+disnew_info=Когда вы жмете правой кнопкой мыши на пустом месте рабочего стола, вы можете увидеть пункт меню "Создать", который помогает вам создавать новые элементы на рабочем столе. Если вы желаете запретить этот пункт то включите данный параметр.
+
+[russian_subjects]
+0=Система\Рабочий Стол
+
+[disnew]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\Directory\Background\shellex\ContextMenuHandlers\New
+ValName=
+valtype=reg_sz
+valtrue=
+valfalse={D969A300-E7FF-11d0-A93B-00A0C90F2719}
+Default=0

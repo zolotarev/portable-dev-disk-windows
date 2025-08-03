@@ -1,0 +1,65 @@
+[MENU_MAIN]
+File=Файл
+Command=Команда
+
+[MENU_FILE]
+Tools=Инструменты
+Config=Настройки
+History=История
+Restart=Рестарт
+Exit=Выход
+
+[MENU_COMMAND]
+Refresh=Обновить
+Expand=Раскрыть
+Collapse=Свернуть
+Ip_address=IP-адрес
+Shares=Общие ресурсы...
+
+[MENU_HELP]
+Help=Справка...
+Register=Зарегистрировать NetLook...
+About=О программе...
+
+[MENU_POPUP]
+Message=Сообщение...
+
+[MENU_TRAY]
+Hide=Скрыть
+Show=Показать
+Exit=Выход
+
+[MESSAGE_DLG]
+Send=Отправить
+Close=Закрыть
+History=История
+Sound=Звук
+
+[SHARES_DLG]
+Caption=Общие ресурсы
+
+[ABOUT_DLG]
+Caption=О программе
+
+[REGISTER_DLG]
+Caption=Регистрация NetLook
+YourName=Ваше имя:
+Buy=Купить NetLook
+BuyLink=http://www.kurbetsoft.com/ru/netlook.php?f=buy
+Code=Код:
+
+[LIST]
+Network=Сеть
+Unknown=[unknown]
+
+[ERROR]
+Crc=Ошибка CRC
+Network=Ошибка сети
+
+[OTHER]
+HelpFile=russian.chm
+Ok=ОК
+Cancel=Отмена
+Notify=Пробный срок незарегистрированной версии программы истекает через %s дней.
+NumberOfComputers=Количество компьютеров
+NumberOfThreads=Количество потоков

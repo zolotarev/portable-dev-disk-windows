@@ -1,0 +1,39 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=displayversion
+flags=
+languages=english,russian 
+
+[english]
+name=Windows Version on Desktop
+displayversion_title=Show Windows Version on Desktop
+displayversion_info=Early versions of Windows showed their version number on the desktop, this feature was removed in the released version. If you're in an environment where it may be useful to quickly locate the version of Windows then this tweak re-enables that feature.
+restrictions=You may need to restart for the change to take effect.
+
+[english_subjects]
+0=System\Desktop
+1=Information
+
+[russian]
+name=Версия Windows на Рабочем столе
+displayversion_title=Показывать версию Windows на Рабочем столе
+displayversion_info=При включении этого параметра в нижнем правом углу Рабочего стола будет выводиться номер версии и номер сборки Windows. Надпись будет видна если выключен Активный рабочий стол.
+restrictions=Для появления номера версии перезагрузите систему.
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Информация
+
+[displayversion]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=PaintDesktopVersion
+valtype=reg_dword
+valtrue=1
+image=desktop_ver_1.jpg
+Default=0
+recommended=1

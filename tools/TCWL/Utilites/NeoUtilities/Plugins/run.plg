@@ -1,0 +1,41 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=MemCheckBox
+languages=english,russian 
+flags=
+
+[english]
+name=Run Dialog
+MemCheckBox_title=Show Run in Separate Memory Space Option
+MemCheckBox_info=This setting controls whether the "Run in Separate Memory Space" option is shown in the Run box, which allows you to run 16-bit programs in a dedicated Virtual DOS Machine (VDM) process.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\Start Menu
+1=Dialogs
+
+[russian]
+name=Диалог "Выполнить"
+MemCheckBox_title=Добавляет флажок "Запустить в отдельной области памяти"
+MemCheckBox_info=Добавляет флажок "Запустить в отдельной области памяти" в диалоговое окно "Запуск программы", который позволяет выполнить 16-разрядные приложения в отдельных виртуальных DOS-машинах.
+Restrictions=Перезагрузите оболочку или войдите под другим именем в систему для получения эффекта.
+
+[russian_subjects]
+0=Система\Меню "Пуск"
+1=Диалоги
+
+
+[MemCheckBox]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=MemCheckBoxInRunDlg
+valtype=REG_DWORD
+ValTrue=1
+image=run1.jpg
+Default=0
+Recommended=1

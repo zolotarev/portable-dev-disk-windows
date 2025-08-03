@@ -1,0 +1,85 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=diswhs,displaylogo,remote,trust
+languages=english,russian
+
+[english]
+name=Windows Script Host (WSH)
+diswhs_title=Disable Windows Scripting Host
+diswhs_info=
+displaylogo_title=Don't Display copyright message when running a script
+displaylogo_info=Don't show WSH version and Microsoft Copyright at script work in MS-DOS session.
+remote_title=Allow scripts to be run from remote machines (NT/2K/XP)
+trust_title=Windows Scripting Host Security Options
+trust_items=Allow all scripts to be run (default),Display warning if a unsigned script is about to be run,Do not allow unsigned scripts to be run
+trust_info=Since WSH 5.6, a script file can be signed. Because signing requires the author to registry her/his name with a certificate authority, it unlikely that viruses will use signed scripts. However, newly created scripts by Microsoft are signed. So, if you select the third option "good" script from Microsoft are still allowed to be run, while any script file that is not signed are not allowed to run. This gives you a good protection.IMPORTANT! This setting only applies if you have WSH 5.6 or above. WSH 5.6 is included with XP but can be downloaded for other Windows versions from http://www.microsoft.com/scripting/.
+Restrictions=
+
+[english_subjects]
+0=Programs
+1=Scripts
+2=Restrictions
+
+[russian]
+name=Windows Script Host (WSH-скрипты)
+diswhs_title=Отключить работу скриптов WSH
+diswhs_info=Отключает работу скриптов WSH.
+displaylogo_title=Отключить показ версии WSH
+displaylogo_info=Отключает показ версии WSH и копирайт компании Майкрософт при работе скрипта в окне сеанса MS-DOS.
+remote_title=Запретить запуск удаленных скриптов (NT/2K/XP)
+trust_title=Защита от вирусов в WHS скриптах
+trust_items=Разрешить запуск всех скриптов (по у молчанию),Показывать сообщение при запуске неподписанных скриптов,Запретить запуск неподписанных скриптов
+trust_info=Начиная с версии WSH 5.6 файл крипта может быть идентифицирован. В скрипте прописываются (создатель). Это сделанно для защиты от вирусов.
+Restrictions=
+
+[russian_subjects]
+0=Программы
+1=Скрипты
+2=Запреты
+
+[diswhs]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows Script Host\Settings
+ValName=Enabled
+valtype=REG_DWORD
+ValTrue=0
+valfalse=1
+Default=0
+Recommended=0
+
+[displaylogo]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows Script Host\Settings
+ValName=DisplayLogo
+valtype=REG_SZ
+ValTrue=0
+valfalse=1
+Default=0
+Recommended=1
+
+[remote]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows Script Host\Settings
+ValName=Remote
+valtype=REG_DWORD
+ValTrue=0
+valfalse=1
+Default=1
+Recommended=1
+
+[trust]
+Type=combobox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows Script Host\Settings
+ValName=TrustPolicy
+valtype=REG_DWORD
+valcase=0,1,2
+Default=0
+Recommended=1
+titletype=top

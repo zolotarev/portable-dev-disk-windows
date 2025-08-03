@@ -1,0 +1,22 @@
+*****************************************************************
+***               SaveAllAs AkelPad plugin v1.5               ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Saves all opened documents in specified code page and/or
+newline format.
+
+
+*** Functions ***
+
+SaveAllAs::Main
+Main function.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

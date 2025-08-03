@@ -1,0 +1,50 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=unixmouse
+languages=english,russian 
+
+[english]
+name=Active Window Tracking Using Your Mouse Cursor
+unixmouse_title=Enabled Active Window Tracking
+unixmouse_info=This tweak allows you to control the Window focus using the mouse cursor, by making an application active simply by moving your mouse cursor over it.
+Restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=Hardware\Mouse
+
+[russian]
+name=Прослеживание активного окна (X-мышь)
+unixmouse_title=Включить прослеживание активного окна курсором
+unixmouse_info=Этот параметр заставит Вашу мышь управлять активацией окон там, где Вы будете перемещать мышь,  окно становится активным подобно X-окну в Unix.
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Железо\Мышь
+
+[unixmouse]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Microsoft Input Devices\Mouse
+keypathNT=\Control Panel\Mouse
+keypath2000=\Control Panel\Mouse
+keypathXP=\Control Panel\Mouse
+keypath2003=\Control Panel\Mouse
+ValName=Focus
+ValNameNT=ActiveWindowTracking
+ValName2000=ActiveWindowTracking
+ValName2003=ActiveWindowTracking
+ValNameXP=ActiveWindowTracking
+valtype=REG_SZ
+valtypeNT=REG_DWORD
+valtype2000=REG_DWORD
+valtype2003=REG_DWORD
+valtypeXP=REG_DWORD
+valtrue=On
+valtrueNT=1
+valtrue2000=1
+valtrueXP=1
+valtrue2003=1
+Default=0

@@ -1,0 +1,38 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=NoLowDiskSpaceChecks
+Languages=english,russian 
+
+[English]
+name=Disable Low Disk Space Notification
+NoLowDiskSpaceChecks_title=Disable Low Disk Space Notification
+NoLowDiskSpaceChecks_info=This setting controls whether you receive a "Low Disk Space" warning when free disk space reaches less than 200 megabytes.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=System SpeedUp
+
+[Russian]
+name=Cообщение о недостатке свободного места на диске
+NoLowDiskSpaceChecks_title=Отключить сообщение о недостатке свободного места на диске
+NoLowDiskSpaceChecks_info=Не выдавать сообщение о недостатке места на диске. По умолчанию сообщение показывается если на логическом диске осталось менее 200 Мб. Имеет смысл использовать данную опцию на дисках малого размера.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+
+[NoLowDiskSpaceChecks]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoLowDiskSpaceChecks
+valtype=REG_DWORD
+valtrue=1
+Default=0
+recommended=1

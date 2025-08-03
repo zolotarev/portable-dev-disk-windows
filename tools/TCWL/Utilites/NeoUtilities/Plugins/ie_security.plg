@@ -1,0 +1,289 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=AlwaysPromptWhenDownload,NoBrowserBars,NoBrowserClose,NoBrowserContextMenu,NoBrowserOptions,NoBrowserSaveAs,NoFavorites,NoFileNew,NoExpNew,NoFileOpen,NoFindFiles,NoNavButtons,NoOpeninNewWnd,NoPrinting,NoSelectDownloadDir,Nosavecomplete,NoTheaterMode,NoViewSource,RestGoMenu,disimport
+languages=english,russian 
+flags=
+
+[english]
+name=Internet Explorer Restrictions
+info=These settings and restrictions allow you to selectively control a range of features available in Microsoft Internet Explorer 5 and 6.
+AlwaysPromptWhenDownload_title=Always prompt user when downloading files
+NoBrowserBars_title=Disable changes to browsers bars
+NoBrowserClose_title=Disable the option of closing Internet Explorer
+NoBrowserContextMenu_title=Disable right-click context menu
+NoBrowserOptions_title=Disable the Tools > Internet Options menu
+NoBrowserSaveAs_title=Disable the ability to Save As
+NoFavorites_title=Disable the Favorites
+NoFileNew_title=Disable the File > New command
+NoExpNew_title=Disable Expanding Internet Explorer New Menu
+NoExpNew_info=Usually when you click on the New menu in Internet Explorer it is expanded to include options like New Window, Message, Post and Internet Call. Using this tweak will stop the menu expanding and therefore only display the "New Window" option.
+NoFileOpen_title=Disable the File > Open command
+NoFindFiles_title=Disable the Find Files command
+NoNavButtons_title=Disables the Forward and Back navigation buttons
+NoOpeninNewWnd_title=Disable Open in New Window option
+NoPrinting_title=Remove Print and Print Preview from the File menu
+NoSelectDownloadDir_title=Disable the option of selecting a download directory
+Nosavecomplete_title=Disable Save As Web Page Complete
+Nosavecomplete_info=This restriction disables the ability to save complete web pages including images, scripts, linked files and other elements in Internet Explorer. Note: This option is only available in Internet Explorer 5.01 or greater.
+NoTheaterMode_title=Disable the Full Screen view option
+NoViewSource_title=Disable the ability to view the page source HTML
+RestGoMenu_title=Remove Mail and News menu item
+disimport_title=Restrict Import and Export of Internet Explorer Settings
+disimport_info=This restriction can be used to disable the import and export of Internet Explorer cookies and favorites. When users utilize the "Import and Export" wizard on the File menu they will be shown a message when clicking "Finish".
+
+[english_subjects]
+0=Programs\Internet Explorer
+1=Internet
+2=Security
+3=Restrictions
+
+[russian]
+name=Запреты Internet Explorer
+info=Запреты для Internet Explorer 5-6 версий
+AlwaysPromptWhenDownload_title=Всегда выводить подтверждение при скачивании
+NoBrowserBars_title=Запретить изменение Панелей кнопок
+NoBrowserClose_title=Запретить закрытие броузера
+NoBrowserClose_info=Если вы хотите, чтобы пользователь не мог закрыть страничку (через Файл-Закрыть, Alt-F4, системное меню или нажимая крестик в верхнем углу), то включите данный параметр.
+NoBrowserContextMenu_title=Запретить контекстное меню в окне броузера
+NoBrowserContextMenu_info=Используйте этот параметр, чтобы запретить вызов контекстного меню правой кнопкой мыши.
+NoBrowserOptions_title=Запретить изменение настроек броузера
+NoBrowserOptions_info=Используйте данный параметр, чтобы запретить доступ к свойствам Internet Explorer (Сервис-Свойства обозревателя).
+NoBrowserSaveAs_title=Запретить команду Файл->Сохранить как...
+NoBrowserSaveAs_info=Для удаления пункта Сохранить как ... из меню Файл используйте данный параметр.
+NoFavorites_title=Запретить Избранное
+NoFavorites_info=Чтобы удалить пункт меню Избранное в Internet Explorer, включите этот параметр. Кнопка Избранное также будет недоступна на панели инструментов.
+NoFileNew_title=Запретить команду Файл->Создать новый файл
+NoFileNew_info=При выборе Файл-Создать-Окно (или Ctrl-N) создается новое окно. Для запрета такой возможности используйте этот параметр.
+NoExpNew_title=Запретить расширенное меню для пункта Создать
+NoExpNew_info=При выборе Файл-Создать-Окно появляется расширенное меню, включающее в себя команды Сообщение, Объявление, Контакт, Вызов через Интернет. Чтобы убрать это расширенное меню, используйте этот параметр.
+NoFileOpen_title=Запретить команду Файл->Открыть
+NoFileOpen_info=Если вы хотите, чтобы пользователь не мог открыть страничку (через Файл-Открыть, Ctrl-O, или Ctrl-L), то включите данный параметр.
+NoFindFiles_title=Запретить команду Файл->Найти файл
+NoNavButtons_title=Запретить кнопки навигации "Назад" и "Вперед"
+NoOpeninNewWnd_title=Запретить команду "Открыть в новом окне"
+NoOpeninNewWnd_info=Для блокировки возможности открытия страницы в новом окне, когда вы нажимаете правой кнопкой на ссылке и выбераете пункт Открыть в новом окне используйте этот параметр.
+NoPrinting_title=Удалить пункты "Печать" и "Предварительный просмотр" из меню Файл
+NoSelectDownloadDir_title=Запретить возможность загружать файлы из интернета
+NoSelectDownloadDir_info=Чтобы запретить пользователю загружать файлы из интернета, включите этот параметр. Теперь при попытке нажать кнопку Сохранить в диалоговом окне загрузки файлов будет выводится соответствующее предупреждение.
+Nosavecomplete_title=Запретить сохранение страницы вместе с картинками и скриптами
+Nosavecomplete_info=По умолчанию Internet Explorer позволяет сохранять страничку полностью - с картинками, скриптами, файлами. Чтобы запретить такую возможность, используйте этот параметр. Теперь можно будет сохранять страницу только как Веб-страница, только HTML или Текстовый файл. Данный параметр действует только в Internet Explorer 5.01 и выше.
+NoTheaterMode_title=Запретить полноэкранный режим
+NoTheaterMode_info=При выборе Вид-Во весь экран (или F11) Internet Explorer переходит в так называемый режим киоска (полноэкранный режим). Для запрета такой возможности используйте этот параметр.
+NoViewSource_title=Запретить команду "Смотреть код HTML"
+NoViewSource_info=Для блокировки пункта меню Просмотр HTML-кода используйте параметр.
+RestGoMenu_title=Удалить пункты "Почта" и "Новости"
+RestGoMenu_info=Используйте этот параметр для блокировки пункта Почта и новости.
+disimport_title=Запретить Импорт и Экспорт настроек IE
+disimport_info=Если вы хотите запретить пользователю воспользоваться пунктом Импорт и экспорт, то воспользуйтесь этим параметром. В этом случае, при попытке нажать на кнопку Готово, будет выводится соотвествующее предупреждение.
+
+[russian_subjects]
+0=Программы\Internet Explorer
+1=Интернет
+2=Безопасность
+3=Запреты
+
+[AlwaysPromptWhenDownload]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=AlwaysPromptWhenDownload
+Valtype=REG_DWORD
+valtrue=1
+valfalse=0
+default=1
+Recommended=0
+
+[NoBrowserBars]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoBrowserBars
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoBrowserClose]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoBrowserClose
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoBrowserContextMenu]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoBrowserContextMenu
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoBrowserOptions]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoBrowserOptions
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoBrowserSaveAs]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoBrowserSaveAs
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoFavorites]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoFavorites
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoFileNew]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoFileNew
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoFileOpen]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoFileOpe
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoFindFiles]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoFindFiles
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoNavButtons]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoNavButtons
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoOpeninNewWnd]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoOpeninNewWnd
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoPrinting]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoPrinting
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoSelectDownloadDir]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoSelectDownloadDir
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoTheaterMode]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoTheaterMode
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoViewSource]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=NoViewSource
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[RestGoMenu]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Restrictions
+ValName=RestGoMenu
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[NoExpNew]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoExpandedNewMenu
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[disimport]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+.rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer
+.\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=DisableImportExportFavorites
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Nosavecomplete]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Infodelivery\Restrictions
+ValName=NoBrowserSaveWebComplete
+Valtype=REG_DWORD
+valtrue=1
+default=0

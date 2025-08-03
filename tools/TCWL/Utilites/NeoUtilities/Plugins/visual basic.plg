@@ -1,0 +1,34 @@
+[main]
+version=1.0
+date=31.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=autoviewcode
+languages=english,russian 
+
+[english] 
+name=Visual Basic 6.0
+autoviewcode_title=Automaximize window Code and Object
+autoviewcode_info=By default windows Code and Object shown minimized, but you can change this state by maximized.
+
+[english_subjects]
+0=Programs
+
+[russian]
+name=Visual Basic 6.0
+autoviewcode_title=јвтоматически раскрывать окна Code и Object
+autoviewcode_info=¬ Visual Basic 6.0 в отличие от п€той версии окна Code и Object по€вл€ютс€ в нормальном, не в раскрытом виде. » приходитс€ при каждом запуске VB6 раскрывать эти окна. ћожно заставить автоматически раскрывать эти окна при каждом запуске.
+
+[russian_subjects]
+0=ѕрограммы
+
+[autoviewcode]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Visual Basic\6.0
+ValName=MDIMaximized
+ValType=reg_SZ
+valtrue=1
+valfalse=0
+default=0
+Recommended=1

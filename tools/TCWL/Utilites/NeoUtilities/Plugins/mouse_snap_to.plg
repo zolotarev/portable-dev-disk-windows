@@ -1,0 +1,36 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=snaptobutton
+languages=english,russian 
+
+[english]
+name=Control the Mouse "Snap To" Feature
+snaptobutton_title=Mouse pointer to snap-to the default button
+snaptobutton_info=When enabled, this setting causes the mouse pointer to snap-to the default button of the active application window.
+Restrictions=Restart Windows for the change to take effect.
+
+[english_subjects]
+0=Hardware\Mouse
+1=Dialogs
+
+[russian]
+name=Автоматическое перемещение курсора мыши
+snaptobutton_title=Включить автомат. перемещение курсора мыши на активную кнопку
+snaptobutton_info=При включении этого параметра курсор мыши будет автоматически перемещаться  на активную по умолчанию кнопку (default button) любого всплывающего диалогового окна.
+Restrictions=Перезагрузите Windows для получения эффекта.
+
+[russian_subjects]
+0=Железо\Мышь
+1=Диалоги
+
+[snaptobutton]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Mouse
+ValName=SnapToDefaultButton
+valtype=REG_SZ
+valtrue=1
+Default=0

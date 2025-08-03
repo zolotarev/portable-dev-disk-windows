@@ -1,0 +1,257 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=Advanced,Autoconfig,Cache,CalendarContact,Certificates,Check_If_Default,Colors,ConnectionSettings,ConnectionWizard,Fonts,History,HomePage,Languages,Links,Messaging,Profiles,Proxy,Ratings,Wallet
+languages=english,russian 
+flags=
+
+[english]
+name=Internet Explorer Control Panel Restrictions - Part 2
+info=These tweaks allows you to control access to the Internet Explorer setup and control panel functions (found under Tools -> Internet Options).
+Advanced_title=Prevent changes to advanced settings
+Autoconfig_title=Prevent changes to Automatic Configuration
+Cache_title=Prevent changes to temporary file settings
+CalendarContact_title=Prevent changes to calender and contacts
+Certificates_title=Prevent changes to security certificates
+Check_If_Default_title=Prevent changes to default browser check
+Colors_title=Prevent Color changes
+ConnectionSettings_title=Prevent changes to connection settings
+ConnectionWizard_title=Disable the Connection Wizard
+Fonts_title=Disable font changes
+History_title=Disable changes to History settings
+HomePage_title=Disable changes to Home Page settings
+Languages_title=Disable Language changes
+Links_title=Disable Links changes
+Messaging_title=Disable Messaging changes
+Profiles_title=Disable changes to Profiles
+Proxy_title=Disable changes to Proxy settings
+Ratings_title=Disable Ratings changes
+Wallet_title=Disable changes to Wallet settings
+
+[english_subjects]
+0=Programs\Internet Explorer
+1=Internet
+2=Security
+3=Restrictions
+
+[russian]
+name=Запреты окна Свойства обозревателя - Часть 2
+info=При выборе пункта меню Свойства обозревателя (Сервис-Свойства обозревателя или Пуск-Настройка-Панель управления-Свойства обозревателя) появляется диалоговое окно, содержащее несколько вкладок. Следующие параметры позволяют настраивать эти вкладки.
+Advanced_title=Запретить редактирование вкладки "Дополнительно"
+Autoconfig_title=Заблокировать автоматическую настройку соединения
+Cache_title=Блокировать кнопку "Переместить"
+CalendarContact_title=Отключить "Календарь" и "Адресная кника" на вкладке Программы
+Certificates_title=Блокировать кнопки "Сертификаты" и "Издатели" на вкладке Содержание
+Check_If_Default_title=Запретить правку опции проверки броузера по умолчанию
+Check_If_Default_info=Блокирует доступ к изменению параметров Проверять, является ли Internet Explorer используемым по умолчанию обозревателем.
+Colors_title=Запретить настройку Цветов
+ConnectionSettings_title=Заблокировать доступ к изменению параметров Подключения
+ConnectionWizard_title=Запретить Мастер подключения
+Fonts_title=Запретить настройку Шрифтов
+History_title=Запретить настройку Журнала
+HomePage_title=Запретить редактирование домашней страницы
+Languages_title=Запретить настройку Языков
+Links_title=Запретить настройку Ссылок
+Messaging_title=Отключить Электронная почта, Группы новостей и Связь по Интернету
+Profiles_title=Запретить редактирования Личных Сведений
+Proxy_title=Запретить изменение настроек Прокси-сервера
+Ratings_title=Заблокировать доступ к кнопкам "Ограничения доступа"
+Wallet_title=Запретить редактирование Wallet
+
+[russian_subjects]
+0=Программы\Internet Explorer
+1=Интернет
+2=Безопасность
+3=Запреты
+
+[Advanced]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Advanced
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Autoconfig]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Autoconfig
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Cache]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Cache
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[CalendarContact]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=CalendarContact
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Certificates]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Certificates
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Check_If_Default]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Check_If_Default
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Colors]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Colors
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[ConnectionSettings]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Connection Settings
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[ConnectionWizard]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Connection Wizard
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Fonts]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Fonts
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[History]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=History
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[HomePage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=HomePage
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Languages]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Languages
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Links]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Links
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Messaging]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Messaging
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Profiles]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Profiles
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Proxy]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Proxy
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Ratings]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Ratings
+Valtype=REG_DWORD
+valtrue=1
+default=0
+
+[Wallet]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Policies\Microsoft\Internet Explorer\Control Panel
+ValName=Wallet
+Valtype=REG_DWORD
+valtrue=1
+default=0

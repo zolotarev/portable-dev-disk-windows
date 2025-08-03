@@ -1,0 +1,102 @@
+[main]
+version=1.0
+date=09.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=hideadm,hideshedule,hideprinters,hidescaners,hidestart,hidestart2,hidenet,hidefonts,hidefolder
+Languages=english,russian 
+
+[english]
+name=Hiding icons in Control Panel
+hideadm_title=Hide Administrative Tools in Control Panel
+hideshedule_title=Hide Scheduled Tasks in Control Panel
+hideprinters_title=Hide Printers in Control Panel
+hidescaners_title=Hide Scanners and Cameras in Control Panel
+hidestart_title=Hide Start Menu Folder in Control Panel
+hidestart2_title=Hide Taskbar and Start Menu in Control Panel
+hidenet_title=Hide Network Connections in Control Panel
+hidefonts_title=Hide Fonts in Control Panel
+hidefolder_title=Hide Folder options in Control Panel
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+
+[Russian]
+name=Скрытие иконок в Панель Управления
+hideadm_title=Скрыть апплет Административные утилиты в Панель Управления
+hideshedule_title=Скрыть апплет Назначенные задания в Панель Управления
+hideprinters_title=Скрыть апплет Принтеры и факсы в Панель Управления
+hidescaners_title=Скрыть апплет Сканеры и камеры в Панель Управления
+hidestart_title=Скрыть апплет Папка меню "Пуск" в Панель Управления
+hidestart2_title=Скрыть апплет Панель задач и меню "Пуск" в Панель Управления
+hidenet_title=Скрыть апплет Сетевые подключения в Панель Управления
+hidefonts_title=Скрыть апплет Шрифты в Панель Управления
+hidefolder_title=Скрыть апплет Свойства папки в Панель Управления
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+
+[hideadm]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524153}
+delete_key=1
+Default=0
+
+[hideshedule]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}
+delete_key=1
+Default=0
+
+[hideprinters]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{2227A280-3AEA-1069-A2DE-08002B30309D}
+delete_key=1
+Default=0
+
+[hidescaners]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{E211B736-43FD-11D1-9EFB-0000F8757FCD}
+delete_key=1
+Default=0
+
+[hidestart]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{48e7caab-b918-4e58-a94d-505519c795dc}
+delete_key=1
+Default=0
+
+[hidestart2]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{0DF44EAA-FF21-4412-828E-260A8728E7F1}
+delete_key=1
+Default=0
+
+[hidenet]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{7007ACC7-3202-11D1-AAD2-00805FC1270E}
+delete_key=1
+Default=0
+
+[hidefonts]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524152}
+delete_key=1
+Default=0
+
+[hidefolder]
+Type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ControlPanel\NameSpace\{6DFD7C5C-2451-11d3-A299-00C04F8EF6AF}
+delete_key=1
+Default=0

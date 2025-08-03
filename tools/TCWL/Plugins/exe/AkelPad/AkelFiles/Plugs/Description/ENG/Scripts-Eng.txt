@@ -1,0 +1,193 @@
+*****************************************************************
+***                 Scripts AkelPad plugin v3.5               ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Scripts plugin is based on the Windows Scripting Host (WSH) engine,
+so you can use various Windows Component Object Model (COM)
+objects. For example, you can perform regular expression searches
+using the RegExp object, manipulate files using the FileSystemObject
+object, create a short-cut, manipulate the Windows Registry using
+the WshShell object, or work with networking functions using the
+WshNetwork object. Additionally, you can create and execute a
+script that utilizes an external application that supports Automation
+(such as Word and Excel). Plugin code is based on Jeff Glatt's "COM in C".
+
+
+*** Included scripts ***
+
+SearchReplace.js      -search/replace using regular expressions.
+SpellCheck.js         -spell check using Microsoft Word.
+LinesFilter.js        -filter lines using regular expressions.
+Calculator.js         -text calculator.
+InsertDate.js         -insert time and date in specified format.
+InsertFile.js         -insert contents of a file.
+RenameFile.js         -rename current editing file.
+KeybLayoutEngRus.js   -convert keyboard layout En->Ru.
+KeybLayoutRusEng.js   -convert keyboard layout Ru->En.
+KeybTranslitEngRus.js -transliteration Latin->Cyrillic.
+KeybTranslitRusEng.js -transliteration Cyrillic->Latin.
+Test.js               -test script on JScript.
+Test.vbs              -test script on VBScript.
+
+
+*** Functions ***
+
+Scripts::Main
+Main dialog.
+
+
+*** Installation ***
+
+1. Copy "Plugs\*.*" to "{AkelPad}\AkelFiles\Plugs".
+2. Run "{AkelPad}\AkelFiles\Plugs\Scripts-register.bat"
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher
+
+
+*** Methods ***
+
+AkelPad.GetMainWnd
+Get main window handle.
+
+AkelPad.GetAkelDir
+Get AkelPad directory.
+
+AkelPad.GetInstanceDll
+Get DLL instance handle.
+
+AkelPad.IsOldWindows
+Is non-Unicode Windows.
+
+AkelPad.IsOldRichEdit
+Is riched20.dll lower then 5.30 (v3.0).
+
+AkelPad.IsOldComctl32
+Is comctl32.dll lower then 4.71.
+
+AkelPad.IsAkelEdit
+Is AkelEdit control used.
+
+AkelPad.IsMDI
+Is AkelPad in MDI mode.
+
+AkelPad.GetEditWnd
+Get edit window handle.
+
+AkelPad.GetEditFile
+Get file name.
+
+AkelPad.GetEditCodePage
+Get file code page.
+
+AkelPad.GetEditBOM
+Get file BOM.
+
+AkelPad.GetEditNewLine
+Get file new line format.
+
+AkelPad.GetEditModified
+Get file modified flag.
+
+AkelPad.GetEditReadOnly
+Get edit control's read only mode.
+
+AkelPad.SendMessage
+Send message.
+
+AkelPad.MessageBox
+Show message.
+
+AkelPad.GetSelStart
+Get selection first char index.
+
+AkelPad.GetSelEnd
+Get selection last char index.
+
+AkelPad.SetSel
+Set selection.
+
+AkelPad.GetSelText
+Get selected text.
+
+AkelPad.ReplaceSel
+Replace selection.
+
+AkelPad.TextFind
+Find text.
+
+AkelPad.TextReplace
+Find and replace text.
+
+AkelPad.GetClipboardText
+Get clipboard text.
+
+AkelPad.SetClipboardText
+Set clipboard text.
+
+AkelPad.Call
+Call AkelPad plugin.
+
+AkelPad.IsPluginRunning
+Is AkelPad plugin running.
+
+AkelPad.OpenFile
+Open file.
+
+AkelPad.ReadFile
+Read contents of a file.
+
+AkelPad.SaveFile
+Save file.
+
+AkelPad.SystemFunction
+Create system function object.
+
+AkelPad.MemAlloc
+Allocate memory.
+
+AkelPad.MemCopy
+Copy memory.
+
+AkelPad.MemRead
+Read memory.
+
+AkelPad.MemFree
+Free memory.
+
+AkelPad.WindowRegisterClass
+Register window class.
+
+AkelPad.WindowUnregisterClass
+Unregister window class.
+
+AkelPad.WindowGetMessage
+Process thread messages (message loop).
+
+AkelPad.InputBox
+Input dialog box.
+
+AkelPad.CreateMutex
+Create mutex object. If it already exists, wait until object release.
+
+AkelPad.OpenMutex
+Open mutex object.
+
+AkelPad.ReleaseMutex
+Release mutex object.
+
+AkelPad.SystemFunction.AddParameter
+Add function parameter.
+
+AkelPad.SystemFunction.Call
+Call system function.
+
+AkelPad.SystemFunction.GetLastError
+Get call function last error.

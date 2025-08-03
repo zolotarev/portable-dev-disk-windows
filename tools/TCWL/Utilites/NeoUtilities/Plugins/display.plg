@@ -1,0 +1,144 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=iconsize,IconColor,isshotcut1,isshotcut2,isshotcut3,arrowtype,shotcutto,titlewrap
+flags=
+languages=english,russian 
+
+[english]
+name=Icons on desktop
+iconsize_title=Size of Desktop Icons (pixels)
+iconsize_info=Are your icons too small? Or too big? This setting will let you resize them to suit your desktop preference.
+iconcolor_items=16 colors,256 colors,High Color (16 mln.),True Color (24 mln.),True Color (32 mln.)
+iconcolor_title=Icon color number
+iconcolor_info=If you like a bit more color and detail in your icons, then this setting allows you to enable hi-color mode. Show your Windows icons in all their high resolution glory. Change the value to equal the color depth supported by your video card (e.g. '16' for 16-bit graphics cards or '24' for 24-bit graphics cards).
+isshotcut1_title=Show shotcut lnk-files with the arrow
+isshotcut1_info=Would you prefer to display your shortcuts without the arrow in the bottom left hand corner? This tip will show you how to change the arrow icon or remove it completely. This tweak effectively changes the properties of shortcuts so they are no longer considered to be shortcuts by Windows, this may have some slight side effects, such as hot keys not working as before.
+isshotcut2_title=Show shotcut pif-files with the arrow
+isshotcut2_info=Would you prefer to display your shortcuts without the arrow in the bottom left hand corner? This tip will show you how to change the arrow icon or remove it completely. This tweak effectively changes the properties of shortcuts so they are no longer considered to be shortcuts by Windows, this may have some slight side effects, such as hot keys not working as before.
+isshotcut3_title=Show shotcut url-files with the arrow
+isshotcut3_info=Would you prefer to display your shortcuts without the arrow in the bottom left hand corner? This tip will show you how to change the arrow icon or remove it completely. This tweak effectively changes the properties of shortcuts so they are no longer considered to be shortcuts by Windows, this may have some slight side effects, such as hot keys not working as before.
+arrowtype_title=Icon the shortcut arrow
+arrowtype_info=including path, for the icon you want to use for the shortcut arrow. By setting this to a blank icon it has a similar effect to the removal method above, without the side effects.
+shotcutto_title=Remove the 'Shortcut to...' Prefix on Shortcuts
+shotcutto_info=Don't like having 'Shortcut to...' appended to every Shortcut? You're not alone. With this tip you can stop Windows for adding this text when creating links. Restart Windows before creating any new shortcuts.
+titlewrap_title=Wrap Icon Titles
+titlewrap_info=This setting controls whether the icon titles should be word wrapped over multiple lines or shown in one longer line.
+Restrictions=
+
+[english_subjects]
+0=System\Desktop
+1=Icons
+
+[russian]
+name=Иконки на рабочем столе
+iconsize_title=Размер иконок на рабочем столе (в пикселах)
+iconsize_info=Стандартными методами Windows размер иконок можно изменить только в определенных пределах. Этот параметр позволяет установить размер иконок на Рабочем столе такой какой вы захотите. Попробуйте установить значения 0 и больше 300 увидите результат :).
+iconcolor_items=16 Цветов,256 Цветов,High Color (16 млн.),True Color (24 млн.),True Color (32 млн.)
+iconcolor_title=Кол-во цветов иконок
+iconcolor_info=Этот параметр дает Вам возможность отображать значки в полноцветном режиме, без установки пакета Plus.
+isshotcut1_title=Показывать стрелки на lnk файлах
+isshotcut1_info=При создании ярлыка для папки, файла, диска и т.д., то в нижнем левом углу значка для этого элемента будет изображена стрелочка. Чтобы удалить эти стрелочки с lnk-файлов отключите данный параметр.
+isshotcut2_title=Показывать стрелки на pif файлах
+isshotcut2_info=При создании ярлыка для папки, файла, диска и т.д., то в нижнем левом углу значка для этого элемента будет изображена стрелочка. Чтобы удалить эти стрелочки с PIF-файлов отключите данный параметр.
+isshotcut3_title=Показывать стрелки на url файлах
+isshotcut3_info=При создании ярлыка для папки, файла, диска и т.д., то в нижнем левом углу значка для этого элемента будет изображена стрелочка. Чтобы удалить эти стрелочки с url-файлов отключите данный параметр.
+arrowtype_title=Путь к иконке значка стрелки
+arrowtype_info=Здесь вы можете указать путь к иконке которая будет использоваться для отображения в нижнем левом углу иконок на Рабочем столе. Пример пути: c:\windows\system\shell32.dll,21
+shotcutto_title=Не показывать "Ярлык для..." при создании новой иконки.
+shotcutto_info=Чтобы предотвратить добавление слова "Ярлык для" для создаваемых вами ярлыков на Рабочем столе, включите данный параметр. Перезагрузите Windows для вступления изменений в силу.
+titlewrap_title=Переносить слова в имени иконок
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Иконки
+
+[execute]
+refreshwindow=icon_size
+
+[iconsize]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop\WindowMetrics
+valtype=reg_sz
+ValName=Shell Icon Size
+recommended=32
+Default=32
+
+[IconColor]
+Type=Combobox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop\WindowMetrics
+ValName=Shell Icon BPP
+valtype=REG_SZ
+valcase=4,8,16,24,32 
+recommended=2
+Default=1
+
+[isshotcut1]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\lnkfile
+valtype=reg_sz
+ValName=IsShortcut
+valtrue=
+default=1
+recommended=0
+readtype=valueexists
+
+[isshotcut2]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\piffile
+valtype=reg_sz
+ValName=IsShortcut
+valtrue=
+default=1
+recommended=0
+readtype=valueexists
+
+[isshotcut3]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\InternetShortcut
+valtype=reg_sz
+ValName=IsShortcut
+valtrue=
+default=1
+recommended=0
+readtype=valueexists
+
+[arrowtype]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Shell Icons
+valtype=reg_sz
+ValName=29
+dialogbutton=open_ico
+Default=shell32.dll,29
+
+[shotcutto]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+valtype=reg_binary
+ValName=link
+binsize=4
+ValTrue=0
+Valfalse=30
+default=0
+recommended=1
+
+[titlewrap]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop\WindowMetrics
+valtype=reg_sz
+ValName=IconTitleWrap
+recommended=1
+ValTrue=1
+Default=0
+recommended=1

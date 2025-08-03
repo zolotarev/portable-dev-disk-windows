@@ -1,0 +1,77 @@
+[main]
+version=2.2
+date=29.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=LiveScrolling97,LiveScrolling2000,LiveScrollingXP,LiveScrolling2003
+languages=english,russian 
+flags=
+
+[english] 
+name=Microsoft Word
+LiveScrolling97_title=Enable Live Scrolling in Microsoft Word 97
+LiveScrolling97_info=Normally when you move through a Word document using the scroll bar the page doesn't update until you release the mouse button. With this tweak the document location is updated as you move.
+LiveScrolling2000_title=Enable Live Scrolling in Microsoft Word 2000
+LiveScrollingXP_title=Enable Live Scrolling in Microsoft Word XP
+LiveScrolling2003_title=Enable Live Scrolling in Microsoft Word 2003
+Restrictions=Restart Word.
+
+[english_subjects]
+0=Programs\Microsoft Windows Office
+1=Microsoft Office
+
+[russian]
+name=Microsoft Word
+LiveScrolling97_title=Разрешить плавную прокрутку в Word 97
+LiveScrolling97_info=По умолчанию в Word 97, когда вы начинаете двигать полосу скроллинга документ не обновляется до тех пор пока вы не отожмете кнопку мыши. С помощью этого параметра можно достигнуть мгновенной прорисовки документа при осуществлении скроллинга.
+LiveScrolling2000_title=Разрешить плавную прокрутку в Word 2000
+LiveScrollingXP_title=Разрешить плавную прокрутку в Word XP
+LiveScrolling2003_title=Разрешить плавную прокрутку в Word 2003
+Restrictions=Перезапустите Word.
+
+[russian_subjects]
+0=Программы\Microsoft Windows Office
+1=Microsoft Office
+
+[LiveScrolling97]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Office\8.0\Word\Options
+ValName=LiveScrolling
+ValType=Reg_sz
+valtrue=1
+default=0
+recommended=1
+
+[LiveScrolling2000]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Office\9.0\Word\Options
+ValName=LiveScrolling
+ValType=Reg_sz
+valtrue=1
+valfalse=0
+default=0
+recommended=1
+
+[LiveScrollingXP]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Office\10.0\Word\Options
+ValName=NoLiveScrolling
+ValType=Reg_dword
+valtrue=0
+valfalse=1
+default=0
+recommended=1
+
+[LiveScrolling2003]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Office\11.0\Word\Options
+ValName=NoLiveScrolling
+ValType=Reg_dword
+valtrue=0
+valfalse=1
+default=0
+recommended=1

@@ -1,0 +1,52 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ CraftWarrior hs vs. Kostenjuk K. V.
+support=NT,2000,XP,2003
+objects=ntfs83,lastaccess
+Languages=english,russian 
+
+[English]
+name=Optimize work from NTFS
+ntfs83_title=Disable 8.3 name creation
+ntfs83_info=This setting controls whether MS-DOS compatible 8.3 file names should be generated on NTFS partitions. Disabling this feature can increase the performance on high usage partitions that have large amount of files with long filenames. Note: Some 16 bit installation programs may have problems with this option enabled, you can either re-enabled 8.3 creation during the install or use directory names in the non LFN format i.e. "c:\progra~1\applic~1".
+lastaccess_title=Disabled LastAccess time stamp
+lastaccess_info=When Windows NT accesses a directory on an NTFS volume, it updates the LastAccess time stamp on each directory it detects. Therefore, if there are a large number of directories, this can affect performance.
+Restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=System SpeedUp
+
+[Russian]
+name=Ускорение работы файловой системы NTFS
+ntfs83_title=Отключить создание имен файлов в формате 8.3
+ntfs83_info=Этот параметр останавливает работу части NTFS, отвечающей за создание совместимых с МС-ДОС имен файлов в формате 8.3 . Отключение этого свойства может увеличить эффективность работы в разделах NTFS, с большим количеством файлов имеющих длинные имена. Предупреждение: Некоторые 16 разрядные инсталляционные программы могут иметь проблемы при включении этого параметра, Вы можете или заново включить создание 8.3 имен файлов в течение установки, или использовать имена каталогов не в формате LFN, то есть "c:\progra~1\applic~1".
+lastaccess_title=Отключить марку времени последнего доступа
+lastaccess_info=Когда Windows NT создает список каталогов (Проводник, команда DIR, и т.д.) в разделе NTFS, она модифицирует марку времени последнего доступа на каждом обнаруженном каталоге. Если каталогов очень много, это может повлиять на эффективность. Включив данный параметр вы можете немного ускорить работу системы c разделами NTFS. Данная опция работает только с дисками с файловой системой NTFS. На работу FAT32 никак не влияет. Чтобы узнать файловую систему диска, щелкните правой кнопкой на имени диска в Моем компьютере и выберите пункт меню свойства.
+ 
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+
+[ntfs83]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\FileSystem
+ValName=NtfsDisable8dot3NameCreation
+valtype=REG_DWORD
+valtrue=1
+Default=0
+recommended=1
+
+[lastaccess]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\FileSystem
+ValName=NtfsDisableLastAccessUpdate
+valtype=REG_DWORD
+valtrue=1
+Default=0
+recommended=1

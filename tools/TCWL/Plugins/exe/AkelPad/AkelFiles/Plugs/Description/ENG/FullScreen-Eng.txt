@@ -1,0 +1,21 @@
+*****************************************************************
+***               FullScreen AkelPad plugin v1.9              ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Full screen mode.
+
+
+*** Functions ***
+
+FullScreen::Main
+Main function for start and stop plugin.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

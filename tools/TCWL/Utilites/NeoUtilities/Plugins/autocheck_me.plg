@@ -1,0 +1,41 @@
+[main]
+version=1.0
+date=28.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=ME
+objects=disautocheck
+Languages=english,russian 
+
+[English]
+name=Disable scandisk autofix errors
+disautocheck_title=Disable scandisk autofix errors
+disautocheck_info=
+Restrictions=Restart Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=Errors
+2=Troubleshooting
+
+[Russian]
+name=Автоматическое исправление ошибок scandisk
+disautocheck_title=Отключить автоматическое исправление ошибок
+disautocheck_info=При неправильном выключении компьютера при последующей загрузке Windows ME запускается ScanDisk, но в нем установлен флажок "Автоматически исправлять ошибки", причем флажок этот затемнен, и снять его невозможно. В результате приходится вообще отключать эту проверку, иначе высок риск неверных изменений таблицы FAT - пользователь не может контролировать процесс исправления каждой ошибки!
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Ошибки
+2=Решение проблем
+
+[disautocheck]
+type=checkbox
+rootkey=HKEY_USERS
+keypath=\.DEFAULT\SOFTWARE\Microsoft\Windows\CurrentVersion\Applets\Check Drive
+ValName=AutoChk
+valtype=REG_BINARY
+valtrue=2
+valfalse=0
+binsize=4
+Default=0
+recommended=1

@@ -1,0 +1,194 @@
+*****************************************************************
+***                 Scripts AkelPad plugin v3.5               ***
+*****************************************************************
+
+2008 Шенгальц Александр aka Instructor (Shengalts@mail.ru)
+
+
+*** Описание ***
+
+Scripts плагин основан на технологии Windows Scripting Host (WSH),
+таким образом, Вы можете использовать различные Windows Component
+Object Model (COM) объекты. Например, Вы можете осуществить
+поиск по регулярным выражениям, используя RegExp объект, работать
+с файлами, используя FileSystemObject объект, создавать ярлыки,
+работать с реестром Windows, используя WshShell объект, или
+работать с функциями сети, используя WshNetwork объект. Также Вы
+можете создавать и запускать скрипты, которые взаимодействуют с
+внешними приложениями, поддерживающими Automation (такими как
+Word и Excel). Код плагина основан на "COM in C" от Jeff Glatt.
+
+
+*** Включенные скрипты ***
+
+SearchReplace.js      -поиск/замена с использованием регулярных выражений.
+SpellCheck.js         -проверка орфографии, используя Microsoft Word.
+LinesFilter.js        -фильтр строк.
+Calculator.js         -текстовый калькулятор.
+InsertDate.js         -вставка даты и времени в указанном формате.
+InsertFile.js         -вставка содержимого указанного файла.
+RenameFile.js         -переименование редактируемого файла.
+KeybLayoutEngRus.js   -исправление раскладки клавиатуры En->Ru.
+KeybLayoutRusEng.js   -исправление раскладки клавиатуры Ru->En.
+KeybTranslitEngRus.js -транслитерация латиница->кириллица.
+KeybTranslitRusEng.js -транслитерация кириллица->латиница.
+Test.js               -тестовый скрипт на JScript.
+Test.vbs              -тестовый скрипт на VBScript.
+
+
+*** Функции ***
+
+Scripts::Main
+Основной диалог.
+
+
+*** Установка ***
+
+1. Скопируйте "Plugs\*.*" в "{AkelPad}\AkelFiles\Plugs".
+2. Запустите "{AkelPad}\AkelFiles\Plugs\Scripts-register.bat".
+
+
+*** Требования ***
+
+AkelPad 3.6.0 или выше
+
+
+*** Методы ***
+
+AkelPad.GetMainWnd
+Получить дескриптор главного окна.
+
+AkelPad.GetAkelDir
+Получить директорию AkelPad'а.
+
+AkelPad.GetInstanceDll
+Получить дескриптор копии DLL.
+
+AkelPad.IsOldWindows
+Поддерживает ли Windows Unicode.
+
+AkelPad.IsOldRichEdit
+riched20.dll ниже, чем 5.30 (v3.0).
+
+AkelPad.IsOldComctl32
+comctl32.dll ниже, чем 4.71.
+
+AkelPad.IsAkelEdit
+Используется AkelEdit контрол.
+
+AkelPad.IsMDI
+AkelPad в режиме MDI.
+
+AkelPad.GetEditWnd
+Получить дескриптор окна редактирования.
+
+AkelPad.GetEditFile
+Получить имя файла.
+
+AkelPad.GetEditCodePage
+Получить кодировку файла.
+
+AkelPad.GetEditBOM
+Получить BOM файла.
+
+AkelPad.GetEditNewLine
+Получить формат новой строки файла.
+
+AkelPad.GetEditModified
+Получить флаг изменения файла.
+
+AkelPad.GetEditReadOnly
+Окно редактирования в режиме только чтение.
+
+AkelPad.SendMessage
+Послать сообщение.
+
+AkelPad.MessageBox
+Показать сообщение.
+
+AkelPad.GetSelStart
+Получить индекс первого символа выделения.
+
+AkelPad.GetSelEnd
+Получить индекс последнего символа выделения.
+
+AkelPad.SetSel
+Установить выделение.
+
+AkelPad.GetSelText
+Получить выделенный текст.
+
+AkelPad.ReplaceSel
+Заменить выделение.
+
+AkelPad.TextFind
+Найти текст.
+
+AkelPad.TextReplace
+Найти и заменить текст.
+
+AkelPad.GetClipboardText
+Получить текст буфера обмена.
+
+AkelPad.SetClipboardText
+Установить текст буфера обмена.
+
+AkelPad.Call
+Вызвать плагин AkelPad'а.
+
+AkelPad.IsPluginRunning
+Плагин AkelPad'а работает.
+
+AkelPad.OpenFile
+Открыть файл.
+
+AkelPad.ReadFile
+Прочитать содержимое файла.
+
+AkelPad.SaveFile
+Сохранить файл.
+
+AkelPad.SystemFunction
+Создать объект системной функции.
+
+AkelPad.MemAlloc
+Выделить память.
+
+AkelPad.MemCopy
+Скопировать память.
+
+AkelPad.MemRead
+Прочитать память.
+
+AkelPad.MemFree
+Освободить память.
+
+AkelPad.WindowRegisterClass
+Зарегистрировать класс окна.
+
+AkelPad.WindowUnregisterClass
+Отменить регистрацию класса окна.
+
+AkelPad.WindowGetMessage
+Обработать сообщения потока (цикл сообщений).
+
+AkelPad.InputBox
+Диалоговое окно ввода.
+
+AkelPad.CreateMutex
+Создать объект-взаимоисключение. Если он уже существует, подождать пока объект освободится.
+
+AkelPad.OpenMutex
+Открыть объект-взаимоисключение.
+
+AkelPad.ReleaseMutex
+Освободить объект-взаимоисключение.
+
+AkelPad.SystemFunction.AddParameter
+Добавить параметр функции.
+
+AkelPad.SystemFunction.Call
+Вызвать системную функцию.
+
+AkelPad.SystemFunction.GetLastError
+Получить последнюю ошибку вызова функции.

@@ -1,0 +1,47 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=biostype,biosdate,videobios
+languages=english,russian 
+flags=
+
+[english]
+name=System BIOS Information
+biostype_title=System BIOS type
+biosdate_title=System BIOS date
+videobios_title=Video BIOS date
+
+[english_subjects]
+0=System\Information
+
+[russian]
+name=Информация о BIOS
+biostype_title=Тип системной BIOS
+biosdate_title=Дата системной BIOS
+videobios_title=Дата Видео-BIOS
+
+[russian_subjects]
+0=Система\Информация
+
+[biostype]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\HARDWARE\DESCRIPTION\System
+ValName=SystemBiosVersion
+readonly=1
+
+[biosdate]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\HARDWARE\DESCRIPTION\System
+ValName=SystemBiosDate
+readonly=1
+
+[videobios]
+Type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\HARDWARE\DESCRIPTION\System
+ValName=VideoBiosDate
+readonly=1

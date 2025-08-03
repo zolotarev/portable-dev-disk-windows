@@ -1,0 +1,40 @@
+[main]
+version=2.2
+date=02.08.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=num
+flags=
+languages=english,russian 
+
+[english]
+name=NUMLOCK key state
+num_title=Turn ON NUMLOCK key before the user has logged
+num_info=The NUMLOCK key is usually only turned on before the user has logged into the computer, this can cause problem for people with portable computers that do not check the status of the NUMLOCK key before typing their password. The default behaviour can be changed with this setting.
+restrictions=You may need to restart computer for the change to take effect.
+
+
+[russian]
+name=Состояние клавиши Num Lock при загрузке
+num_title=Num Lock включен при загрузке
+num_info=Некоторые сетуют, что при входе пользователя в систему переключатель клавиатуры Num Lock всегда выключен. Windows XP отключает Num Lock в любом случае, даже если в BIOS состояние Num Lock находится в положении включено.Чтобы он всегда был включен просто включите этот параметр. Да и не забудьте включить состояние Num Lock BIOS'е.
+restrictions=Требуется перезагрузка компьютера.
+
+
+[num]
+Type=checkbox
+rootkey=HKEY_USERS
+keypath=\.DEFAULT\Control Panel\Keyboard
+ValName=InitialKeyboardIndicators
+valtype=reg_sz
+valtrue=2
+valfalse=0
+default=0
+
+[russian_subjects]
+0=Система\Логин
+1=Решение проблем
+
+[english_subjects]
+0=System\Login
+1=Troubleshooting

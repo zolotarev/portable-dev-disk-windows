@@ -1,0 +1,16 @@
+{
+	"Download": "ダウンロード",
+	"Downloading": "ダウンロード中",
+	"{0}%": "{0}%",
+	"Unpacking": "解凍中",
+	"Installation completed": "インストール完了",
+	"Installation successful!": "インストール成功！",
+	"Failed to run '${0}' env. The config change may not be applied correctly.": "'${0}' env の実行に失敗しました。設定の変更が正しく適用されない可能性があります。",
+	"Rich Go language support.": "豊富な Go 言語サポート。",
+	"Run code snippet or code file for multiple languages": "複数の言語のコードスニペットまたはコードファイルを実行します",
+	"Go Module Explorer": "Go モジュールエクスプローラー",
+	"Switching Go version when \"go.goroot\" is set is unsupported.": "go.goroot が設定されている場合、Go バージョンの切り替えはサポートされません。",
+	"Reload Window so that the Go tools can respect the change to GO111MODULE": "GO111MODULE の変更を Go ツールが反映するようにウィンドウを再読み込みします。",
+	"Reload": "再読み込み",
+	"Contributes Go environment variables to the terminal. You can switch Go versions in the settings. It will set GOROOT to the path of the Go distribution that is managed by this extension. This can be disabled in [settings](command:traeGo.openGoHelperSettings).": "ターミナルに Go 環境変数を提供します。これにより、GOROOT がこの拡張機能によって管理される Go ディストリビューションのパスに設定されます。これは、[settings](command:traeGo.openGoHelperSettings)で無効にできます。"
+}

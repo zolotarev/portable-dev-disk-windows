@@ -1,0 +1,69 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=98,ME,2000,XP,2003
+objects=nochangenemu,NoSubFolders,noscrollmenu
+Languages=english,russian 
+
+[english]
+name=Start Menu Restrictions 98,ME,2000,XP
+info=Start Menu Restrictions 98,ME,2000,XP
+nochangenemu_title=Disable Drag-and-Drop on the Start Menu
+nochangenemu_info=This restriction prevents users from modifying the Start menu by dragging and dropping items.
+NoSubFolders_title=Hide files and folders from top of Start Menu
+NoSubFolders_info=
+noscrollmenu_title=Disable Start Menu Scrolling
+noscrollmenu_info=When there are more items on the Start Menu than can fit on the screen, Windows can either create a second column of items or it can create a scrolling menu. This tweak controls that functionality.
+
+[english_subjects]
+0=System\Start Menu
+1=Restrictions
+
+[Russian]
+name=Запреты Меню "Пуск" 98,ME,2000,XP
+info=Запреты Меню "Пуск" 98,ME,2000,XP
+nochangenemu_title=Запретить контекстное меню кнопки Пуск
+nochangenemu_info=Запрещает контекстное меню кнопки Пуск, позволяющее удалять, переименовывать и т.д., а также возможность перемещения пунктов меню методом drag-n-drop.
+NoSubFolders_title=Скрыть папки и файлы из верхней части меню
+NoSubFolders_info=Существует возможность скрывать папки и файлы из верхней части меню кнопки Пуск, которые были скопированы из других мест (Папки при этом не удаляются).
+noscrollmenu_title=Запретить скроллинг в меню "Пуск"
+noscrollmenu_info=Когда меню Пуск-Программы переполняется ярлыками, то появляется прокрутка и достаточно ею неудобно пользоваться. Вкючив этот параметр вы избавитесь от скроллинга и при переполнении пункты меню будут разворачиваться на весь экран и будет доступен любой пункт.
+
+[Russian_subjects]
+0=Система\Меню "Пуск"
+1=Запреты
+
+[nochangenemu]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoChangeStartMenu
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[NoSubFolders]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoStartMenuSubFolders
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[Noscrollmenu]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=StartMenuScrollPrograms
+valtype=REG_SZ
+ValTrue=No
+ValtrueXP=NO
+ValFalse=Yes
+valfalseXP=YES
+CaseSensitivity=0
+Default=0
+Recommended=1

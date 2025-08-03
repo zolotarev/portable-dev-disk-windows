@@ -1,0 +1,139 @@
+[main]
+version=1.0
+date=16.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=2000,XP,2003
+objects=any7,any9,any10,any11,any12,any13
+Languages=english,russian 
+
+[English]
+name=Interface preference 2
+any7_title=Hot tracking
+any8_title=
+any9_title=Menu fade
+any9_info=Menu fade animation enabled. If menu fade animation is disabled, menus use slide animation. This bit is ignored if menu animation (bit 1) is disabled.
+any10_title=Selection fade
+any10_info=Selection fade enabled; the selected menu will remain on the screen briefly and then fade out after the user makes a selection.
+any11_title=Tool tip animation
+any11_info=Tool tip animation enabled
+any12_title=Tool tip fade
+any12_info=Tool tip fade animation enabled. If tool tip fade animation is disabled, tool tips use slide animation. This bit is ignored if tool tip animation (bit 11) is disabled.
+any13_title=Cursor shadow
+any13_info=Cursor shadow is enabled. This effect only appears if the system has a color depth of more than 256 colors.
+
+[English_subjects]
+0=System\Interface
+1=System SpeedUp
+
+[Russian]
+name=Настройки интерфейса 2
+any7_title=Показывать подсказки для кнопок в заголовке окна
+any9_title=Плавное исчезновение меню
+any10_title=Плавное исчезновение выбора
+any11_title=Плавное появление посказок
+any12_title=Плавное исчезновение посказок
+any13_title=Тень курсора
+
+[Russian_subjects]
+0=Система\Интерфейс
+1=Ускорение работы системы
+
+[any7]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+ValName98=UserPreferenceMask
+ValNameME=UserPreferenceMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=7
+recommended=0
+default2000=1
+default=1
+valtrue=
+
+[any8]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=8
+recommended=0
+default2000=1
+default=1
+valtrue=
+
+[any9]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=9
+recommended=0
+default2000=1
+default=1
+valtrue=
+
+[any10]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=10
+recommended=0
+default2000=1
+default=1
+valtrue=
+
+[any11]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=11
+recommended=0
+default2000=1
+default=1
+valtrue=
+
+[any12]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=12
+recommended=0
+default2000=1
+default=1
+valtrue=
+
+[any13]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=13
+recommended=0
+default2000=1
+default=1
+valtrue=

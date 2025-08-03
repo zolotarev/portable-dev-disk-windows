@@ -1,0 +1,94 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=enblregedit,lastkey,filesedit,filesopen,regeditdef,button
+languages=english,russian 
+flags=
+
+[english]
+name=Regedit
+enblregedit_title=Disable Registry Editing Tools
+enblregedit_info=This setting disables the ability to run the registry editing tools Regedit.exe or Regedt32.exe interactively. 
+lastkey_title=Last opened key
+lastkey_info=This options work only in Windows ME,2000,NT.
+button_title=Run Regedit
+filesedit_title=Command for editing *.reg files
+filesedit_info=
+filesopen_title=Importing *.reg files without prompt
+filesopen_info=
+regeditdef_title=Opens the reg-file for editing on double-clicking on it
+regeditdef_info=By default if you double-click on a file with a '.REG' extension the file will be imported into the system registry. You can change the default so it opens the file for editing instead.
+Restrictions=
+
+[english_subjects]
+0=Programs
+1=Restrictions
+
+[russian]
+name=Редактор реестра
+enblregedit_title=Запретить запуск редактора реестра
+enblregedit_info=Запрещает запуск программы Regedit.exe или Regedit32.exe. Запуск редактора реестра будет запрещен, однако останется возможность вносит изменения с помощью программного обеспечения сторонних разработчиков и с помощью REG-файла. Для того чтобы REG-файлы не обрабатывались удалите файлы regedit.exe и regedt32.exe из директории Windows и System(System32 для NT систем).
+lastkey_title=Последний открытый ключ
+lastkey_info=Этот параметр работает только в Windows ME,2000,XP.
+button_title=Запустить редактор реестра
+filesedit_title=Команда для редактирования *.reg файлов
+filesedit_info=Здесь вы можете указать альтернативный редактор *.reg файлов, если вам не нравиться блокнот.
+filesopen_title=Импортировать *.reg файлы без подтверждения
+filesopen_info=Если параметр включен то при импорте *.reg файла в системный реестр не будет выдаваться никаких запросов на подтверждение импорта.
+regeditdef_title=По умолчанию редактировать *.reg файлы а не импортировать в реестр
+regeditdef_info=По умолчанию при двойном щелчке мыши на файле с расширением *.reg производиться импорт файла в системный реестр. При включении этого параметра по умолчанию после двойного щелчка на файле он не будет импортироваться в реестр а просто откроется для редактирования в Блокноте.
+Restrictions=
+
+[russian_subjects]
+0=Программы
+1=Запреты
+
+[enblregedit]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
+ValName=DisableRegistryTools
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[lastkey]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Applets\Regedit
+ValName=LastKey
+default=
+
+[filesopen]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\regfile\shell\open\command
+ValName=
+valtrue=regedit.exe /s "%1"
+valfalse=regedit.exe "%1"
+default=0
+CaseSensitivity=0
+recommended=1
+
+[filesedit]
+Type=edit
+rootkey=HKEY_CLASSES_ROOT
+keypath=\regfile\shell\edit\command
+ValName=
+default=notepad "%1"
+
+[regeditdef]
+Type=checkbox
+rootkey=HKEY_CLASSES_ROOT
+keypath=\regfile\shell
+valtype=reg_sz
+ValName=
+valtrue=edit
+default=0
+
+[button]
+type=button
+run=regedit

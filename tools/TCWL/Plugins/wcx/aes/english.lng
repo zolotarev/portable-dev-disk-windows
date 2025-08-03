@@ -1,0 +1,211 @@
+;sample language file
+[Info]
+Name=English
+PrgName=AES encryptor plugin
+Version=0.6.3
+
+[EncryptForm]
+;EncryptCaption=encrypt
+TypePwd=Type encrypting password:
+RetypePwd=Retype encrypting password:
+OptionsWipeOnly=Wipe only
+CompLevel=comp. level:  
+WipeOriginal=WIPE original
+SelectKeyFile=Select keyfile:
+EncryptWithKeyFile=Encrypt with keyfile
+EncryptWithPassword=Encrypt with password
+CreateSfxArchive=Create self-decrypting archive
+ApplyTheSameKeyForAllFile=Apply the same key for all file
+OpenDialogTitle=Select keyfile what you encrypt with
+
+[DecryptForm]
+EncryptedFile=File is encrypted.
+TypePwd2Decrypt=Type password to decrypt:
+OptionsSkipCRCCheck=Skip CRC check
+OptionsPwdChange=Change password
+DeleteCaption=delete
+DecryptWithKeyFile=Decrypt with keyfile
+DecryptWithPassword=Decrypt with password
+OpenDialogTitle=Select keyfile what you decrypt with
+
+[GeneralCaptions]
+OpenCaption=open
+OKButton=OK
+CancelButton=Cancel
+Options=&Options
+OptionsHidePwd=Hide password
+CompLevelMax=max
+CompLevelNormal=normal
+CompLevelFast=fast
+CompLevelNone=none
+SkipCRCWarning=With this option you can usually decrypt damaged files partially in some cases but maybe TC will freeze.
+DontShowAgain=Don't show again
+Warning=Warning
+DontCompressTheseFileTypes=Don't compress these file types
+TypeAnExtension=Type an extension (e.g.: ZIP)
+Open=Open...
+AllFiles=All files (*.*)
+Confirm=Confirm
+Error=Error
+;when the file what you want to encrypt already exists in archive
+;asks for a new filename for it
+TypeNewFileName=Type new filename
+;Misc3 Browse caption:
+Browse=Browse
+
+[ProgressBar]
+Aborted=Aborted,
+CRCError=CRC error,
+ReadError=Read error,
+WriteError=Write error,
+WipingFile=wiping file...
+EncryptingFile=Encrypting:
+DecryptingFile=Decrypting:
+DecompressingFile=Decompressing:
+CopyingFile=Copying:
+CompressingFile=Compressing:
+SkippingFile=Skipping:
+
+[Config_Settings]
+Settings=Settings
+PwdPolicy=Password policy
+MinLength=&min. length
+PwdMustContain=&password must contain some ...
+Letters=... &letters
+Numbers=... &numbers
+SpecialChars=... &special chars
+CompressionLevel=compression level
+WipeOriginalAfterEncrypt=wipe &original file(s) after encrypt
+WipeTempFiles=wipe &temp files
+
+[Config_Misc]
+Misc=Misc
+RandomPwdGenerator=Random password generator
+Length=length
+LowerCaseLetters=&lowercase letters
+UpperCaseLetters=&uppercase letters
+Numbers=&numbers
+AnyASCIIChars=&any ASCII chars
+Generate=&generate
+DestroyKeyInfo=destroy key info after this idle time
+Instantly=[instantly]
+Sec=sec
+Min=min
+DefaultKeyfile=Default keyfile
+
+[Config_Misc3]
+AlwaysCreateSfx=Always create self-decrypting files
+WhereSaveSettings=Where do you want to save your settings?
+DefIniFile=default .ini file
+UserDefined=user defined .ini file
+SaveToWhereAesWcxIs=in directory where aes.wcx is
+;when press Misc3/Browse button, the caption in the appeared dialog:
+SelectDirWhereYouWantToSaveSettings=Select directory where you want to save settings:
+;(.ini) file save error message:
+WriteError=Write error!
+
+[Config_Uninstall]
+UninstallGroupBoxCaption=Uninstall
+Settings=&settings
+LanguageFiles=&language files
+Uninstall=&Uninstall
+UninstallConfirm=Uninstall?
+Finished=Successfully uninstalled.
+AesWcxDelete=aes.wcx file will be deleted after reboot.
+TCRestart=Recommended to restart TC.
+
+[Config_Language]
+LanguageCaption=Language
+SelectYourLanguage=Select your language
+
+[Config_About]
+AboutCaption=About
+
+[GeneralMessages]
+WipeWarning=If a file has been wiped its original data will be lost forever and cannot be restored even with low-level disk editing utilities! Continue?
+VerificationFailed=Verification failed.
+KeyInfoDestroyed=Key info destroyed.
+TypePwdAgain=Please retype password.
+MissingSpecial=missing special chars
+MissingNumber=missing numbers
+MissingAlpha=missing alpha chars
+TooShort=too short
+Suit=Your password doesn't suit these password rules:
+WrongPwd=Wrong password or keyfile.
+YouCantModify=You can't modify an archive with wrong password.
+InvalidNumber=Invalid number.
+MaxPwdLength=Max. passwordlength is 255
+InvalidCharInExtension=Invalid char in extension!
+InvalidKeyFileSize=Min. keyfile size is 2 KB.
+ErrorOpeningKeyFile=Error opening keyfile.
+DontEncryptYourKeyFile=Don't encrypt your keyfile with same keyfile.
+ConfirmOverwrite=This file already exist. Overwrite it?
+CouldntDeleteFile=Couldn't delete file.
+; appearing when you want to add files to an archive and its version < 3 
+; (only can contains 1 file)
+ThisArchiveVersionDoesntSupportMultipleFiles=Sorry, this archive version doesn't support multiple files.
+OverWriteConfirmationInArchive=This file already exists in archive. Do you want to overwrite it?
+
+[PwdChange]
+CRCTest=Verifying CRC...
+PwdChangeCaption=password change
+TypeOldPwd=Type old password:
+TypeNewPwd=Type new password:
+RetypeNewPwd=Retype new password:
+Reencrypting=Re-encrypting...
+ReencryptedSuccessfully=File has been successfully re-encrypted.
+
+[Hotkey]
+Hotkeys=Hotkeys
+EncryptWithPwdKeyfile=Encrypt with password/keyfile
+CreateSelfDecryptingFile=Create self-decrypting file
+CompressionLevelChange=Change compression level
+KeyFileSelectDialog=Keyfile select dialog
+
+[Sfx]
+Password=Password
+Keyfile=Keyfile
+DecryptTo=Decrypt to
+Browse=Browse...
+Exit=Exit
+ErrorOpeningKeyFile=Error opening keyfile.
+ReadError=Read error.
+Error=Error
+OverwriteConfirm=This file already exists. Overwrite it?
+CorruptedFile=Corrupted file (skipped):
+WrongPassword=Wrong password or keyfile.
+SelectDestPath=Select destination path:
+DestPathIsWriteProtected=Destination path is write-protected!
+EnterValidPath=Please enter valid path.
+AbortConfirmText=Are you sure you want to abort?
+ConfirmCaption=Confirm
+ErrorDuringDecompression=Error occured during decompression.
+CorruptedArchive=Corrupted archive file.
+NotEnoughSpace=There is not enough space in destination folder. Continue?
+FailedToCreateDir=Failed to create dirctory:
+IncompletedFile=Incompleted file:
+CorruptedExe=Exe file corrupted.
+UnknownError=Unknown error.
+KeyFileNotFound=Keyfile not found.
+Warning=Warning
+AllFiles=All files
+Yes=Yes
+No=No
+Cancel=Cancel
+Skip=Skip
+SkipAll= Skip all
+OverwriteAll=Overwrite all
+Rename=Rename
+AutoRename=Auto rename
+EnterNewFileName=Enter new filename
+; if your language strings on the overwrite confirmation dialog are too long
+; you can customize buttons and captions with these parameters a bit
+; (normally you don't need to include these lines)
+;ButtonWidth=80
+;ButtonHeight=22
+;OvAllLabelWordWrap=0
+;SkipAllLabelWordWrap=0
+;AutoRenLabelWordWrap=0
+;OvAllLabelAlign=0
+;SkipAllLabelAlign=0
+;AutoRenLabelAlign=0

@@ -1,0 +1,540 @@
+[main]
+Plugintype=ini
+version=1.0
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+inifilename=control.ini
+support=95,98,ME
+objects=access,appwiz,console,timedate,desk,fax,hdwwiz,irprops,intl,inetcpl,joy,liccpa,maincpl,mlcfg32,mmsys,modem,ncpa,netcpl,nwc,odbccp32,devapps,ports,powercfg,sticpl,srvmgr,sapi,sysdm,telephon,directx,themes,tweakui,nusrmgr,wspcpl32,quicktime,S32LUCP1,cpqmgmt,xqxsetup,dcXSPApplet,prefscpl,findfast,wbcpl,bdeadmin,mxctlpnl,sancpl,neotweaker,ac3filter
+Languages=english,russian 
+
+[english]
+name=Hide Control Panel Applets 9x,ME
+info=This tweak allows you to show or hide specific applets found in the Windows Control Panel. Not all of these options will be available on every system.  Availability depends upon the software installed on your system.
+access_title=Hide Accessibility Applet
+appwiz_title=Hide Add/Remove Programs Applet
+console_title=Hide Console Applet
+timedate_title=Hide Date and Time Applet
+desk_title=Hide Display Applet
+fax_title=Hide Fax Applet
+hdwwiz_title=Hide Hardware Wizard Applet
+irprops_title=Hide Infrared Port Applet
+intl_title=Hide International and Regional Applet
+inetcpl_title=Hide Internet Settings Applet
+inetcpl_info=This parametr will also hide the "Users" applet on Windows 9x systems.
+joy_title=Hide Joystick Applet
+liccpa_title=Hide Licensing Applet
+maincpl_title=Hide Mouse and Keyboard Applet
+maincpl_info=This parametr will also hides the "Fonts" and "Printers" applets.
+mlcfg32_title=Hide Mail Applet
+mmsys_title=Hide Sound and Multimedia Applet
+modem_title=Hide Modem and Phone Applet
+ncpa_title=Hide Network Applet
+netcpl_title=Hide Network and Dial-up Connectivity Applet
+nwc_title=Hide Netware Client Applet
+odbccp32_title=Hide ODBC Applet
+devapps_title=Hide PC Card Applet 
+ports_title=Hide Ports Applet
+powercfg_title=Hide Power Management Applet
+sticpl_title=Hide Scanner and Camera Applet
+srvmgr_title=Hide Server Manager Applet
+sapi_title=Hide Speech Properties Applet
+sysdm_title=Hide System Applet
+sysdm_info=This parametr will also hide hides the "Add/Remove Hardware".
+telephon_title=Hide Telephony Applet
+tweakui_title=Hide TweakUI Applet
+nusrmgr_title=Hide User Manager Applet
+wspcpl32_title=Hide WSP Client Applet
+quicktime_title=Hide QuickTime Applet
+S32LUCP1_title=Hide Norton Live Update Applet
+cpqmgmt_title=Hide Compaq Insight Agents Applet
+directx_title=Hide DirectX Applet
+themes_title=Hide Desktop Themes Applet
+xqxsetup_title=Hide X-Setup Applet
+dcXSPApplet_title=Hide X-Setup Pro Applet
+prefscpl_title=Hide RealPlayer Preferences Applet
+findfast_title=Hide Office FindFast Control Applet
+wbcpl_title=Hide Window Blinds Applet
+bdeadmin_title=Hide BDE Administrator Applet
+mxctlpnl_title=Hide WinCustomizer Applet
+sancpl_title=Hide SiSoftware Sandra Applet
+neotweaker_title=Hide Neo Tweaker Professional Applet
+ac3filter_title=Hide AC3 Filter Applet
+restrictions=Restart Control Panel or Explorer
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+
+
+[Russian]
+name=Скрытие апплетов в Панели Управления 9x,ME
+info=Этот плагин позволит вам скрыть отдельные апплеты Панели Управления.
+access_title=Скрыть апплет Специальные возможности
+appwiz_title=Скрыть апплет Установка и удаление программ
+console_title=Скрыть апплет Console Applet
+timedate_title=Скрыть апплет Дата и время
+desk_title=Скрыть апплет Экран (Дисплей)
+fax_title=Скрыть апплет Факс
+hdwwiz_title=Скрыть апплет Установка оборудования
+irprops_title=Скрыть апплет Инфракрасные порты
+intl_title=Скрыть апплет Язык и региональные стандарты
+inetcpl_title=Скрыть апплет Internet (Свойства обозревателя)
+inetcpl_info=Этот параметр также скрывает апплет "Пользователи" в Windows 9x системах.
+joy_title=Скрыть апплет Игровые устройства
+liccpa_title=Скрыть апплет Лицензирование
+maincpl_title=Скрыть апплеты Мышь и Клавиатура
+maincpl_info=Этот параметр также скрывает апплеты "Шрифты" и "Принтеры".
+mlcfg32_title=Скрыть апплет Почта
+mmsys_title=Скрыть апплет Звуки и аудиоустройства
+modem_title=Скрыть апплет Настройки телефонии
+ncpa_title=Скрыть апплет Сеть
+netcpl_title=Скрыть апплет Удаленный доступ
+nwc_title=Скрыть апплет Netware Client
+odbccp32_title=Скрыть апплет Источники данных (ODBC)
+devapps_title=Скрыть апплет PC Card
+ports_title=Скрыть апплет Порты
+powercfg_title=Скрыть апплет Электропитание
+sticpl_title=Скрыть апплет Сканеры и камеры
+srvmgr_title=Скрыть апплет Управление сервером
+sapi_title=Скрыть апплет Речь
+sysdm_title=Скрыть апплет Система
+sysdm_info=Этот параметр также скрывает апплет "Установка и удаление программ".
+telephon_title=Скрыть апплет Телефон и модем
+tweakui_title=Скрыть апплет TweakUI
+nusrmgr_title=Скрыть апплет Учетные записи пользователей
+wspcpl32_title=Скрыть апплет WSP Client
+quicktime_title=Скрыть апплет QuickTime
+S32LUCP1_title=Скрыть апплет Norton Live Update
+cpqmgmt_title=Скрыть апплет Compaq Insight Agents
+directx_title=Скрыть апплет DirectX
+themes_title=Скрыть апплет Темы
+xqxsetup_title=Скрыть апплет X-Setup
+dcXSPApplet_title=Скрыть апплет X-Setup Pro
+prefscpl_title=Скрыть апплет Настройки RealPlayer
+findfast_title=Скрыть апплет Быстрый поиск Office
+wbcpl_title=Скрыть апплет Window Blinds
+bdeadmin_title=Скрыть апплет BDE Administrator
+mxctlpnl_title=Скрыть апплет WinCustomizer
+sancpl_title=Скрыть апплет SiSoftware Sandra
+neotweaker_title=Скрыть апплет Neo Tweaker Professional
+ac3filter_title=Скрыть апплет AC3 Filter
+restrictions=Перезапустите Панель Управления или Explorer.
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+
+[access]
+Type=checkbox
+section=Don't Load
+ValName=access.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[appwiz]
+Type=checkbox
+section=don't load
+ValName=appwiz.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[console]
+Type=checkbox
+section=don't load
+ValName=console.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[timedate]
+Type=checkbox
+section=don't load
+ValName=timedate.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[desk]
+Type=checkbox
+section=don't load
+ValName=desk.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[fax]
+Type=checkbox
+section=don't load
+ValName=fax.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[hdwwiz]
+Type=checkbox
+section=don't load
+ValName=hdwwiz.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[irprops]
+Type=checkbox
+section=don't load
+ValName=irprops.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[intl]
+Type=checkbox
+section=don't load
+ValName=intl.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[inetcpl]
+Type=checkbox
+section=don't load
+ValName=inetcpl.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[joy]
+Type=checkbox
+section=don't load
+ValName=joy.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[liccpa]
+Type=checkbox
+section=don't load
+ValName=liccpa.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[maincpl]
+Type=checkbox
+section=don't load
+ValName=main.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[mlcfg32]
+Type=checkbox
+section=don't load
+ValName=mlcfg32.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[mmsys]
+Type=checkbox
+section=don't load
+ValName=mmsys.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[modem]
+Type=checkbox
+section=don't load
+ValName=modem.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[ncpa]
+Type=checkbox
+section=don't load
+ValName=ncpa.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[netcpl]
+Type=checkbox
+section=don't load
+ValName=netcpl.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[nwc]
+Type=checkbox
+section=don't load
+ValName=nwc.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[odbccp32]
+Type=checkbox
+section=don't load
+ValName=odbccp32.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[devapps]
+Type=checkbox
+section=don't load
+ValName=devapps.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[ports]
+Type=checkbox
+section=don't load
+ValName=ports.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[powercfg]
+Type=checkbox
+section=don't load
+ValName=powercfg.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[sticpl]
+Type=checkbox
+section=don't load
+ValName=sticpl.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[srvmgr]
+Type=checkbox
+section=don't load
+ValName=srvmgr.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[sapi]
+Type=checkbox
+section=don't load
+ValName=sapi.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[sysdm]
+Type=checkbox
+section=don't load
+ValName=sysdm.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[telephon]
+Type=checkbox
+section=don't load
+ValName=telephon.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[tweakui]
+Type=checkbox
+section=don't load
+ValName=tweakui.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[nusrmgr]
+Type=checkbox
+section=don't load
+ValName=nusrmgr.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[wspcpl32]
+Type=checkbox
+section=don't load
+ValName=wspcpl32.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[quicktime]
+Type=checkbox
+section=don't load
+ValName=quicktime.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[S32LUCP1]
+Type=checkbox
+section=don't load
+ValName=S32LUCP1.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[cpqmgmt]
+Type=checkbox
+section=don't load
+ValName=cpqmgmt.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[directx]
+Type=checkbox
+section=don't load
+ValName=directx.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[themes]
+Type=checkbox
+section=don't load
+ValName=themes.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[xqxsetup]
+Type=checkbox
+section=don't load
+ValName=xqxsetup.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[dcXSPApplet]
+Type=checkbox
+section=don't load
+ValName=dcXSPApplet.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[prefscpl]
+Type=checkbox
+section=don't load
+ValName=prefscpl.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[findfast]
+Type=checkbox
+section=don't load
+ValName=findfast.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[wbcpl]
+Type=checkbox
+section=don't load
+ValName=wbcpl.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[bdeadmin]
+Type=checkbox
+section=don't load
+ValName=bdeadmin.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[mxctlpnl]
+Type=checkbox
+section=don't load
+ValName=mxctlpnl.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[sancpl]
+Type=checkbox
+section=don't load
+ValName=sancpl.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[neotweaker]
+Type=checkbox
+section=don't load
+ValName=neotweaker.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0
+
+[ac3filter]
+Type=checkbox
+section=don't load
+ValName=ac3filter.cpl
+valtype=string
+ValTrue=no
+Default=0
+CaseSensitivity=0

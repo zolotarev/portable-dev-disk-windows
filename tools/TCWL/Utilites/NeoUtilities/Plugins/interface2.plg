@@ -1,0 +1,154 @@
+[main]
+version=2.11
+date=21.05.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=any0,any6,any1,any2,any3,any4,any5
+Languages=english,russian 
+
+[English]
+name=Interface preference
+any0_title=Active window tracking
+any1_title=Menu animation
+any2_title=Combo box animation
+any2_info=Slide-open effect for combo boxes enabled.
+any3_title=List box smooth scrolling
+any3_info=Smooth-scrolling effect for list boxes enabled.
+any4_title=Gradient captions
+any4_info=Gradient effect for window title bars enabled.
+any5_title=Keyboard cues
+any5_info=Menu access key letters underlined only when the menu is activated from the keyboard.
+any6_title=Active window tracking Z order
+any6_info=Windows activated through active window tracking are not brought to the top.
+
+[English_subjects]
+0=System\Interface
+1=System SpeedUp
+
+[Russian]
+name=Настройки интерфейса
+any0_title=Перенос фокуса за мышью
+any1_title=Анимация меню
+any2_title=Анимация раскрывающихся списков
+any3_title=Плавный скроллинг в списках
+any4_title=Градиент заголовков окна
+any5_title=Подчеркивания в меню
+any6_title=При активации делать окно поверх всех
+
+[Russian_subjects]
+0=Система\Интерфейс
+1=Ускорение работы системы
+
+[any0]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+ValName98=UserPreferenceMask
+ValNameME=UserPreferenceMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=0
+valtrue=
+default2000=0
+recommended=0
+default=0
+dbllist=any6
+dblvalue=0
+
+[any1]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+ValName98=UserPreferenceMask
+ValNameME=UserPreferenceMask
+valtype=reg_binary
+BitState=1
+bitnum=1
+valtrue=
+default2000=1
+recommended=0
+default=1
+
+[any2]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+ValName98=UserPreferenceMask
+ValNameME=UserPreferenceMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=2
+recommended=0
+valtrue=
+default2000=1
+default=1
+
+[any3]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+ValName98=UserPreferenceMask
+ValNameME=UserPreferenceMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=3
+recommended=0
+valtrue=
+default2000=1
+default=1
+
+[any4]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+ValName98=UserPreferenceMask
+ValNameME=UserPreferenceMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=4
+recommended=0
+valtrue=
+default2000=1
+default=1
+
+[any5]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+ValName98=UserPreferenceMask
+ValNameME=UserPreferenceMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=5
+recommended=0
+valtrue=
+default2000=0
+default=0
+
+[any6]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Desktop
+ValName=UserPreferencesMask
+ValName98=UserPreferenceMask
+ValNameME=UserPreferenceMask
+valtype=reg_binary
+binsize=4
+BitState=1
+bitnum=6
+recommended=0
+default2000=0
+default=0
+valtrue=
+left=20

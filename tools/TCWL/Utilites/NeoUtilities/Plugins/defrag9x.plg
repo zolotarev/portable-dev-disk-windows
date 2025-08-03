@@ -1,0 +1,52 @@
+[main]
+version=1.0
+date=28.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME
+objects=AllocSize,DisableSs
+Languages=english,russian 
+
+[English]
+name=File defragmentation
+AllocSize_title=File Allocation Size in Kbytes
+AllocSize_info=This setting optimizes the file system by specifying the minimum amount of free contiguous space needed before writing a file. Larger values are especially useful for disk intensive applications to reduce fragmentation.
+DisableSs_title=Disable Screen Saver When Disk Defragmenter Active
+DisableSs_info=If the screen saver becomes active while using the disk defragmenter it can slow and interrupt the process. This tweak disables the screen saver when defrag is being used.
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=System SpeedUp
+
+[Russian]
+name=Дефрагметация файлов
+AllocSize_title=макс. размер нефрагментируемого блока данных на диске (кб)
+AllocSize_info=Данный параметр определяет максимальный размер нефрагментируемого блока данных на диске. При желании размер такого блока можно еще увеличить. Включите данный параметр для того чтобы операционная система при записи файла на диск сначала нашла для него наиболее подходящее по размеру место и поместила его туда, как можно меньше дробя на части. Это может быть очень полезно при работе с мультимедиа (уменьшается нагрузка на диск и процессор при записи и воспроизведении видео или звуковых файлов).
+DisableSs_title=Запретить запуск экранной заставки во время дефрагментации
+DisableSs_info=Запуск экранной заставки во время работы программы дефрагментации диска может замедлить или прервать работу приложения дефрагментации. Для блокировки запуска экранной заставки во время работы дефрагментатора диска включите данный параметр. Необходимо отметить, что эта настройка распространяется только на стандартную программу дефрагментации, поставляемой с Windows. На работу дефрагментаторов других производителей эта настройка не влияет.
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Ускорение работы системы
+
+[AllocSize]
+type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\FileSystem
+ValName=ContigFileAllocSize
+valtype=REG_DWORD
+recommended=4096
+Default=512
+
+[DisableSs]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Applets\Defrag\Settings\DisableScreenSaver
+ValName=
+valtype=REG_SZ
+valtrue=Yes
+valfalse=No
+Default=0
+recommended=1
+

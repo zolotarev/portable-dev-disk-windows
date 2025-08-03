@@ -1,0 +1,84 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=nodesktop,rclick,nomycomp,hidenet
+flags=
+Languages=english,russian 
+
+
+
+[english]
+name=Desktop Restrictions
+info=Desktop Security and Restrictions
+nodesktop_title=Hide All Items on the Desktop
+nodesktop_info=Enabling this options hides all the items and programs on the Windows desktop.
+rclick_title=Disable the Ability to Right Click on the Desktop
+rclick_info=This tweak removes the context menu that would normally appear when the user right clicks on the desktop or in the Explorer right results pane.
+nomycomp_title=Remove My Computer from the Desktop and Start Menu
+nomycomp_info=This restriction removes My Computer from the desktop and Start menu.
+hidenet_title=Hide the Network Neighborhood Icon
+hidenet_info=The Network Neighborhood icon is shown on the Windows desktop whenever Windows networking is installed, by enabling this setting the icon will be hidden.In addition this disables UNC capability from within the Explorer interface, including the Start menu's Run command, UNC paths configured by the administrator in Policies for shared folders, desktop icons, the Start command, and so forth. This does not impair the functionality of the command line Net.exe command.
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\Desktop
+1=Restrictions
+
+[Russian]
+name=Запреты Рабочего Стола (Desktop)
+info=Ограничения и запреты Рабочего Стола
+nodesktop_title=Скрыть все элементы на Рабочем столе
+nodesktop_info=Существует возможность скрытия всех элементов на Рабочем столе. Будут доступны только панель задач и меню кнопки Пуск. Для вступления изменений в силу нужно перезагрузить Windows.
+rclick_title=Отключить контекстное меню Проводника
+rclick_info=Удаляет контекстное меню, которое обычно появляется, когда Вы щелкаете правой кнопкой мыши на Рабочем столе или в правом окне Проводника.  (Требуется устновленный Сервисный Пакет 2 (Service Pack 2)). Для того чтобы изменения вступили в силу перезагрузите Explorer.
+nomycomp_title=Удалить Мой компьютер с Рабочего стола и меню Пуск
+nomycomp_info=Удаляет Мой компьютер с Рабочего стола и меню Пуск.
+hidenet_title=Cкрыть значок "Мое сетевое окружение" на Рабочем столе
+hidenet_info=Cкрывает значок "Мое сетевое окружение" на Рабочем столе. Изменения вступять в силу после перезагрузки.
+Restrictions=Возможно потребуется перезагрузка Explorer или Windows для вступления изменений в силу.
+
+[Russian_subjects]
+0=Система\Рабочий Стол
+1=Запреты
+
+[rclick]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoViewContextMenu
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[nomycomp]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\NonEnum
+ValName={20D04FE0-3AEA-1069-A2D8-08002B30309D}
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[hidenet]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoNetHood
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[nodesktop]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoDesktop
+valtype=REG_DWORD
+ValTrue=1
+Default=0

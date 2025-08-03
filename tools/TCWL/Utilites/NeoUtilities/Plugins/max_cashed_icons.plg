@@ -1,0 +1,41 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,NT,ME,2000,XP,2003
+objects=iconcash
+flags=
+languages=english,russian 
+
+[english]
+name=Desktop Icon Redraw
+iconcash_title=Icon cache size in Mb
+iconcash_info=If you desktop icons are redrawing too frequently, it could be because the icon cache is full. Try increasing the size by changing this setting. Enter 8192. This will increase the icon cache to 8MB (8192kb).
+restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[english_subjects]
+0=System\Desktop
+1=Icons
+2=Troubleshooting
+
+[russian]
+name=Управление размером кеша иконок
+iconcash_title=Размер кэша для хранения иконок в Кб
+iconcash_info=Windows хранит некоторые значки, используемые оболочкой, в файле SHELLICONCACHE. При частом изменений параметров оболочки размер данного файла увеличивается, что приводит постепенно к тормозам при перерисовке значков из-за отсутствия места в кэше. Можно увеличть размер кэша этого файла. Рекомендуется иногда удалять файл SHELLICONCACHE, особенно, когда вы начинаете замечать, что значки становятся черными на Рабочем столе. Файл находиться в директории Windows.
+restrictions=Требуется перезагрузка компьютера.
+
+[russian_subjects]
+0=Система\Рабочий Стол
+1=Иконки
+2=Решение проблем
+
+[iconcash]
+Type=spinedit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer
+ValName=Max Cached Icons
+valtype=reg_sz
+Default95=512
+Default98=512
+Default=1024
+recommended=4096

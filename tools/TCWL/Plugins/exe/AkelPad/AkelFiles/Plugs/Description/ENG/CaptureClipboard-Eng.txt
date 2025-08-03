@@ -1,0 +1,21 @@
+*****************************************************************
+***            CaptureClipboard AkelPad plugin v1.4           ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Capture clipboard.
+
+
+*** Functions ***
+
+CaptureClipboard::Main
+Main function for start and stop plugin.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

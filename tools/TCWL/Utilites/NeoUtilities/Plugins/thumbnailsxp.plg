@@ -1,0 +1,67 @@
+[main]
+version=2.2
+date=27.07.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=XP,2003
+objects=discash,thumbsize,thumbQuality
+flags=
+languages=english,russian 
+
+[english]
+name=Thumbnail in Windows XP
+discash_title=Disable the Thumbnail Cache
+discash_info=This setting is used to stop explorer from caching thumbnail pictures and instead refresh any images every time a folder is opened.
+thumbsize_title=Thumbnail size in pixels
+thumbsize_info=These settings control the format of the saved thumbnail images, including the image size. Set it to the size of the image in pixels. The default is 96. 
+thumbQuality_title=Thumbnail Quality Percentage %
+thumbQuality_info=These settings control the format of the saved thumbnail images, including the quality. Set a number that represents the quality percentage between 50% and 100%, the higher quality the larger the file. The default is 90.
+restrictions=You may need to restart for the change to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Icons
+2=Explorer
+3=System SpeedUp
+
+[russian]
+name=Параметры эскизов картинок (Thumbnail)
+discash_title=Запретить кеширование картинок(Thumbnail)
+discash_info=Используйте этот параметр для остановки кеширования изображений. Теперь при каждом открытии папки с графическими файлами их изображения будут перерисовываться заново.
+thumbsize_title=Размер картинок в пикселах
+thumbsize_info=Здесь указыватся размер картинки в пикселах. По умолчанию 96.
+thumbQuality_title=Качество картинок в процентах %
+thumbQuality_info=Вы можете также выставить качество картинок. Введите значение в процентах от 50% до 100%. По умолчанию 90%.
+restrictions=Для получения эффекта перезагрузите систему.
+
+[russian_subjects]
+0=Система\Проводник
+1=Иконки
+2=Ускорение работы системы
+
+[discash]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+ValName=DisableThumbnailCache
+valtype=reg_dword
+valtrue=1
+Default=0
+Recommended=1
+dbllist=thumbsize,thumbQuality
+dblvalue=1
+
+[thumbsize]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+ValName=ThumbnailSize
+valtype=reg_dword
+Default=96
+
+[thumbQuality]
+Type=spinedit
+rootkey=HKEY_CURRENT_USER
+keypath=\Software\Microsoft\Windows\CurrentVersion\Explorer
+ValName=ThumbnailQuality
+valtype=reg_dword
+Default=90

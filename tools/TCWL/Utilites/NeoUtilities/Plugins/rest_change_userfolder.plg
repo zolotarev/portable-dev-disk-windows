@@ -1,0 +1,75 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=ME,2000,XP,2003
+objects=nochangemydoc,nochangemypic,nochangemymusic,nochangefavor
+Languages=english,russian 
+
+[English]
+name=Restrict Changes to User Folder Locations
+info=These restrictions disable the ability for users to change the location of user-specific folders such as My Documents, My Pictures, My Music and Favorites.
+nochangemydoc_title=Restrict Changes to My Documents folder Locations
+nochangemypic_title=Restrict Changes to My Pictures folder Locations
+nochangemymusic_title=Restrict Changes to My Music folder Locations
+nochangefavor_title=Restrict Changes to Favorites folder Locations
+Restrictions=You may need to restart or log out of Windows for the change to take effect.
+
+[English_subjects]
+0=System\File system
+1=Restrictions
+2=Paths
+
+[Russian]
+name=Запреты на изменение пользовательских папок
+info=Эти параметры запрещают юзерам изменять месторасположение папок Мои документы, Мои рисунки, Моя музыка и Избранное. 
+nochangemydoc_title=Запретить изменение расположения папки Мои документы
+nochangemypic_title=Запретить изменение расположения папки Мои рисунки
+nochangemymusic_title=Запретить изменение расположения папки Моя музыка
+nochangefavor_title=Запретить изменение расположения папки Избранное
+Restrictions=Установки вступят в силу после перезагрузки системы.
+
+[Russian_subjects]
+0=Система\Файловая система
+1=Запреты
+2=Пути, каталоги, папки
+
+[nochangemydoc]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=DisablePersonalDirChange
+valtype=REG_DWORD
+valtrue=1
+default=0
+
+[nochangemymusic]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=DisableMyMusicDirChange
+valtype=REG_DWORD
+valtrue=1
+default=0
+
+[nochangemypic]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=DisableMyPicturesDirChange
+valtype=REG_DWORD
+valtrue=1
+default=0
+
+[nochangefavor]
+type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=DisableFavoritesDirChange
+valtype=REG_DWORD
+valtrue=1
+default=0

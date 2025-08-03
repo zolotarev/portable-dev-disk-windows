@@ -1,0 +1,25 @@
+RamCopy plugin for Total Commander 
+----------------------------------
+
+Version: 1.3
+Created: Summer, Digital Raptors © 2004
+e-mail: summr@freemail.hu
+
+Requires TotalCommander v5.50 or later!
+
+Installation
+------------
+
+1) Copy RamCopy.wfx and *.rcl language files to a folder of your choice, best is Total Commander folder.
+2) From Total Commander's main menu, select Configuration -> Operation -> FS-Plugins
+3) In the popup box press 'Add', locate and select RamCopy.wfx and press OK.
+
+Use of the plugin
+-----------------
+
+The plugin especially can be used to copy or move of the large files and directories through of the complete free physical RAM. It spares the disc from the continuous 'grinding' (at move or copy within same disc). It is often faster than the traditional method. 
+On one or both panel must be go into the Network Neighborhood -> RamCopy item. 
+After this it can be seen the all drivers as subdirectories, and the 'Settings ...' (depending on your chosen language) file, on which we push the Enter and reach the settings of plugin.
+After this we haven’t other work, only we find the suitable files or directories and give orders to copy (F5) or move (F6).
+Besides the more important operations of the files and directories can be used on the virtual panel, too.
+At the settings can be give the percentage of the RAM used by the plugin and free physical RAM during copy or move, and the language file which used by the plugin.

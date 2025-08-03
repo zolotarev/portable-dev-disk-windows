@@ -1,0 +1,23 @@
+[Messages]
+0=
+1=
+
+[Mainform]
+0=Paths Manager
+1=File
+2=Exit
+3=View
+4=Options
+5=Settings
+6=?
+7=Help
+8=About
+
+[Settform]
+0=Main settings
+1=Option 1
+2=Ok
+3=Cancel
+
+[Aboutform]
+0=Ok

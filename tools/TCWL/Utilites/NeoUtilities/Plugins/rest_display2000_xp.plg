@@ -1,0 +1,64 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=ME,2000,XP,2003
+objects=keyb,ani
+,disp
+flags=
+Languages=english,russian 
+
+[english]
+name=Display 2000, XP
+info=
+keyb_title=Hide the Keyboard Navigation Settings
+keyb_info=This restriction disables the "Hide keyboard navigation indicators until I use the ALT key" option in the Display Control Panel.
+ani_title=Restrict Changes to Animation Settings
+ani_info=This restriction prevents users from selecting the option to animate the movement of windows and menus.
+disp_title=Display: effects
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+2=Desktop
+
+[Russian]
+name=Дисплей 2000, XP
+info=
+keyb_title=Заблокировать настройку клавиатуры
+keyb_info=Этот параметр блокирует настройку "Скрывать указатели вызова с клавиатуры до нажатия <Alt>" на вкладке "Эффекты"
+ani_title=Заблокировать настройку "Видеоэффекты для меню и подсказок"
+ani_info=Анимационные эффекты для окон, меню и списков созданы для разнообразия работы пользователя, но могут и раздражать или просто отвлекать от работы. К анимационным эффектам, к примеру, относятся затенение и развертывание меню с эффектами взрыва или соскальзывания. Пункт "Видеоэффекты для меню и подсказок", отвечающее за включенное или выключенное состояние эффектов анимации, находится на странице Эффекты приложения настройки "Экрана".
+disp_title=Вкладка "Эффекты"
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+2=Рабочий Стол
+
+[keyb]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoChangeKeyboardNavigationIndicators
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[ani]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer
+ValName=NoChangeAnimation
+valtype=REG_DWORD
+ValTrue=1
+valfalse=0
+Default=0
+
+[disp]
+Type=button
+run=control.exe desk.cpl,,4
+runXP=control.exe desk.cpl,,3

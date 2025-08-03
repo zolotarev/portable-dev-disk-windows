@@ -1,0 +1,1 @@
+{"category":"ポート転送","command.restart":"転送システムの再起動","command.showLog":"ログの表示","description":"転送ローカル ポートにインターネット経由でアクセスできるようにします。","displayName":"ローカル トンネル ポート 転送"}

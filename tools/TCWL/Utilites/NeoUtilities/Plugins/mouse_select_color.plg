@@ -1,0 +1,42 @@
+[main]
+version=2.11
+date=21.05.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=selectcolor
+languages=english,russian 
+flags=
+
+[english]
+name=Change the Link Color of Active Files and Folders
+selectcolor_title=Link Color of Active Files and Folders (RGB)
+selectcolor_info=This setting controls the color of the active file or folder when using the web view (single-click) display method. set it to equal an RGB color value. For example red is "255 0 0" and the default blue is "0 0 255".
+restrictions=Restart Explorer for the change to take effect.
+
+[english_subjects]
+0=System\Explorer
+1=Colors
+2=Mouse
+
+[russian]
+name=Изменение цвета файла при подведении мыши
+selectcolor_title=Цвет файла при подведении мыши
+selectcolor_info=Если в Проводнике используется веб-вид (начиная с Windows Me, этот стиль стоит по умолчанию), то при подведении курсора мыши к значку и имени файла или папки изменяется цвет текста. По умолчанию этот цвет совпадает с цветом выделенного файла. Можно задать другой цвет, отличающийся от цвета выделенного файла. Данный параметр должен содержать цвет в формате RRR GGG BBB, который является комбинацией трех цветов: красного, зеленого и голубого (например, 255 0 0).
+Ниже приводится список некоторых цветов: красный - 255 0 0, желтый - 255 255 0, зеленый - 0 255 0, голубой - 0 255 255, синий - 0 0 255, сиреневый - 255 0 255.
+restrictions=Требуется перезагрузка Проводника.
+
+[russian_subjects]
+0=Система\Проводник
+1=Цвета
+2=Мышь
+
+[selectcolor]
+Type=edit
+rootkey=HKEY_CURRENT_USER
+keypath=\Control Panel\Colors
+ValName=HotTrackingColor
+width=80
+delete_value_if_empty=1
+defaultXP=0 0 128
+default=0 0 128
+color=1

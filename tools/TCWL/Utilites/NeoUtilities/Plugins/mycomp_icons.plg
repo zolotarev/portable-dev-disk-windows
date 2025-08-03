@@ -1,0 +1,207 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=DelegateFolders,recycled,Admin,Cp,Fonts,NetConn,Printers,Programs,Scanners,Scheduled,StartMenu,TempIE
+Briefcase,History,inbox,Network,MyComputer,MyDocs,NetComp,Web
+languages=english,russian 
+
+[english]
+name=Change My computer Icon Visibility
+info=This tweak allows you to control which icons are visible on My computer. By modifying the my computer namespace you can add and remove special icons including My Computer, Inbox and Recycle Bin. Note: Not all icons can be successfully placed on your desktop. Right-click on the icon to display the options available.
+DelegateFolders_title=Show Delegate Folders in My Computer
+recycled_title=Show Recycled in My Computer
+Briefcase_title=Show Briefcase in My Computer
+Cp_title=Show Control Panel in My Computer
+Fonts_title=Show Fonts in My Computer
+History_title=Show History in My Computer
+inbox_title=Show Inbox in My Computer
+Network_title=Show History in My Computer
+MyComputer_title=Show My Computer in My Computer
+MyDocs_title=Show My Documents in My Computer
+NetComp_title=Show Network Computers in My Computer
+NetConn_title=Show Network Connections in My Computer
+Printers_title=Show Printers and Faxes in My Computer
+Programs_title=Show Programs Folder in My Computer
+Scanners_title=Show Scanners and Cameras in My Computer
+Scheduled_title=Show Scheduled Tasks in My Computer
+StartMenu_title=Show Start Menu Folder in My Computer
+TempIE_title=Show Temporary Internet Files in My Computer
+Web_title=Show Web Folders in My Computer
+admin_title=Show Administrative Tools in My Computer
+
+[english_subjects]
+0=System\Explorer
+1=Paths
+2=Icons
+
+[russian]
+name=Добавление системных иконок в Мой компьютер
+info=Этот плагин поможет востановить утерянные и добавить новые стандартные иконки в Мой компьютер.
+DelegateFolders_title=Показывать папки общих документов в "Моем компьютере"
+DelegateFolders_info=Этот параметр определяет отображение папок "Мои документы", "Общие документы" и т.д. в Моем кмпьютере.
+recycled_title=Показывать иконку Корзина в Мой компьютер
+Briefcase_title=Показывать иконку Портфель в Мой компьютер
+Cp_title=Показывать иконку Панель Управления в Мой компьютер
+Fonts_title=Показывать иконку Шрифты в Мой компьютер
+History_title=Показывать иконку Журнал в Мой компьютер
+inbox_title=Показывать иконку Входящие в Мой компьютер
+Network_title=Показывать иконку Сеть Microsoft в Мой компьютер
+MyComputer_title=Показывать иконку Мой компьютер в Мой компьютер
+MyDocs_title=Показывать иконку Мои документы в Мой компьютер
+NetComp_title=Показывать иконку Сеть в Мой компьютер
+NetConn_title=Показывать иконку Сетевые подключения в Мой компьютер
+Printers_title=Показывать иконку Принтеры и Факсы в Мой компьютер
+Programs_title=Показывать иконку Программы в Мой компьютер
+Scanners_title=Показывать иконку Сканеры и камеры в Мой компьютер
+Scheduled_title=Показывать иконку Назначенные задания в Мой компьютер
+StartMenu_title=Показывать иконку Меню пуск в Мой компьютер
+TempIE_title=Показывать иконку Временные файлы интернет в Мой компьютер
+Web_title=Показывать иконку Web в Мой компьютер
+admin_title=Показывать иконку Административные утилиты в Мой компьютер
+
+[russian_subjects]
+0=Система\Проводник
+1=Пути, каталоги, папки
+2=Иконки
+
+[DelegateFolders]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\DelegateFolders\{59031a47-3f72-44a7-89c5-5595fe6b30ee}
+delete_key=0
+default=1
+
+[recycled]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{645FF040-5081-101B-9F08-00AA002F954E}
+delete_key=0
+default=0
+
+[admin]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524153}
+delete_key=0
+default=0
+
+[Briefcase]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{85BBD92O-42A0-1O69-A2E4-08002B30309D}
+delete_key=0
+default=0
+
+[Cp]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{21EC2O2O-3AEA-1O69-A2DD-08002b30309d}
+delete_key=0
+default=1
+
+[Fonts]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{D20EA4E1-3957-11d2-A40B-0C5020524152}
+delete_key=0
+default=0
+
+[History]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{FF393560-C2A7-11CF-BFF4-444553540000}
+delete_key=0
+default=0
+
+[inbox]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{00020D75-0000-0000-C000-000000000046}
+delete_key=0
+default=0
+
+[Network]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{00028B00-0000-0000-C000-000000000046}
+delete_key=0
+default=0
+
+[MyComputer]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{20D04FE0-3AEA-1069-A2D8-08002B30309D}
+delete_key=0
+default=0
+
+[MyDocs]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{450D8FBA-AD25-11D0-98A8-0800361B1103}
+delete_key=0
+default=0
+
+[NetComp]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{1f4de370-d627-11d1-ba4f-00a0c91eedba}
+delete_key=0
+default=0
+
+[NetConn]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{7007ACC7-3202-11D1-AAD2-00805FC1270E}
+delete_key=0
+default=0
+
+[Printers]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{2227A280-3AEA-1069-A2DE-08002B30309D}
+delete_key=0
+default=0
+
+[Programs]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{7be9d83c-a729-4d97-b5a7-1b7313c39e0a}
+delete_key=0
+default=0
+
+[Scanners]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{E211B736-43FD-11D1-9EFB-0000F8757FCD}
+delete_key=0
+default=0
+
+[Scheduled]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{D6277990-4C6A-11CF-8D87-00AA0060F5BF}
+delete_key=0
+default=0
+
+[StartMenu]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{48e7caab-b918-4e58-a94d-505519c795dc}
+delete_key=0
+default=0
+
+[TempIE]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{7BD29E00-76C1-11CF-9DD0-00A0C9034933}
+delete_key=0
+default=0
+
+[Web]
+type=checkbox
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace\{BDEADF00-C265-11d0-BCED-00A0C90AB50F}
+delete_key=0
+default=0

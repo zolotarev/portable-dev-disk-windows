@@ -1,0 +1,25 @@
+*****************************************************************
+***              SpecialChar AkelPad plugin v1.8              ***
+*****************************************************************
+
+2008 Shengalts Aleksander aka Instructor (Shengalts@mail.ru)
+
+
+*** Description ***
+
+Shows and highlights special characters (space, tabulation,
+new line, vertical tabulation, form-feed, null character).
+
+
+*** Functions ***
+
+SpecialChar::Settings
+Settings dialog.
+
+SpecialChar::Main
+Main function for start and stop plugin.
+
+
+*** Requirements ***
+
+AkelPad 3.6.0 or higher

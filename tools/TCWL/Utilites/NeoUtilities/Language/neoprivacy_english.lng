@@ -1,0 +1,32 @@
+[Messages]
+0=Ok
+1=Cancel
+2=Danger!
+3=Do you really restrict run all programms?
+4=You have not indicated nor one program in allowed list! Indicate at least one.
+
+[Mainform]
+0=Privacy manager
+1=File
+2=Exit
+3=Action
+4=Options
+5=Settings
+6=?
+7=Help
+8=About
+
+[Settform]
+0=Main settings
+1=Option 1
+2=Ok
+3=Cancel
+
+[Aboutform]
+0=Ok
+
+[Descriptions]
+bsSkinCheckRadioBox1=Hide Control Panel on Start Menu
+bsSkinCheckRadioBox1_hint=This setting allows you to hide the Control Panel options from the Start Menu.
+bsSkinCheckRadioBox2=Hide Control Panel on Start Menu (All users)
+bsSkinCheckRadioBox2_hint=This setting allows you to hide the Control Panel options from the Start Menu.

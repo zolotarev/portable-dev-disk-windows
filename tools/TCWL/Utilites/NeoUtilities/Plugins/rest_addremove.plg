@@ -1,0 +1,149 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=NT,2000,XP,2003
+objects=hideaddremove,noremovepage,noaddpage,nosetuppage,noaddfromcd,noaddfromint,noaddfromnet,noservices,nosupportinfo,button
+flags=
+Languages=english,russian 
+
+[english]
+name=Add or Remove Programs
+info=These restrictions apply to the Add/Remove Programs feature of Control Panel. They allow you to entirely or individually disable components.
+hideaddremove_title=Disable Add/Remove Programs
+noremovepage_title=Disable Change and Remove Programs
+noaddpage_title=Disable Add Programs
+nosetuppage_title=Disable Windows Components Wizard
+noaddfromcd_title=Hide "Add a program from CD-ROM or disk" option
+noaddfromint_title=Hide "Add programs from Microsoft" option
+noaddfromnet_title=Hide "Add programs from your network" option
+noservices_title=Go directly to Windows Components Wizard
+nosupportinfo_title=Disable Support Information
+button_title=Add/Remove Programs
+
+[english_subjects]
+0=System\Control Panel
+1=Restrictions\Control Panel
+
+[Russian]
+name=Установка/Удаление программ
+info=
+hideaddremove_title=Скрытие апплета Установка и удаление программ
+hideaddremove_info=При включении этого параметра пользователь не может воспользоваться апплетом Панели управления "Установка и удаление программ".
+noremovepage_title=Запретить Изменение или удаление программ
+noremovepage_info=Скрывает вкладку Изменение или удаление программ в апплете Установка и удаление программ.
+noaddpage_title=Запретить Добавление Программ
+noaddpage_info=Cкрывает вкладку Установка программ в апплете Установка и удаление программ.
+nosetuppage_title=Запретить Установку компонентов Windows
+nosetuppage_info=Скрывает вкладку "Установка компонентов Windows"
+noaddfromcd_title=Скрыть раздел Установка программы с CD-ROM или дискеты
+noaddfromcd_info=Скрывает раздел Установка программы с CD-ROM или дискеты.
+noaddfromint_title=Скрыть раздел Установка программы от Майкрософт
+noaddfromint_info=Скрывает раздел Установка программы от Майкрософт и кнопку Windows Update на вкладке Установка программ.
+noaddfromnet_title=Спрятать опцию "Добавить программу из Сети"
+noaddfromnet_info=
+noservices_title=Запускать по умолчанию визард компонентов Windows
+noservices_info=
+nosupportinfo_title=Скрыть Сведения о поддержке
+nosupportinfo_info=Некоторые программы, представленные в списке Изменение или удаление программ могут содержать ссылку Чтобы получить сведения о поддержке, щелкните здесь. Чтобы скрыть данную ссылку просто включите данный параметр.
+button_title=Установка/Удаление Программ
+
+[Russian_subjects]
+0=Система\Панель Управления
+1=Запреты\Панель Управления
+
+[hideaddremove]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall
+ValName=NoAddRemovePrograms
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+dbllist=noremovepage,noaddpage,nosetuppage,noaddfromcd,noaddfromint,noaddfromnet,noservices,nosupportinfo
+dblvalue=1
+
+[noremovepage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall
+ValName=NoRemovePage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[noaddpage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall
+ValName=NoAddPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[nosetuppage]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall
+ValName=NoWindowsSetupPage
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[noaddfromcd]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall
+ValName=NoAddFromCDorFloppy
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[noaddfromint]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall
+ValName=NoAddFromInternet
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[noaddfromnet]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall
+ValName=NoAddFromNetwork
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[noservices]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall
+ValName=NoServices
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[nosupportinfo]
+Type=checkbox
+rootkey=HKEY_CURRENT_USER
+rootkeyallusers=HKEY_LOCAL_MACHINE
+keypath=\Software\Microsoft\Windows\CurrentVersion\Policies\Uninstall
+ValName=NoSupportInfo
+valtype=REG_DWORD
+ValTrue=1
+Default=0
+
+[button]
+type=button
+run=control.exe Appwiz.cpl

@@ -1,0 +1,16 @@
+{
+	"Download": "下载",
+	"Downloading": "下载中",
+	"{0}%": "{0}%",
+	"Unpacking": "正在解压",
+	"Installation completed": "安装完成",
+	"Installation successful!": "安装成功！",
+	"Failed to run '${0}' env. The config change may not be applied correctly.": "运行'${0}' env 失败。配置更改可能未正确应用。",
+	"Rich Go language support.": "丰富的 Go 语言支持。",
+	"Run code snippet or code file for multiple languages": "安装后可点击运行代码文件，无需通过命令行运行",
+	"Go Module Explorer": "Go 模块浏览器",
+	"Switching Go version when \"go.goroot\" is set is unsupported.": "当设置了 \"go.goroot\" 时，不支持在此切换 Go 版本。",
+	"Reload Window so that the Go tools can respect the change to GO111MODULE": "重新加载窗口以使 Go 工具能正确反映 GO111MODULE 的变更。",
+	"Reload": "重新加载",
+	"Contributes Go environment variables to the terminal. You can switch Go versions in the settings. It will set GOROOT to the path of the Go distribution that is managed by this extension. This can be disabled in [settings](command:traeGo.openGoHelperSettings).": "向终端提供 Go 环境变量。您可以在设置中切换 Go 版本。它会将 GOROOT 设置为此扩展管理的 Go 发行版的路径。您可以在[设置](command:traeGo.openGoHelperSettings)中禁用此行为。"
+}

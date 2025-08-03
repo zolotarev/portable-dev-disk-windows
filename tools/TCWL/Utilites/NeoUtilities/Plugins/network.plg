@@ -1,0 +1,67 @@
+[main]
+version=2.1
+date=01.04.2004
+author=Copyright @ Kostenjuk Konstatine Vjacheslavovich
+support=95,98,ME,NT,2000,XP,2003
+objects=compname,workgroup,Comment,username
+Languages=english,russian 
+
+[English]
+name=Network settings
+username_title=User name
+compname_title=Computer name
+workgroup_title=Workgroup
+comment_title=Comment
+
+[Russian]
+name=Сетевые настройки
+username_title=Текущий юзверь
+compname_title=Имя компа
+workgroup_title=Рабочая группа
+comment_title=Комментарии
+
+[username]
+type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath95=\Network\Logon
+keypath98=\Network\Logon
+keypathME=\Network\Logon
+keypath=\SYSTEM\CurrentControlSet\Services\VxD\MSTCP
+ValName=username
+
+[compname]
+type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SYSTEM\CurrentControlSet\Control\ComputerName\ComputerName
+ValName=ComputerName
+
+[workgroup]
+type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath95=\System\CurrentControlSet\Services\VxD\VNETSUP
+keypath98=\System\CurrentControlSet\Services\VxD\VNETSUP
+keypathME=\System\CurrentControlSet\Services\VxD\VNETSUP
+ValName95=Workgroup
+ValName98=Workgroup
+ValNameME=Workgroup
+ValName=DefaultDomainName
+
+[comment]
+type=edit
+rootkey=HKEY_LOCAL_MACHINE
+keypath=\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+keypath95=\System\CurrentControlSet\Services\VxD\VNETSUP
+keypath98=\System\CurrentControlSet\Services\VxD\VNETSUP
+keypathME=\System\CurrentControlSet\Services\VxD\VNETSUP
+ValName=
+ValName95=Comment
+ValName98=Comment
+ValNameME=Comment
+
+[russian_subjects]
+0=Система\Сеть
+1=Информация
+[english_subjects]
+0=System\Network
+1=Information
