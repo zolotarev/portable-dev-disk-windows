@@ -1,4 +1,5 @@
 {
-  "AI Usage Limit": "本日のAIコード補完の使用制限に達しました",
-  "AI Region Limit": "現在の地域ではAIコード補完をご利用いただけません"
+    "Today's AI code completion usage has reached its limits": "本日のAIコード補完の使用制限に達しました",
+    "AI code completion is not available in the current region now.": "現在の地域ではAIコード補完をご利用いただけません",
+    "Your session has expired due to a password change. Please log in again to continue.": "アカウントのパスワードが変更されたため、現在のセッションは無効になりました。続行するには再度ログインしてください。"
 }

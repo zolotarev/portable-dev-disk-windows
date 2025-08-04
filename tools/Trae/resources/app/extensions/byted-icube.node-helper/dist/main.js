@@ -74,12 +74,12 @@ var require_package = __commonJS({
       scripts: {
         clean: "rm -rf ./dist/* && rm -rf ./out/* && rm -rf ./bin/* && rm *.vsix",
         package: "npx vsce package",
-        "vscode:prepublish": "npm run compile",
+        "vscode:prepublish": "npm run build",
         bundle: "node build.js",
         "bundle-dev": "npm run bundle -- --sourcemap",
         "bundle-watch": "npm run bundle -- --sourcemap --watch",
         "test-compile": "tsc -p ./",
-        compile: "npm run bundle",
+        build: "npm run bundle",
         watch: "tsc -watch -p ./",
         test: "npm run test-compile && mocha --timeout 5000 ./out/test",
         lint: "gts lint src test",
@@ -47355,29 +47355,15 @@ function checkConfigIsEnabled() {
 
 // src/main.ts
 var vscode13 = require("vscode");
-function shouldExit() {
-  const participants = [
-    {
-      shouldExit: () => !checkConfigIsEnabled(),
-      reason: "icube config is disabled"
-    }
-  ];
-  for (const p of participants) {
-    if (p.shouldExit()) {
-      outputChannel.appendLine(p.reason);
-      return true;
-    }
-  }
-  return false;
-}
 async function activate(ctx) {
-  if (shouldExit()) {
-    return;
-  }
   setEnvironmentVariableCollection(ctx.environmentVariableCollection);
   const commandCenter = new iCubeCommandCenter(ctx);
   ctx.subscriptions.push(commandCenter);
-  ctx.subscriptions.push(vscode13.traeGuide.registerLanguageAdapter("node", commandCenter));
+  if (checkConfigIsEnabled()) {
+    ctx.subscriptions.push(vscode13.traeGuide.registerLanguageAdapter("node", commandCenter));
+  } else {
+    outputChannel.info("icube config is disabled");
+  }
   setWorkspaceState(ctx.workspaceState);
   setGlobalState(ctx.globalState);
   setRealWorkspaceState(ctx.workspaceState);

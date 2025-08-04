@@ -12644,14 +12644,18 @@ class EnvExtApis {
         this.onProgress = this._onProgress.event;
         this.onChanged = this._onChanged.event;
         this.refreshState = locator_1.ProgressReportStage.idle;
-        this._disposables.push(this._onProgress, this._onChanged, this.envExtApi?.onDidChangeEnvironments?.((e) => this.onDidChangeEnvironments(e)), this.envExtApi?.onDidChangeEnvironment?.((e) => {
+        this._disposables.push(this._onProgress, this._onChanged);
+        const dispose1 = this.envExtApi?.onDidChangeEnvironments?.((e) => this.onDidChangeEnvironments(e));
+        dispose1 && this._disposables.push(dispose1);
+        const dispose2 = this.envExtApi?.onDidChangeEnvironment?.((e) => {
             this._onChanged.fire({
                 type: fileSystemWatcher_1.FileChangeType.Changed,
                 searchLocation: e.uri,
                 old: e.old ? toPythonEnvInfo(e.old) : undefined,
                 new: e.new ? toPythonEnvInfo(e.new) : undefined,
             });
-        }));
+        });
+        dispose2 && this._disposables.push(dispose2);
     }
     getRefreshPromise(_options) {
         return this._refreshPromise?.promise;
@@ -12667,7 +12671,7 @@ class EnvExtApis {
         this._refreshPromise = (0, async_1.createDeferred)();
         setImmediate(async () => {
             try {
-                await this.envExtApi.refreshEnvironments(undefined);
+                await this.envExtApi?.refreshEnvironments(undefined);
                 this._refreshPromise?.resolve();
             }
             catch (error) {
@@ -12717,14 +12721,14 @@ class EnvExtApis {
         if (envPath === undefined) {
             return undefined;
         }
-        const pythonEnv = await this.envExtApi.resolveEnvironment(vscode_1.Uri.file(envPath));
+        const pythonEnv = await this.envExtApi?.resolveEnvironment(vscode_1.Uri.file(envPath));
         if (pythonEnv) {
             return this.addEnv(pythonEnv);
         }
         return undefined;
     }
     dispose() {
-        this._disposables.forEach((d) => d.dispose());
+        this._disposables.forEach((d) => d?.dispose());
     }
     onDidChangeEnvironments(e) {
         e.forEach((item) => {
@@ -15730,6 +15734,7 @@ const pythonVersion_1 = __webpack_require__(25211);
 const install_1 = __webpack_require__(75626);
 const env_1 = __webpack_require__(81449);
 const uv_1 = __webpack_require__(34290);
+const utils_1 = __webpack_require__(37611);
 function isInterpreterQuickPickItem(item) {
     return 'interpreter' in item;
 }
@@ -15837,8 +15842,11 @@ let iCubeCommandCenter = class iCubeCommandCenter extends base_1.BaseInterpreter
                 if (result) {
                     const suggestions = this._getItems(wkspace, undefined, { showCreateEnvironment: false });
                     const { path } = result;
-                    const version = suggestions.find((s) => s.path === path)?.interpreter?.version?.raw || '';
-                    return { binpath: path, version: version, label: `Python ${version}` };
+                    const t = suggestions.find((s) => s.path === path);
+                    const version = t?.interpreter?.version?.raw || '';
+                    if (version) {
+                        return { binpath: path, version: version, label: `Python ${version}` };
+                    }
                 }
             }
         }
@@ -15848,7 +15856,9 @@ let iCubeCommandCenter = class iCubeCommandCenter extends base_1.BaseInterpreter
         const interpreter = await this.interpreterService.getActiveInterpreter(wkspace);
         if (interpreter) {
             const version = interpreter.version?.raw || '';
-            return { binpath: interpreter.path, version: version, label: `Python ${version}` };
+            if (version) {
+                return { binpath: interpreter.path, version: version, label: `Python ${version}` };
+            }
         }
         return undefined;
     }
@@ -15861,7 +15871,7 @@ let iCubeCommandCenter = class iCubeCommandCenter extends base_1.BaseInterpreter
         }
         const wkspace = targetConfig[0].folderUri;
         const suggestions = this._getItems(wkspace, undefined, { showCreateEnvironment: true });
-        const result = [
+        let result = [
             ...suggestions.map((s) => ({
                 binpath: s.path,
                 label: s.label,
@@ -15880,8 +15890,9 @@ let iCubeCommandCenter = class iCubeCommandCenter extends base_1.BaseInterpreter
                 }
             }
         }
+        result = result.filter(v => Boolean(v.version));
         result.sort((a, b) => {
-            if (a.version === undefined || b.version === undefined) {
+            if (!a.version || !b.version) {
                 return 0;
             }
             return semver.compare(b.version, a.version);
@@ -16094,29 +16105,33 @@ let iCubeCommandCenter = class iCubeCommandCenter extends base_1.BaseInterpreter
         const result = [
             {
                 id: 'ms-python.python',
-                name: 'Python',
                 description: vscode_1.l10n.t('Python language support with extension access points for IntelliSense, Debugging, linting, formatting, refactoring, unit tests, and more.'),
                 required: true,
-                categories: [vscode_1.TraeGuideExtensionCategories.LanguageFeatures, vscode_1.TraeGuideExtensionCategories.Debuggers],
-                iconUri: vscode.Uri.joinPath(this.extensionContext.extensionUri, `icon.png`),
             },
         ];
         if (!vscode.icube.initInfo?.iCubeApp?.guideOptions?.mockDefaultPyBehavior) {
             result.push({
                 id: 'detachhead.basedpyright',
-                name: 'BasedPyright',
                 description: vscode_1.l10n.t('Static type checking for Python'),
                 required: false,
                 default: true,
-                categories: [vscode_1.TraeGuideExtensionCategories.LanguageFeatures],
-                iconUri: vscode.Uri.joinPath(this.extensionContext.extensionUri, `extension-images/detachhead.basedpyright.png`),
                 whenNotInstalled: ['ms-pyright.pyright']
             });
         }
         return result;
     }
     async activate() {
-        this.disposables.push(vscode.traeGuide.registerLanguageAdapter('python', this));
+        if ((0, utils_1.checkConfigIsEnabled)()) {
+            const config = this.workspaceService.getConfiguration('python');
+            const defaultInterpreterPathValue = config.get('defaultInterpreterPath');
+            if (defaultInterpreterPathValue && defaultInterpreterPathValue !== 'python') {
+                vscode.traeGuide.setLanguageEnableStatus('python', {
+                    enabled: false,
+                    reason: vscode.l10n.t('Switching Python version when "python.defaultInterpreterPath" is set is unsupported.')
+                });
+            }
+            this.disposables.push(vscode.traeGuide.registerLanguageAdapter('python', this));
+        }
     }
     async _pickInterpreter(input, state, filter, params) {
         const preserveOrderWhenFiltering = !!this.interpreterService.refreshPromise;
@@ -126394,7 +126409,7 @@ module.exports = /*#__PURE__*/JSON.parse('[["0","\\u0000",128],["a1","｡",62],[
 /***/ ((module) => {
 
 "use strict";
-module.exports = /*#__PURE__*/JSON.parse('{"name":"python-enhance","displayName":"Python Helper","description":"Python Helper","version":"0.5.9","publisher":"byted-icube","enabledApiProposals":["contribEditorContentMenu","quickPickSortByLabel","testObserver","quickPickItemTooltip","terminalDataWriteEvent","terminalExecuteCommandEvent","codeActionAI","notebookReplDocument","notebookVariableProvider","icube"],"author":{"name":"ByteDance"},"license":"MIT","repository":{"type":"git","url":"https://code.byted.org/ide/vscode-python-enhance"},"icon":"icon.png","galleryBanner":{"color":"#1e415e","theme":"dark"},"engines":{"vscode":"^1.94.0-20240918"},"enableTelemetry":false,"keywords":["python"],"categories":["Programming Languages"],"activationEvents":["workspaceContains:mspythonconfig.json","workspaceContains:pyproject.toml","workspaceContains:Pipfile","workspaceContains:setup.py","workspaceContains:requirements.txt","workspaceContains:manage.py","workspaceContains:app.py","workspaceContains:.venv","workspaceContains:.conda","workspaceContains:*/*.py","workspaceContains:*.py"],"main":"./out/client/extension","l10n":"./l10n","contributes":{"traeGuide":[{"language":"python","displayName":"Python","icon":"python.svg","sdkName":"%python.sdkName%","ext":[".py"],"projectDetectGlob":["requirements.txt","*/requirements.txt","pyproject.toml","*/pyproject.toml","Pipfile"],"shortcuts":[{"type":"settings.navigate","description":"%python.shortcuts.description%","extensionId":"ms-python.python"}]}],"commands":[{"command":"traePythonEnhances.getActiveEnv","title":"Get Active Environment","category":"Python"}]},"scripts":{"vscode:prepublish":"gulp clean && gulp prePublishBundle","package":"gulp clean && gulp prePublishBundle && vsce package -o ms-python-insiders.vsix","prePublish":"gulp clean && gulp prePublishNonBundle","compile":"tsc -watch -p ./","compileApi":"node ./node_modules/typescript/lib/tsc.js -b ./pythonExtensionApi/tsconfig.json","compiled":"deemon npm run compile","kill-compiled":"deemon --kill npm run compile","checkDependencies":"gulp checkDependencies","test":"node ./out/test/standardTest.js && node ./out/test/multiRootTest.js","test:unittests":"mocha --config ./build/.mocha.unittests.json","test:unittests:cover":"nyc --no-clean --nycrc-path ./build/.nycrc mocha --config ./build/.mocha.unittests.json","test:functional":"mocha --require source-map-support/register --config ./build/.mocha.functional.json","test:functional:perf":"node --inspect-brk ./node_modules/mocha/bin/_mocha --require source-map-support/register --config ./build/.mocha.functional.perf.json","test:functional:memleak":"node --inspect-brk ./node_modules/mocha/bin/_mocha --require source-map-support/register --config ./build/.mocha.functional.json","test:functional:cover":"nyc --no-clean --nycrc-path ./build/.nycrc mocha --require source-map-support/register --config ./build/.mocha.functional.json","test:cover:report":"nyc --nycrc-path ./build/.nycrc  report --reporter=text --reporter=html --reporter=text-summary --reporter=cobertura","testDebugger":"node ./out/test/testBootstrap.js ./out/test/debuggerTest.js","testDebugger:cover":"nyc --no-clean --use-spawn-wrap --nycrc-path ./build/.nycrc --require source-map-support/register node ./out/test/debuggerTest.js","testSingleWorkspace":"node ./out/test/testBootstrap.js ./out/test/standardTest.js","testSingleWorkspace:cover":"nyc --no-clean --use-spawn-wrap --nycrc-path ./build/.nycrc --require source-map-support/register node ./out/test/standardTest.js","preTestJediLSP":"node ./out/test/languageServers/jedi/lspSetup.js","testJediLSP":"node ./out/test/languageServers/jedi/lspSetup.js && cross-env CODE_TESTS_WORKSPACE=src/test VSC_PYTHON_CI_TEST_GREP=\'Language Server:\' node ./out/test/testBootstrap.js ./out/test/standardTest.js && node ./out/test/languageServers/jedi/lspTeardown.js","testMultiWorkspace":"node ./out/test/testBootstrap.js ./out/test/multiRootTest.js","testPerformance":"node ./out/test/testBootstrap.js ./out/test/performanceTest.js","testSmoke":"cross-env INSTALL_JUPYTER_EXTENSION=true \\"node ./out/test/smokeTest.js\\"","testInsiders":"cross-env VSC_PYTHON_CI_TEST_VSC_CHANNEL=insiders INSTALL_PYLANCE_EXTENSION=true TEST_FILES_SUFFIX=insiders.test CODE_TESTS_WORKSPACE=src/testMultiRootWkspc/smokeTests \\"node ./out/test/standardTest.js\\"","lint-staged":"node gulpfile.js","lint":"eslint  src build pythonExtensionApi","lint-fix":"eslint --fix src build pythonExtensionApi gulpfile.js","format-check":"prettier --check \'src/**/*.ts\' \'build/**/*.js\' \'.github/**/*.yml\' gulpfile.js","format-fix":"prettier --write \'src/**/*.ts\' \'build/**/*.js\' \'.github/**/*.yml\' gulpfile.js","clean":"gulp clean","addExtensionPackDependencies":"gulp addExtensionPackDependencies","updateBuildNumber":"gulp updateBuildNumber","verifyBundle":"gulp verifyBundle","webpack":"webpack","watch":"npm run compile"},"dependencies":{"@iarna/toml":"^2.2.5","@vscode/extension-telemetry":"npm:@byted-icube/vscode-telemetry@0.9.8","arch":"^2.1.0","fs-extra":"^11.2.0","glob":"^7.2.0","iconv-lite":"^0.6.3","inversify":"^6.0.2","jsonc-parser":"^3.0.0","lodash":"^4.17.21","minimatch":"^5.0.1","node-stream-zip":"^1.15.0","reflect-metadata":"^0.2.2","rxjs":"^6.5.4","rxjs-compat":"^6.6.7","semver":"^7.5.2","stack-trace":"0.0.10","sudo-prompt":"^9.2.1","tmp":"^0.0.33","uint64be":"^3.0.0","unicode":"^14.0.0","vscode-debugprotocol":"^1.28.0","vscode-jsonrpc":"^9.0.0-next.5","vscode-languageclient":"^10.0.0-next.12","vscode-tas-client":"^0.1.84","which":"^2.0.2","winreg":"^1.2.4","@byted-icube/download":"^0.2.5"},"devDependencies":{"@istanbuljs/nyc-config-typescript":"^1.0.2","@types/bent":"^7.3.0","@types/chai":"^4.1.2","@types/chai-arrays":"^2.0.0","@types/chai-as-promised":"^7.1.0","@types/fs-extra":"^11.0.4","@types/glob":"^7.2.0","@types/lodash":"^4.14.104","@types/mocha":"^9.1.0","@types/node":"^22.5.0","@types/semver":"^5.5.0","@types/shortid":"^0.0.29","@types/sinon":"^17.0.3","@types/stack-trace":"0.0.29","@types/tmp":"^0.0.33","@types/which":"^2.0.1","@types/winreg":"^1.2.30","@types/xml2js":"^0.4.2","@typescript-eslint/eslint-plugin":"^6.21.0","@typescript-eslint/parser":"^6.21.0","@vscode/test-electron":"^2.3.8","@vscode/vsce":"^2.27.0","bent":"^7.3.12","chai":"^4.1.2","chai-arrays":"^2.0.0","chai-as-promised":"^7.1.1","copy-webpack-plugin":"^9.1.0","cross-env":"^7.0.3","cross-spawn":"^6.0.5","del":"^6.0.0","eslint":"^8.57.1","eslint-config-prettier":"^8.3.0","eslint-plugin-import":"^2.31.0","eslint-plugin-jsx-a11y":"^6.3.1","eslint-plugin-no-only-tests":"^3.3.0","eslint-plugin-react":"^7.20.3","eslint-plugin-react-hooks":"^4.0.0","expose-loader":"^3.1.0","flat":"^5.0.2","get-port":"^5.1.1","gulp":"^5.0.0","gulp-typescript":"^5.0.0","mocha":"^11.1.0","mocha-junit-reporter":"^2.0.2","mocha-multi-reporters":"^1.1.7","node-has-native-dependencies":"^1.0.2","node-loader":"^1.0.2","node-polyfill-webpack-plugin":"^1.1.4","nyc":"^15.0.0","prettier":"^2.0.2","rewiremock":"^3.13.0","shortid":"^2.2.8","sinon":"^18.0.0","source-map-support":"^0.5.12","ts-loader":"^9.2.8","ts-mockito":"^2.5.0","ts-node":"^10.7.0","tsconfig-paths-webpack-plugin":"^3.2.0","typemoq":"^2.1.0","typescript":"~5.2","uuid":"^8.3.2","webpack":"^5.76.0","webpack-bundle-analyzer":"^4.5.0","webpack-cli":"^4.9.2","webpack-fix-default-import-plugin":"^1.0.3","webpack-merge":"^5.8.0","webpack-node-externals":"^3.0.0","webpack-require-from":"^1.8.6","worker-loader":"^3.0.8","yargs":"^15.3.1"}}');
+module.exports = /*#__PURE__*/JSON.parse('{"name":"python-enhance","displayName":"Trae: Python Env","description":"Manage Python environment","version":"0.5.10","publisher":"byted-icube","enabledApiProposals":["contribEditorContentMenu","quickPickSortByLabel","testObserver","quickPickItemTooltip","terminalDataWriteEvent","terminalExecuteCommandEvent","codeActionAI","notebookReplDocument","notebookVariableProvider","icube"],"author":{"name":"ByteDance"},"license":"MIT","repository":{"type":"git","url":"https://code.byted.org/ide/vscode-python-enhance"},"icon":"icon.png","galleryBanner":{"color":"#1e415e","theme":"dark"},"engines":{"vscode":"^1.94.0-20240918"},"enableTelemetry":false,"keywords":["python"],"categories":["Programming Languages"],"activationEvents":["workspaceContains:mspythonconfig.json","workspaceContains:pyproject.toml","workspaceContains:Pipfile","workspaceContains:setup.py","workspaceContains:requirements.txt","workspaceContains:manage.py","workspaceContains:app.py","workspaceContains:.venv","workspaceContains:.conda","workspaceContains:*/*.py","workspaceContains:*.py"],"main":"./out/client/extension","l10n":"./l10n","contributes":{"traeGuide":[{"language":"python","displayName":"Python","icon":"python.svg","sdkName":"%python.sdkName%","ext":[".py"],"projectDetectGlob":["requirements.txt","*/requirements.txt","pyproject.toml","*/pyproject.toml","Pipfile"],"shortcuts":[{"type":"settings.navigate","description":"%python.shortcuts.description%","extensionId":"ms-python.python"}]}],"commands":[{"command":"traePythonEnhances.getActiveEnv","title":"Get Active Environment","category":"Python"}]},"scripts":{"vscode:prepublish":"gulp clean && gulp prePublishBundle","build":"gulp clean && gulp prePublishBundle","package":"gulp clean && gulp prePublishBundle && vsce package -o ms-python-insiders.vsix","prePublish":"gulp clean && gulp prePublishNonBundle","compile":"tsc -watch -p ./","compileApi":"node ./node_modules/typescript/lib/tsc.js -b ./pythonExtensionApi/tsconfig.json","compiled":"deemon npm run compile","kill-compiled":"deemon --kill npm run compile","checkDependencies":"gulp checkDependencies","test":"node ./out/test/standardTest.js && node ./out/test/multiRootTest.js","test:unittests":"mocha --config ./build/.mocha.unittests.json","test:unittests:cover":"nyc --no-clean --nycrc-path ./build/.nycrc mocha --config ./build/.mocha.unittests.json","test:functional":"mocha --require source-map-support/register --config ./build/.mocha.functional.json","test:functional:perf":"node --inspect-brk ./node_modules/mocha/bin/_mocha --require source-map-support/register --config ./build/.mocha.functional.perf.json","test:functional:memleak":"node --inspect-brk ./node_modules/mocha/bin/_mocha --require source-map-support/register --config ./build/.mocha.functional.json","test:functional:cover":"nyc --no-clean --nycrc-path ./build/.nycrc mocha --require source-map-support/register --config ./build/.mocha.functional.json","test:cover:report":"nyc --nycrc-path ./build/.nycrc  report --reporter=text --reporter=html --reporter=text-summary --reporter=cobertura","testDebugger":"node ./out/test/testBootstrap.js ./out/test/debuggerTest.js","testDebugger:cover":"nyc --no-clean --use-spawn-wrap --nycrc-path ./build/.nycrc --require source-map-support/register node ./out/test/debuggerTest.js","testSingleWorkspace":"node ./out/test/testBootstrap.js ./out/test/standardTest.js","testSingleWorkspace:cover":"nyc --no-clean --use-spawn-wrap --nycrc-path ./build/.nycrc --require source-map-support/register node ./out/test/standardTest.js","preTestJediLSP":"node ./out/test/languageServers/jedi/lspSetup.js","testJediLSP":"node ./out/test/languageServers/jedi/lspSetup.js && cross-env CODE_TESTS_WORKSPACE=src/test VSC_PYTHON_CI_TEST_GREP=\'Language Server:\' node ./out/test/testBootstrap.js ./out/test/standardTest.js && node ./out/test/languageServers/jedi/lspTeardown.js","testMultiWorkspace":"node ./out/test/testBootstrap.js ./out/test/multiRootTest.js","testPerformance":"node ./out/test/testBootstrap.js ./out/test/performanceTest.js","testSmoke":"cross-env INSTALL_JUPYTER_EXTENSION=true \\"node ./out/test/smokeTest.js\\"","testInsiders":"cross-env VSC_PYTHON_CI_TEST_VSC_CHANNEL=insiders INSTALL_PYLANCE_EXTENSION=true TEST_FILES_SUFFIX=insiders.test CODE_TESTS_WORKSPACE=src/testMultiRootWkspc/smokeTests \\"node ./out/test/standardTest.js\\"","lint-staged":"node gulpfile.js","lint":"eslint  src build pythonExtensionApi","lint-fix":"eslint --fix src build pythonExtensionApi gulpfile.js","format-check":"prettier --check \'src/**/*.ts\' \'build/**/*.js\' \'.github/**/*.yml\' gulpfile.js","format-fix":"prettier --write \'src/**/*.ts\' \'build/**/*.js\' \'.github/**/*.yml\' gulpfile.js","clean":"gulp clean","addExtensionPackDependencies":"gulp addExtensionPackDependencies","updateBuildNumber":"gulp updateBuildNumber","verifyBundle":"gulp verifyBundle","webpack":"webpack","watch":"npm run compile"},"dependencies":{"@iarna/toml":"^2.2.5","@vscode/extension-telemetry":"npm:@byted-icube/vscode-telemetry@0.9.8","arch":"^2.1.0","fs-extra":"^11.2.0","glob":"^7.2.0","iconv-lite":"^0.6.3","inversify":"^6.0.2","jsonc-parser":"^3.0.0","lodash":"^4.17.21","minimatch":"^5.0.1","node-stream-zip":"^1.15.0","reflect-metadata":"^0.2.2","rxjs":"^6.5.4","rxjs-compat":"^6.6.7","semver":"^7.5.2","stack-trace":"0.0.10","sudo-prompt":"^9.2.1","tmp":"^0.0.33","uint64be":"^3.0.0","unicode":"^14.0.0","vscode-debugprotocol":"^1.28.0","vscode-jsonrpc":"^9.0.0-next.5","vscode-languageclient":"^10.0.0-next.12","vscode-tas-client":"^0.1.84","which":"^2.0.2","winreg":"^1.2.4","@byted-icube/download":"^0.2.5"},"devDependencies":{"@istanbuljs/nyc-config-typescript":"^1.0.2","@types/bent":"^7.3.0","@types/chai":"^4.1.2","@types/chai-arrays":"^2.0.0","@types/chai-as-promised":"^7.1.0","@types/fs-extra":"^11.0.4","@types/glob":"^7.2.0","@types/lodash":"^4.14.104","@types/mocha":"^9.1.0","@types/node":"^22.5.0","@types/semver":"^5.5.0","@types/shortid":"^0.0.29","@types/sinon":"^17.0.3","@types/stack-trace":"0.0.29","@types/tmp":"^0.0.33","@types/which":"^2.0.1","@types/winreg":"^1.2.30","@types/xml2js":"^0.4.2","@typescript-eslint/eslint-plugin":"^6.21.0","@typescript-eslint/parser":"^6.21.0","@vscode/test-electron":"^2.3.8","@vscode/vsce":"^2.27.0","bent":"^7.3.12","chai":"^4.1.2","chai-arrays":"^2.0.0","chai-as-promised":"^7.1.1","copy-webpack-plugin":"^9.1.0","cross-env":"^7.0.3","cross-spawn":"^6.0.5","del":"^6.0.0","eslint":"^8.57.1","eslint-config-prettier":"^8.3.0","eslint-plugin-import":"^2.31.0","eslint-plugin-jsx-a11y":"^6.3.1","eslint-plugin-no-only-tests":"^3.3.0","eslint-plugin-react":"^7.20.3","eslint-plugin-react-hooks":"^4.0.0","expose-loader":"^3.1.0","flat":"^5.0.2","get-port":"^5.1.1","gulp":"^5.0.0","gulp-typescript":"^5.0.0","mocha":"^11.1.0","mocha-junit-reporter":"^2.0.2","mocha-multi-reporters":"^1.1.7","node-has-native-dependencies":"^1.0.2","node-loader":"^1.0.2","node-polyfill-webpack-plugin":"^1.1.4","nyc":"^15.0.0","prettier":"^2.0.2","rewiremock":"^3.13.0","shortid":"^2.2.8","sinon":"^18.0.0","source-map-support":"^0.5.12","ts-loader":"^9.2.8","ts-mockito":"^2.5.0","ts-node":"^10.7.0","tsconfig-paths-webpack-plugin":"^3.2.0","typemoq":"^2.1.0","typescript":"~5.2","uuid":"^8.3.2","webpack":"^5.76.0","webpack-bundle-analyzer":"^4.5.0","webpack-cli":"^4.9.2","webpack-fix-default-import-plugin":"^1.0.3","webpack-merge":"^5.8.0","webpack-node-externals":"^3.0.0","webpack-require-from":"^1.8.6","worker-loader":"^3.0.8","yargs":"^15.3.1"}}');
 
 /***/ })
 
@@ -126483,7 +126498,6 @@ const stopWatch = new stopWatch_1.StopWatch();
 const logging_1 = __webpack_require__(61905);
 const logDispose = [];
 (0, logging_1.initializeFileLogging)(logDispose);
-const vscode_1 = __webpack_require__(54980);
 const types_1 = __webpack_require__(54661);
 const types_2 = __webpack_require__(86156);
 const async_1 = __webpack_require__(7855);
@@ -126494,15 +126508,11 @@ const contracts_1 = __webpack_require__(29413);
 const workspace_1 = __webpack_require__(68397);
 const resourceLifecycle_1 = __webpack_require__(51271);
 const persistentState_1 = __webpack_require__(9923);
-const utils_1 = __webpack_require__(37611);
 durations.codeLoadingTime = stopWatch.elapsedTime;
 let activatedServiceContainer;
 async function activate(context) {
     let isFirstSession;
     try {
-        if (!(0, utils_1.checkConfigIsEnabled)()) {
-            return false;
-        }
         isFirstSession = context.globalState.get(persistentState_1.GLOBAL_PERSISTENT_KEYS, []).length === 0;
         (0, logging_1.traceLog)(isFirstSession, '首次访问');
         const workspaceService = new workspace_1.WorkspaceService();
@@ -126577,21 +126587,8 @@ async function activateUnsafe(context, startupStopWatch, startupDurations) {
     return activationPromise;
 }
 async function handleError(ex, startupDurations) {
-    notifyUser("Extension activation failed, run the 'Developer: Toggle Developer Tools' command for more information.");
     (0, logging_1.traceError)('extension activation failed', ex);
     console.log(ex, startupDurations, activatedServiceContainer);
-}
-function notifyUser(msg) {
-    try {
-        let appShell = vscode_1.window;
-        if (activatedServiceContainer) {
-            appShell = activatedServiceContainer.get(types_1.IApplicationShell);
-        }
-        appShell.showErrorMessage(msg).ignoreErrors();
-    }
-    catch (ex) {
-        (0, logging_1.traceError)('Failed to Notify User', ex);
-    }
 }
 
 })();

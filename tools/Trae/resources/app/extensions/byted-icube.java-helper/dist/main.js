@@ -101,12 +101,12 @@ var require_package = __commonJS({
       scripts: {
         clean: "rm -rf ./dist/* && rm -rf ./out/* && rm -rf ./bin/* && rm *.vsix",
         package: "npx vsce package",
-        "vscode:prepublish": "npm run compile",
+        "vscode:prepublish": "npm run build",
         bundle: "esbuild src/main.ts --bundle --outdir=dist --external:vscode --external:electron --format=cjs --platform=node",
         "bundle-dev": "npm run bundle -- --sourcemap",
         "bundle-watch": "npm run bundle -- --sourcemap --watch",
         "test-compile": "tsc -p ./",
-        compile: "npm run bundle",
+        build: "npm run bundle",
         watch: "tsc -watch -p ./",
         test: "npm run test-compile && mocha --timeout 5000 ./out/test",
         lint: "gts lint src test",
@@ -48553,20 +48553,14 @@ var iCubeCommandCenter = class {
   getExtensionsToInstall() {
     return [{
       id: "vscjava.vscode-java-pack",
-      name: "Extension Pack for Java",
       description: import_vscode2.l10n.t("Popular extensions for Java development that provides Java IntelliSense, debugging, testing, Maven/Gradle support, project management and more."),
       required: true,
-      iconUri: import_vscode2.Uri.joinPath(this.ctx.extensionUri, "media/vscjava.vscode-java-pack.png"),
-      categories: [import_vscode2.TraeGuideExtensionCategories.ExtensionPacks],
       whenNotInstalled: ["ASF.apache-netbeans-java", "Oracle.oracle-java"]
     }, {
       id: "vmware.vscode-boot-dev-pack",
-      name: "Spring Boot Extension Pack",
       description: import_vscode2.l10n.t("A collection of extensions for developing Spring Boot applications"),
       required: true,
-      iconUri: import_vscode2.Uri.joinPath(this.ctx.extensionUri, "media/vmware.vscode-boot-dev-pack.png"),
-      forFrameworks: ["spring-boot" /* SpringBoot */],
-      categories: [import_vscode2.TraeGuideExtensionCategories.ExtensionPacks]
+      forFrameworks: ["spring-boot" /* SpringBoot */]
     }];
   }
   createCommand(id, key, method, options) {

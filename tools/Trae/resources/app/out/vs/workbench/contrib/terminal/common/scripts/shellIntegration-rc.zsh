@@ -75,11 +75,15 @@ if [ -n "${VSCODE_ENV_APPEND:-}" ]; then
 	unset VSCODE_ENV_APPEND
 fi
 
-if test -n "${TRAE_AI_SHELL_ID:-}"; then
-	unset RPROMPT RPS1 __vsc_prior_rprompt
-	PS1="(TraeAI-${TRAE_AI_SHELL_ID:-}) %~ [%?] \$ "
-	export GIT_PAGER= PAGER=
-fi
+__trae_reset_prompt() {
+	if [ -n "${TRAE_AI_SHELL_ID:-}" ]; then
+		unset RPROMPT RPS1 __vsc_prior_rprompt
+		PS1="(TraeAI-${TRAE_AI_SHELL_ID:-}) %~ [%?] \$ "
+		export GIT_PAGER= PAGER=
+	fi
+}
+
+__trae_reset_prompt
 
 # Shell integration was disabled by the shell, exit without warning assuming either the shell has
 # explicitly disabled shell integration as it's incompatible or it implements the protocol.
@@ -300,6 +304,8 @@ __vsc_precmd() {
 		__vsc_update_prompt
 	fi
 	__vsc_update_env
+
+	__trae_reset_prompt
 }
 
 __vsc_preexec() {

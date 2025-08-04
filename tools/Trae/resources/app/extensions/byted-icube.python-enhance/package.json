@@ -1,8 +1,8 @@
 {
   "name": "python-enhance",
-  "displayName": "Python Helper",
-  "description": "Python Helper",
-  "version": "0.5.9",
+  "displayName": "Trae: Python Env",
+  "description": "Manage Python environment",
+  "version": "0.5.10",
   "publisher": "byted-icube",
   "enabledApiProposals": [
     "contribEditorContentMenu",
@@ -90,6 +90,7 @@
   },
   "scripts": {
     "vscode:prepublish": "gulp clean && gulp prePublishBundle",
+    "build": "gulp clean && gulp prePublishBundle",
     "package": "gulp clean && gulp prePublishBundle && vsce package -o ms-python-insiders.vsix",
     "prePublish": "gulp clean && gulp prePublishNonBundle",
     "compile": "tsc -watch -p ./",

@@ -16,7 +16,7 @@
   "Remote environment setup completed.": "リモート環境の設定が完了しました。",
   "Failed to connect to \"{0}\". {1}": "'{0}' に接続できません。{1}",
   "Unable to parse install script output. {0}": "インストール スクリプトの出力を解析できませんでした。{0}",
-  "Failed to install Trae server on remote host. Install script exited with code {0}.": "リモート ホストに Trae サーバー をインストールできませんでした。インストール スクリプトが異常終了しました:  {0}。",
+  "Failed to install Trae server on remote host. Install script exited with code {0}.": "リモート ホストに TRAE サーバー をインストールできませんでした。インストール スクリプトが異常終了しました:  {0}。",
   "The operating system is not supported: {0}": "OS が '{0}' をサポートしていません",
   "System version is below the minimum required version. Features may be limited.": "ホストの OS のバージョンが古いため、一部の機能が制限されます。",
   "System check timed out.": "システム検査がタイムアウトしました",

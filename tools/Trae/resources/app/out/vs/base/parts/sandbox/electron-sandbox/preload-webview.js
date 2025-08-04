@@ -1,3 +1,3 @@
 "use strict";(function(){const{ipcRenderer:t,contextBridge:s}=require("electron");function o(e){if(!e||!e.startsWith("vscode:"))throw new Error(`Unsupported event IPC channel '${e}'`);return!0}const i={ipcRenderer:{send(e,...r){o(e)&&t.sendToHost(e,...r)},invoke(e,...r){return o(e),t.invoke(e,...r)},on(e,r){return o(e),t.on(e,r),this},once(e,r){return o(e),t.once(e,r),this},removeListener(e,r){return o(e),t.removeListener(e,r),this}}};t.sendToHost("vscode:startDebugger"),s.exposeInMainWorld("vscode",i)})();
 
-//# sourceMappingURL=https://trae.local/sourcemaps/fc4188585ef157a2b304d94dbb9a72955fd69b22/vs\base\parts\sandbox\electron-sandbox\preload-webview.js.map
+//# sourceMappingURL=https://trae.local/sourcemaps/4315d423a076e88edcfdbbc130cf12e75c302bde/vs\base\parts\sandbox\electron-sandbox\preload-webview.js.map

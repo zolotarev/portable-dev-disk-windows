@@ -1,0 +1,89 @@
+{
+  "name": "integrations-extended",
+  "displayName": "Trae: Integrations",
+  "description": "integrations extended for TRAE",
+  "version": "0.0.4",
+  "publisher": "byted-icube",
+  "engines": {
+    "vscode": "^1.98.0",
+    "node": ">=16.14.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "license": "MIT",
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "_icube.extended.integrations.supabase.listProjects",
+        "title": "Supabase List Projects",
+        "enablement": "false"
+      },
+      {
+        "command": "_icube.extended.integrations.supabase.getProject",
+        "title": "Supabase Get Project",
+        "enablement": "false"
+      },
+      {
+        "command": "_icube.extended.integrations.supabase.applyMigration",
+        "title": "Supabase Apply Migration",
+        "enablement": "false"
+      },
+      {
+        "command": "_icube.extended.integrations.supabase.listMigrations",
+        "title": "Supabase List Migrations",
+        "enablement": "false"
+      },
+      {
+        "command": "_icube.extended.integrations.supabase.listTables",
+        "title": "Supabase List Tables",
+        "enablement": "false"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile:prod",
+    "compile": "npm run check-types && npm run lint && node esbuild.js",
+    "compile:prod": "npm run check-types && npm run lint && node esbuild.js --production",
+    "watch": "npm-run-all -p watch:*",
+    "watch:esbuild": "node esbuild.js --watch",
+    "watch:tsc": "tsc --noEmit --watch --project tsconfig.json",
+    "package": "npx vsce package",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "npm run compile-tests && npm run compile && npm run lint",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vscode-test",
+    "generate:management-api-types": "openapi-typescript https://api.supabase.com/api/v1-json -o ./src/supabase/management-api/types.ts"
+  },
+  "devDependencies": {
+    "@types/common-tags": "^1.8.4",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "20.x",
+    "@types/vscode": "^1.98.0",
+    "@typescript-eslint/eslint-plugin": "^8.31.1",
+    "@typescript-eslint/parser": "^8.31.1",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2",
+    "esbuild": "^0.25.3",
+    "eslint": "^9.25.1",
+    "npm-run-all": "^4.1.5",
+    "openapi-typescript": "^7.8.0",
+    "openapi-typescript-helpers": "^0.0.15",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@supabase/mcp-utils": "^0.2.1",
+    "common-tags": "^1.8.2",
+    "openapi-fetch": "^0.14.0",
+    "supabase-management-js": "^1.0.0",
+    "zod": "^4.0.5"
+  }
+}

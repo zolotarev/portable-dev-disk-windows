@@ -100,6 +100,10 @@
 		{
 			"id": "byted-icube.node-helper",
 			"workspacePath": "extensions/icube-guide-node-helper"
+		},
+		{
+			"id": "byted-icube.integrations-extended",
+			"workspacePath": "extensions/icube-extended-integrations"
 		}
 	],
 	"extensionsGallery": {
@@ -438,7 +442,7 @@
 	"provider": "Spring",
 	"providerCode": "i18n",
 	"brandName": "Trae",
-	"appVersion": "2.0.4",
+	"appVersion": "2.0.7",
 	"quality": "stable",
 	"submitIssueUrl": "https://api.trae.ai/icube/api/v1/report/create",
 	"traeVersionCode": "20250325",
@@ -1190,28 +1194,29 @@
 		"*.marscode.cn",
 		"*.marscode.com",
 		"*.vercel.com",
-		"*.reddit.com"
+		"*.reddit.com",
+		"*.supabase.com"
 	],
-	"commit": "fc4188585ef157a2b304d94dbb9a72955fd69b22",
-	"tronBuildVersion": "1.0.16352",
-	"buildId": "12335845",
+	"commit": "4315d423a076e88edcfdbbc130cf12e75c302bde",
+	"tronBuildVersion": "1.0.16778",
+	"buildId": "12336656",
 	"buildBranch": "release_desktop_win32_i18n",
 	"buildPlatform": "win32",
 	"buildArch": "x64",
-	"date": "2025-07-25T13:04:48.055Z",
+	"date": "2025-08-01T09:25:17.393Z",
 	"checksums": {
-		"vs/base/parts/sandbox/electron-sandbox/preload.js": "vPTtUmNrzQFV59o/Srluey9cjNJbHePfUqAMAYO3A8k",
-		"vs/base/parts/sandbox/electron-sandbox/preload-webview.js": "860ypHn1eNx6s2/sMVRK2D8mOt7rJC5z7JSKM8R31bU",
-		"vs/workbench/workbench.desktop.main.js": "V1BPfJXbaGtTqiZWxjaXh5HYrezRTpV1Xy8tcOy40zk",
-		"vs/workbench/workbench.desktop.main.css": "Cc1I3oV5jrPY4k7gX+6sjDCYdKW4EriL8RPelOLTVYQ",
-		"vs/workbench/api/node/extensionHostProcess.js": "OfoUmYHkNXdbYJoQhdrEY7DbOt81mwXM0jN3TO8giwU",
+		"vs/base/parts/sandbox/electron-sandbox/preload.js": "4g0JY+T0CnfWhe8Z8QNdhp4ZxCE/NzFK0kWs600B6Ts",
+		"vs/base/parts/sandbox/electron-sandbox/preload-webview.js": "ZebqraQjmh4fXZOQsSrlk+BwcuOo9vZi/abPJcN5mZ4",
+		"vs/workbench/workbench.desktop.main.js": "1J1Q0R/isCNYS9Fb6cQvZX2mbyTWgujni53PQo91TOk",
+		"vs/workbench/workbench.desktop.main.css": "8mKjgVFQfsB6JqSlFQ6GLD9jOo9/aPV/JQa3KxF8Pdk",
+		"vs/workbench/api/node/extensionHostProcess.js": "A//UQ5bFDT6mtGetrTpjHE8ErNIaPNZWHCCpla/dkec",
 		"vs/code/electron-sandbox/workbench/workbench.html": "OW4aembHQN2Ml/2gaE0Z0Wbzdv7VyGfOeGPqUj7Vg8E",
-		"vs/code/electron-sandbox/workbench/workbench.js": "47ErB8vocJgSpCna7UBqArN9X5tLdam4+kp3Ncw+Lyg",
+		"vs/code/electron-sandbox/workbench/workbench.js": "j076EKnoi5wypRaFbN0i+3a/11ocWAqQ6y5U1csrIcI",
 		"vs/code/electron-sandbox/setup/setup.html": "0Weo7Gst9+Yjfh8Wk0ezFDpz+Js/yYZwd+RevHXuIiI",
-		"vs/code/electron-sandbox/setup/setup.js": "OD6C29M3ZF5etBrVQ/zc1n9XpRQiWkevvQOQ0jnQpVE",
-		"vs/code/electron-sandbox/icubeProcessExplorer/icubeProcessExplorer.js": "DVcagJrEC2lMy1cSjupx6864hVRXlwbAP9cFeoSh8xw",
+		"vs/code/electron-sandbox/setup/setup.js": "NTRtxvJ3mguAoJlQEB1DvWKP406SIkqrk65ADxgs4CQ",
+		"vs/code/electron-sandbox/icubeProcessExplorer/icubeProcessExplorer.js": "xUsSJjl7u+CImwNbWtyd1L5Q4RjMSJeiFJmKiWprgfo",
 		"vs/code/electron-sandbox/icubeProcessExplorer/icubeProcessExplorer.html": "DF/J0iLQ9NhNiDQ7xMEwQUdTP+WLDxfZ0vKcFf3B2oY",
-		"vs/code/electron-sandbox/scenes/desktop.config.js": "1LU1+AtEcZlvNfmv/xTxZOqLF9ugwYO+YUlfBRux6aU"
+		"vs/code/electron-sandbox/scenes/desktop.config.js": "UJTTdDaOKD4YZKhtnKQolAUmCr+eeKq2bekeCS+Etc4"
 	},
 	"version": "1.100.3",
 	"vscodeVersion": "1.100.3",

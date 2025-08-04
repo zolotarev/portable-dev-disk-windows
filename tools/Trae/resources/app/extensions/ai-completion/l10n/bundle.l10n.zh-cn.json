@@ -1,4 +1,5 @@
 {
-  "AI Usage Limit": "今日 AI 代码补全用量已达上限",
-  "AI Region Limit": "当前地区暂不支持 AI 代码补全功能。"
+    "Today's AI code completion usage has reached its limits": "今日 AI 代码补全用量已达上限",
+    "AI code completion is not available in the current region now.": "当前地区暂不支持 AI 代码补全功能。",
+    "Your session has expired due to a password change. Please log in again to continue.": "由于账号密码被修改，当前会话已失效。请重新登录以继续使用。"
 }

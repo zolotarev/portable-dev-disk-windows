@@ -73,12 +73,12 @@ var require_package = __commonJS({
       scripts: {
         clean: "rm -rf ./dist/* && rm -rf ./out/* && rm -rf ./bin/* && rm *.vsix",
         package: "npx vsce package --baseContentUrl https://github.com/golang/vscode-go/raw/HEAD --baseImagesUrl https://github.com/golang/vscode-go/raw/HEAD",
-        "vscode:prepublish": "npm run compile",
+        "vscode:prepublish": "npm run build",
         bundle: "esbuild src/goMain.ts --bundle --outdir=dist --external:vscode --external:electron --format=cjs --platform=node",
         "bundle-dev": "npm run bundle -- --sourcemap",
         "bundle-watch": "npm run bundle -- --sourcemap --watch",
         "test-compile": "tsc -p ./",
-        compile: "npm run bundle",
+        build: "npm run bundle",
         watch: "tsc -watch -p ./",
         test: "npm run test-compile && node ./out/test/runTest.js",
         lint: "gts lint src test",
@@ -47143,27 +47143,20 @@ var GoLanguageEnvAdapter = class {
     return [
       {
         id: "golang.go",
-        name: "Go",
         description: vscode11.l10n.t("Rich Go language support."),
-        required: true,
-        iconUri: vscode11.Uri.joinPath(this.ctx.extensionUri, "media/go-logo-blue.png"),
-        categories: [vscode11.TraeGuideExtensionCategories.LanguageFeatures]
+        required: true
       },
       {
         id: "formulahendry.code-runner",
-        name: "Code Runner",
         description: vscode11.l10n.t("Run code snippet or code file for multiple languages"),
         required: false,
-        default: true,
-        iconUri: vscode11.Uri.joinPath(this.ctx.extensionUri, "media/formulahendry.code-runner.png")
+        default: true
       },
       {
         id: "r3inbowari.gomodexplorer",
-        name: "Go Mod Explorer",
         description: vscode11.l10n.t("Go Module Explorer"),
         required: false,
-        default: true,
-        iconUri: vscode11.Uri.joinPath(this.ctx.extensionUri, "media/r3inbowari.gomodexplorer.ico")
+        default: true
       }
     ];
   }

@@ -9,5 +9,6 @@
   "Installation completed": "インストール完了",
   "Installation successful!": "インストール成功！",
   "Python language support with extension access points for IntelliSense, Debugging, linting, formatting, refactoring, unit tests, and more.": "IntelliSense、デバッグ、リンティング、フォーマット、リファクタリング、単体テストなどの拡張アクセスポイントを備えた Python 言語サポート。",
-  "Static type checking for Python": "Python の静的型チェック"
+  "Static type checking for Python": "Python の静的型チェック",
+  "Switching Python version when \"python.defaultInterpreterPath\" is set is unsupported.": "「python.defaultInterpreterPath」が設定されている場合、Python のバージョンを切り替えることはサポートされていません。"
 }

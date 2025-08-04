@@ -184,7 +184,7 @@
     "@types/yauzl": "^2.10.0",
     "@types/yazl": "^2.4.2",
     "@typescript-eslint/utils": "^8.8.0",
-    "@vscode/gulp-electron": "^1.36.0",
+    "@vscode/gulp-electron": "npm:@aha-kit/gulp-electron@1.36.0-aha.8",
     "@vscode/l10n-dev": "0.0.35",
     "@vscode/telemetry-extractor": "^1.10.2",
     "@vscode/test-cli": "^0.0.6",
@@ -202,7 +202,7 @@
     "cssnano": "^6.0.3",
     "debounce": "^1.0.0",
     "deemon": "^1.13.4",
-    "electron": "34.5.1",
+    "electron": "npm:@aha-kit/electron@34.5.1-release.1.0.2",
     "eslint": "^9.11.1",
     "eslint-formatter-compact": "^8.40.0",
     "eslint-plugin-header": "3.1.1",
@@ -290,6 +290,6 @@
   "optionalDependencies": {
     "windows-foreground-love": "0.5.0"
   },
-  "buildId": "12335845",
+  "buildId": "12336656",
   "branch": "release_desktop_win32_i18n"
 }

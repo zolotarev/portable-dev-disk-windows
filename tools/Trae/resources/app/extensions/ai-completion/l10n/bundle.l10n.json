@@ -1,4 +1,5 @@
 {
-  "AI Usage Limit": "Today's AI code completion usage has reached its limits",
-  "AI Region Limit": "AI code completion is not available in the current region now."
+    "Today's AI code completion usage has reached its limits": "Today's AI code completion usage has reached its limits",
+    "AI code completion is not available in the current region now.": "AI code completion is not available in the current region now.",
+    "Your session has expired due to a password change. Please log in again to continue.": "Your session has expired due to a password change. Please log in again to continue."
 }
